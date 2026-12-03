@@ -1,10 +1,10 @@
 {
- "checked_on": "2026-11-25 20:29 IST",
+ "checked_on": "2026-12-03 09:49 IST",
  "links": {
   "https://licindia.in": {
    "label": "LIC of India — website",
-   "status": 0,
-   "fails": 1,
+   "status": 206,
+   "fails": 0,
    "alerted": false
   },
   "https://licindia.in/lics-yuva-term-uin-512n355v01": {
@@ -75,7 +75,7 @@
   },
   "https://www.axismaxlife.com/static-page/assets/homepage/STEP-Prospectus.pdf": {
    "label": "Axis Max Life Smart Total Elite Protection Term Plan — PDF",
-   "status": 403,
+   "status": 200,
    "fails": 0,
    "alerted": false
   },
@@ -129,7 +129,7 @@
   },
   "https://www.tataaia.com": {
    "label": "Tata AIA Life — website",
-   "status": 200,
+   "status": 206,
    "fails": 0,
    "alerted": false
   },
@@ -255,8 +255,8 @@
   },
   "https://ageasfederal.com/term-insurance-plans/isecure-plan": {
    "label": "Ageas Federal Life Insurance iSecure Plan — PAGE",
-   "status": 0,
-   "fails": 1,
+   "status": 206,
+   "fails": 0,
    "alerted": false
   },
   "https://www.bandhanlife.com": {
@@ -333,20 +333,20 @@
   },
   "https://www.avivaindia.com": {
    "label": "Aviva India — website",
-   "status": 200,
+   "status": 206,
    "fails": 0,
    "alerted": false
   },
   "https://avivaindia.com/sites/default/files/Aviva_Signature_3D_Term_Plan_122N148V01_Brochure.pdf": {
    "label": "Aviva Signature 3D Term Plan — PDF",
-   "status": 206,
-   "fails": 0,
+   "status": 404,
+   "fails": 1,
    "alerted": false
   },
   "https://avivaindia.com/aviva-signature-3d-term-plan/": {
    "label": "Aviva Signature 3D Term Plan — PAGE",
-   "status": 200,
-   "fails": 0,
+   "status": 404,
+   "fails": 1,
    "alerted": false
   },
   "https://www.generalicentrallife.com": {
