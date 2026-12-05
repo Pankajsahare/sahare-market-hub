@@ -223,8 +223,8 @@ function a4u_lic_defaults() {
 			'rider_term'     => 1.5,
 			'rider_pwb_pct'  => 2,
 			'rider_csv'      => '', // S1: rider,age,term,rate_per_1000
-			'whatsapp'       => '919405908605',
-			'links'          => "Home|https://www.advisor4u.in/\nWhatsApp|https://wa.me/919405908605",
+			'whatsapp'       => '917264929001',
+			'links'          => "Home|https://www.advisor4u.in/\nWhatsApp|https://wa.me/917264929001",
 			'retention_days' => 180,
 			'faq'            => 1,
 			'base_slug'      => 'lic-calculator', // S7: /lic-calculator/714/
@@ -238,7 +238,7 @@ function a4u_lic_defaults() {
 			'agent_type'     => 'Insurance Agent, Life Insurance Corporation of India',
 			'agency_code'    => 'LIC0286499F',
 			'agency_branch'  => '99F',
-			'brand_phone'    => '9405908605',
+			'brand_phone'    => '7264929001',
 			'brand_email'    => 'info@advisor4u.in',
 			'brand_web'      => 'www.advisor4u.in',
 			// v3.2: PDF advisor card (LIC report सारखा)

@@ -118,7 +118,7 @@ def send_telegram_morning_digest(hub_data):
     pe_info = hub_data.get("valuation_signal", {})
     verdict = hub_data.get("ai_verdict", "")
     as_of = hub_data.get("as_of_date", datetime.utcnow().strftime("%Y-%m-%d"))
-    message = f"📊 *Sahare Financial Services — Daily Market Pulse*\n🗓 *Data As Of:* {as_of}\n\n🧭 *Nifty 50 P/E:* {pe_info.get('pe', 'N/A')}x\n🚦 *Signal:* {pe_info.get('zone', 'N/A')}\n\n💡 *Advisor Verdict:*\n{verdict}\n\n🔍 *Explore Live GIFT City (USD) Funds:*\n🌐 https://www.advisor4u.in/\n💬 *Book Portfolio Review:* https://wa.me/+919405908605"
+    message = f"📊 *Sahare Financial Services — Daily Market Pulse*\n🗓 *Data As Of:* {as_of}\n\n🧭 *Nifty 50 P/E:* {pe_info.get('pe', 'N/A')}x\n🚦 *Signal:* {pe_info.get('zone', 'N/A')}\n\n💡 *Advisor Verdict:*\n{verdict}\n\n🔍 *Explore Live GIFT City (USD) Funds:*\n🌐 https://www.advisor4u.in/\n💬 *Book Portfolio Review:* https://wa.me/+917264929001"
     tg_url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     payload = json.dumps({"chat_id": TELEGRAM_CHAT_ID, "text": message, "parse_mode": "Markdown", "disable_web_page_preview": False}).encode("utf-8")
     req = urllib.request.Request(tg_url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
@@ -225,7 +225,7 @@ def main():
     hub_payload = {
         "updated_at_utc": datetime.utcnow().isoformat() + "Z",
         "as_of_date": as_of_date,
-        "advisor": {"firm": "Sahare Financial Services", "arn": "ARN-151469", "euin": "E266872", "whatsapp": "+919405908605", "website": "https://www.advisor4u.in"},
+        "advisor": {"firm": "Sahare Financial Services", "arn": "ARN-151469", "euin": "E266872", "whatsapp": "+917264929001", "website": "https://www.advisor4u.in"},
         "valuation_signal": valuation_signal,
         "ai_verdict": ai_verdict,
         "indices_and_benchmarks": quotes_res,

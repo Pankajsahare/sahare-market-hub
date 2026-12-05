@@ -614,7 +614,7 @@
 				(gap > 0 ? '<h3>' + L3('Options to discuss', 'चर्चेसाठी पर्याय', 'चर्चा के विकल्प') + '</h3><ul class="a4h-ticks">' + pl + mf + '</ul>' : '<p class="a4h-med-r ok">' + L3('Your current savings look enough for this goal at these assumptions.', 'या गृहीतकांवर तुमची सध्याची बचत या ध्येयासाठी पुरेशी दिसते.', 'इन मान्यताओं पर आपकी मौजूदा बचत इस लक्ष्य के लिए पर्याप्त लगती है.') + '</p>');
 			last = { goal: gs.options[gs.selectedIndex].textContent, rows: rows };
 			var sh = document.querySelector('.a4g-share'); if (sh) { sh.hidden = false; }
-			var adv = document.querySelector('[data-a4g="adv"]'); if (adv) { adv.href = 'https://wa.me/919405908605?text=' + encodeURIComponent(summary() + '\n' + L3('Please help me plan this.', 'हे नियोजन करायला मदत करा.', 'कृपया इसकी योजना बनाने में मदद करें.')); }
+			var adv = document.querySelector('[data-a4g="adv"]'); if (adv) { adv.href = 'https://wa.me/917264929001?text=' + encodeURIComponent(summary() + '\n' + L3('Please help me plan this.', 'हे नियोजन करायला मदत करा.', 'कृपया इसकी योजना बनाने में मदद करें.')); }
 		}
 		function summary() {
 			if (!last) { return ''; }
@@ -627,7 +627,7 @@
 			if (k === 'pdf') {
 				var w = window.open('', '_blank'); if (!w) { return; }
 				var note = $$('.a4h-note').pop();
-				w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>Goal Plan - Advisor4u</title><style>body{font-family:system-ui,sans-serif;margin:32px;color:#1d2433}h1{font-size:22px;margin:0 0 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #ccd5e3;padding:8px;text-align:left}th{background:#f4f8fd;width:60%}p{font-size:12px;color:#555}</style></head><body><h1>' + esc(last.goal) + '</h1><p>www.advisor4u.in · WhatsApp 9405908605 · ' + new Date().toLocaleDateString('en-IN') + '</p><table>' + last.rows.map(function (x) { return '<tr><th>' + x[0] + '</th><td><b>' + x[1] + '</b></td></tr>'; }).join('') + '</table>' + (o.innerHTML.split('</table>')[1] || '') + '<p>' + (note ? esc(note.textContent) : '') + '</p></body></html>');
+				w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>Goal Plan - Advisor4u</title><style>body{font-family:system-ui,sans-serif;margin:32px;color:#1d2433}h1{font-size:22px;margin:0 0 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #ccd5e3;padding:8px;text-align:left}th{background:#f4f8fd;width:60%}p{font-size:12px;color:#555}</style></head><body><h1>' + esc(last.goal) + '</h1><p>www.advisor4u.in · WhatsApp 7264929001 · ' + new Date().toLocaleDateString('en-IN') + '</p><table>' + last.rows.map(function (x) { return '<tr><th>' + x[0] + '</th><td><b>' + x[1] + '</b></td></tr>'; }).join('') + '</table>' + (o.innerHTML.split('</table>')[1] || '') + '<p>' + (note ? esc(note.textContent) : '') + '</p></body></html>');
 				w.document.close(); w.focus(); setTimeout(function () { w.print(); }, 300);
 			}
 		});

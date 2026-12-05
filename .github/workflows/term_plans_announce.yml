@@ -32,7 +32,7 @@ jobs:
             "Official brochure PDFs and plan pages of 24 life insurers in India." \
             "Search by insurer, plan name or UIN, and share the link in one tap." \
             "👉 $PAGE_URL" \
-            "Need help understanding a plan? Message us: https://wa.me/919405908605")
+            "Need help understanding a plan? Message us: https://wa.me/917264929001")
           code=$(curl -s -o /tmp/tg.json -w '%{http_code}' "https://api.telegram.org/bot${TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${CHAT}" --data-urlencode "text=${MSG}")
           cat /tmp/tg.json; echo

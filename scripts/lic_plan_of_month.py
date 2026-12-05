@@ -27,7 +27,7 @@ def message(p, pid):
     pts = '\n'.join('• ' + x for x in p['points'][:3])
     return (f"📌 LIC Plan of the Month: {p['name']} (Plan {pid})\n\n{p['tagline']}\n\n{pts}\n\n"
             f"Best for: {p['best_for']}.\n\n👉 Full details and free calculator: {url}\n"
-            f"💬 Questions? WhatsApp: https://wa.me/919405908605\n\n"
+            f"💬 Questions? WhatsApp: https://wa.me/917264929001\n\n"
             "For information only. Please read the LIC sales brochure before buying.")
 
 
