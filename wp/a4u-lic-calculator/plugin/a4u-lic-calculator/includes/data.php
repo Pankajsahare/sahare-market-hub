@@ -244,7 +244,7 @@ function a4u_lic_defaults() {
 			// v3.2: PDF advisor card (LIC report सारखा)
 			'agent_title'    => 'Financial Advisor',
 			'agent_address'  => '46, Bhande Plot, Umred Road, Nagpur - 440024',
-			'agent_email'    => 'advisor4u.insurance@gmail.com',
+			'agent_email'    => 'info@advisor4u.in',
 			'photo_url'      => '', // रिकामं = plugin मधला फोटो
 			'photo_full_url' => '', // v4.8.1: रिकामं = plugin मधला पूर्ण फोटो (PDF मागचं पान)
 			'loan_rate'      => 9.5, // LIC policy loan व्याज % (brochure 2025-26) — loan मर्यादेसाठी
