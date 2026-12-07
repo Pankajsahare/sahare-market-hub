@@ -1,0 +1,3 @@
+/* Bond Centre v7.5 stylesheet entry.
+   Load the maintained, scoped stylesheet from the same directory. */
+@import url("./bond-centre.css");
