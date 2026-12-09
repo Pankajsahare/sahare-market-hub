@@ -1,10 +1,10 @@
 {
- "checked_on": "2026-12-03 09:49 IST",
+ "checked_on": "2026-12-09 23:58 IST",
  "links": {
   "https://licindia.in": {
    "label": "LIC of India — website",
-   "status": 206,
-   "fails": 0,
+   "status": 0,
+   "fails": 1,
    "alerted": false
   },
   "https://licindia.in/lics-yuva-term-uin-512n355v01": {
@@ -129,7 +129,7 @@
   },
   "https://www.tataaia.com": {
    "label": "Tata AIA Life — website",
-   "status": 206,
+   "status": 200,
    "fails": 0,
    "alerted": false
   },
@@ -340,14 +340,14 @@
   "https://avivaindia.com/sites/default/files/Aviva_Signature_3D_Term_Plan_122N148V01_Brochure.pdf": {
    "label": "Aviva Signature 3D Term Plan — PDF",
    "status": 404,
-   "fails": 1,
-   "alerted": false
+   "fails": 2,
+   "alerted": true
   },
   "https://avivaindia.com/aviva-signature-3d-term-plan/": {
    "label": "Aviva Signature 3D Term Plan — PAGE",
    "status": 404,
-   "fails": 1,
-   "alerted": false
+   "fails": 2,
+   "alerted": true
   },
   "https://www.generalicentrallife.com": {
    "label": "Generali Central Life — website",
