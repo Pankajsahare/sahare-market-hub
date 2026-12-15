@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-14T17:54:12.710861Z",
-  "as_of_date": "2026-12-14",
+  "updated_at_utc": "2026-12-15T22:00:21.475558Z",
+  "as_of_date": "2026-12-15",
   "advisor": {
     "firm": "Sahare Financial Services",
     "arn": "ARN-151469",
@@ -13,42 +13,42 @@
     "color": "#10b981",
     "pe": 19.43
   },
-  "ai_verdict": "Maintain disciplined SIP contributions and review your equity-to-debt ratio based on your goal horizon.",
+  "ai_verdict": "Markets closed marginally flat today amid cooling volatility, keeping the Nifty 50 in an attractive valuation zone at a 19.4 P/E with a favorable risk-reward profile. For both retail and HNI investors, this presents an ideal window to maintain strict SIP discipline while deploying staggered lumpsum investments or top-ups in line with your long-term asset allocation.",
   "indices_and_benchmarks": [
     {
       "name": "Nifty 50",
-      "value": 25931.5,
-      "change_pct": 0.04,
+      "value": 25900.6,
+      "change_pct": -0.08,
       "pe": 19.43
     },
     {
       "name": "BSE Sensex",
-      "value": 84350.42,
-      "change_pct": -0.3,
+      "value": 84489.31,
+      "change_pct": -0.14,
       "pe": null
     },
     {
       "name": "Nifty Midcap 150",
-      "value": 18013.05,
-      "change_pct": -0.17,
+      "value": 18020.9,
+      "change_pct": -0.12,
       "pe": 26.65
     },
     {
       "name": "Nifty Smallcap 250",
-      "value": 19834.55,
+      "value": 19825.35,
       "change_pct": -0.05,
       "pe": null
     },
     {
       "name": "India VIX",
-      "value": 14.97,
-      "change_pct": 0.82,
+      "value": 14.24,
+      "change_pct": -4.07,
       "pe": null
     },
     {
       "name": "USD/INR",
-      "value": 92.15,
-      "change_pct": -0.18,
+      "value": 91.98,
+      "change_pct": -0.21,
       "pe": null
     }
   ],
