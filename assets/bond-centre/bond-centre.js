@@ -61,7 +61,18 @@ function a0_0x2416(){var _0x293c1=['yMfJAW','m+kaKZuGEwvHCNm','x2jSyw5R','pc90zx
     #a4u-bc #bc-corp #c-list .bc-action-icon svg {
       display: block; width: 19px; height: 19px; flex: none;
     }
-    #a4u-bc #bc-corp #c-list .a4u-calc-stack { gap: 4px; }
+    /* Unbox the old Calculate/PDF stack only in Corporate Bonds results. */
+    #a4u-bc #bc-corp #c-list .a4u-calc-stack { display: contents !important; }
+    #a4u-bc #bc-corp #c-list .acts.row,
+    #a4u-bc #bc-corp #c-list .acts.row3 {
+      align-items: center; gap: 4px;
+    }
+    #a4u-bc #bc-corp #c-list .acts.row3 {
+      grid-template-columns: minmax(0, 1fr) repeat(3, 40px);
+    }
+    #a4u-bc #bc-corp #c-list .acts.row3 > button[data-open] {
+      min-width: 0; white-space: normal;
+    }
   `;
   document.head.append(style);
 
