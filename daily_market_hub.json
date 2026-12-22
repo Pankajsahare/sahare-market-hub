@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-21T09:28:50.402784Z",
-  "as_of_date": "2026-12-21",
+  "updated_at_utc": "2026-12-22T09:25:26.735307Z",
+  "as_of_date": "2026-12-22",
   "advisor": {
     "firm": "Sahare Financial Services",
     "arn": "ARN-151469",
@@ -17,38 +17,38 @@
   "indices_and_benchmarks": [
     {
       "name": "Nifty 50",
-      "value": 25548.65,
-      "change_pct": -0.7,
+      "value": 25414.9,
+      "change_pct": -0.58,
       "pe": 19.43
     },
     {
       "name": "BSE Sensex",
-      "value": 83148.93,
-      "change_pct": -0.6,
+      "value": 82745.49,
+      "change_pct": -0.64,
       "pe": null
     },
     {
       "name": "Nifty Midcap 150",
-      "value": 17874.7,
-      "change_pct": -1.18,
+      "value": 17738.05,
+      "change_pct": -0.79,
       "pe": 26.65
     },
     {
       "name": "Nifty Smallcap 250",
-      "value": 19803.9,
-      "change_pct": -1.0,
+      "value": 19597.9,
+      "change_pct": -1.13,
       "pe": null
     },
     {
       "name": "India VIX",
-      "value": 13.63,
-      "change_pct": 1.77,
+      "value": 13.33,
+      "change_pct": -2.09,
       "pe": null
     },
     {
       "name": "USD/INR",
-      "value": 92.39,
-      "change_pct": 0.11,
+      "value": 92.78,
+      "change_pct": 0.45,
       "pe": null
     }
   ],
