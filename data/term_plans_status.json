@@ -1,11 +1,11 @@
 {
- "checked_on": "2026-12-16 21:10 IST",
+ "checked_on": "2026-12-23 17:20 IST",
  "links": {
   "https://licindia.in": {
    "label": "LIC of India — website",
-   "status": 0,
-   "fails": 2,
-   "alerted": true
+   "status": 206,
+   "fails": 0,
+   "alerted": false
   },
   "https://licindia.in/lics-yuva-term-uin-512n355v01": {
    "label": "LIC's Yuva Term (Plan 875) — PAGE",
@@ -129,13 +129,13 @@
   },
   "https://www.tataaia.com": {
    "label": "Tata AIA Life — website",
-   "status": 206,
+   "status": 200,
    "fails": 0,
    "alerted": false
   },
   "https://www.tataaia.com/life-insurance-plans/term-insurance/sampoorna-raksha-promise.html": {
    "label": "Tata AIA Sampoorna Raksha Promise — PAGE",
-   "status": 206,
+   "status": 200,
    "fails": 0,
    "alerted": false
   },
@@ -249,14 +249,14 @@
   },
   "https://www.ageasfederal.com": {
    "label": "Ageas Federal Life — website",
-   "status": 0,
-   "fails": 1,
+   "status": 206,
+   "fails": 0,
    "alerted": false
   },
   "https://ageasfederal.com/term-insurance-plans/isecure-plan": {
    "label": "Ageas Federal Life Insurance iSecure Plan — PAGE",
-   "status": 0,
-   "fails": 1,
+   "status": 206,
+   "fails": 0,
    "alerted": false
   },
   "https://www.bandhanlife.com": {
@@ -340,13 +340,13 @@
   "https://avivaindia.com/sites/default/files/Aviva_Signature_3D_Term_Plan_122N148V01_Brochure.pdf": {
    "label": "Aviva Signature 3D Term Plan — PDF",
    "status": 404,
-   "fails": 3,
+   "fails": 4,
    "alerted": true
   },
   "https://avivaindia.com/aviva-signature-3d-term-plan/": {
    "label": "Aviva Signature 3D Term Plan — PAGE",
    "status": 404,
-   "fails": 3,
+   "fails": 4,
    "alerted": true
   },
   "https://www.generalicentrallife.com": {
