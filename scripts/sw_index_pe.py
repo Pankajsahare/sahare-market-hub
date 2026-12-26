@@ -44,6 +44,33 @@ for _ in range(60):
     m=history.get(key) or recent(end)
     if m and m['date'].startswith(key): months[key]=m
     end=end.replace(day=1)-dt.timedelta(days=1)
+def bse(day: str) -> dict:
+    time.sleep(1.25)
+    date=dt.date.fromisoformat(day)
+    url=f'https://www.bseindia.com/downloads/allindices/allindices_{date:%d%m%Y}.csv'
+    try:
+        with urllib.request.urlopen(url,timeout=9) as res:
+            lines=res.read().decode('utf-8-sig',errors='replace').splitlines()
+        if lines: print('BSE',lines[0][:240],lines[1][:155] if len(lines)>1 else '',flush=True)
+        values={}
+        for row in csv.DictReader(lines):
+            r={''.join(c for c in k.upper() if c.isalnum()):str(v).strip() for k,v in row.items() if k}
+            name=' '.join(r.get('INDEXNAME',r.get('INDEX','')).upper().replace('S&P ','').split())
+            if name not in ('BSE SENSEX','BSE 100','BSE 500'): continue
+            try: pe=float(r.get('PE',r.get('PERATIO','')))
+            except ValueError: continue
+            if 0<pe<10000: values[name]=pe
+        return values
+    except (OSError,ValueError,csv.Error) as e:
+        print('BSE',day,str(e)[:100],flush=True)
+        return {}
+
+extra=bse(current['date'])
+if extra:
+    current['values'].update(extra)
+    for m in months.values():
+        if not any(k.startswith('BSE ') for k in m['values']):
+            m['values'].update(bse(m['date']))
 rows={}
 for name,pe in current['values'].items():
     points=[[m['date'],m['values'][name]] for _,m in sorted(months.items()) if name in m['values']]
