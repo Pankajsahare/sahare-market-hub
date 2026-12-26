@@ -1,0 +1,26 @@
+name: Index PE daily
+on:
+  workflow_dispatch:
+  push:
+    paths: ['scripts/sw_index_pe.py', '.github/workflows/sw-index-pe.yml']
+    branches: [main]
+  schedule:
+    - cron: '17 14 * * 1-5'
+permissions:
+  contents: write
+concurrency: sw-index-pe
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sw_index_pe.py
+      - run: |
+          git config user.name Sahare-Wealth-Bot
+          git config user.email info@advisor4u.in
+          git add index-pe.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh index PE series"
+          git pull --rebase origin main
+          git push origin HEAD:main
