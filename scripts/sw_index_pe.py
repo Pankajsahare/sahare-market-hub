@@ -9,10 +9,11 @@ old = json.loads(out.read_text()) if out.exists() else {}
 history = old.get('months', {})
 def report(day: dt.date) -> dict:
     time.sleep(1.25)
-    url = f'https://nsearchives.nseindia.com/content/indices/ind_close_all_{day:%d%m%Y}.csv'
+    url = f'https://archives.nseindia.com/content/indices/ind_close_all_{day:%d%m%Y}.csv'
     try:
-        with urllib.request.urlopen(url, timeout=10) as res:
+        with urllib.request.urlopen(url, timeout=6) as res:
             lines = res.read().decode('utf-8-sig',errors='replace').splitlines()
+        if lines: print(day,lines[0][:165],lines[1][:60] if len(lines)>1 else '')
         result = {}
         for raw in csv.DictReader(lines):
             r = {str(k).strip(): str(v).strip() for k,v in raw.items()}
