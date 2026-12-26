@@ -303,7 +303,7 @@
 
       return '<div class="sfs-gift-wrap">'
         . '<div class="sfs-gmoffset"></div>'
-        . '<nav class="sfs-crumb" aria-label="Breadcrumb"><a href="' . esc_url(home_url('/')) . '">Home</a> <span>/</span> <a href="' . esc_url(home_url('/market-hub/#gift')) . '">Market Hub</a> <span>/</span> <span aria-current="page">GIFT City Funds (USD)</span></nav>'
+        . '<nav class="sfs-crumb" aria-label="Breadcrumb"><a href="' . esc_url(home_url('/')) . '">Home</a> <span>/</span> <a href="' . esc_url(home_url('/mutual-fund-analyzer/#gift')) . '">Market Hub</a> <span>/</span> <span aria-current="page">GIFT City Funds (USD)</span></nav>'
         . '<header class="sfs-g-hero">'
           . '<div>'
             . '<span class="sfs-g-eyebrow">GIFT IFSC · Global USD Investing</span>'
