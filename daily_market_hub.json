@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T09:23:07.462844Z",
-  "as_of_date": "2026-12-25",
+  "updated_at_utc": "2026-12-26T08:56:14.158078Z",
+  "as_of_date": "2026-12-26",
   "advisor": {
     "firm": "Sahare Financial Services",
     "arn": "ARN-151469",
@@ -42,7 +42,7 @@
     {
       "name": "India VIX",
       "value": 12.65,
-      "change_pct": -5.42,
+      "change_pct": -3.19,
       "pe": null
     },
     {
