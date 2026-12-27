@@ -405,7 +405,7 @@ def parse_ipoplatform_html(html: str) -> dict[str, Any]:
         for sentence in re.split(r"(?<=\.)\s+", at):
             s_clean = re.sub(r"^.*?Sub\s+Sector:\s*", "", sentence, flags=re.I).strip()
             if len(s_clean) >= 50:
-                out["about"] = s_clean[:240]
+                out["about"] = (s_clean[:230].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…") if len(s_clean) > 230 else s_clean
                 break
 
     ml = re.search(r"Listing\s+Gain\s*[:\-]?\s*([+-]?[\d.]+\s*%)", no_script, re.I)
@@ -798,8 +798,12 @@ def normalize_issue(
     pe = fnum(overrides.get("pe")) if overrides.get("pe") is not None else fnum(enr.get("pe"))
     roce = fnum(overrides.get("roce")) if overrides.get("roce") is not None else fnum(enr.get("roce"))
 
+    slug_base = re.sub(r"[^a-z0-9]+", "-", company_name.lower()).strip("-")
+    slug = slug_base or re.sub(r"[^a-z0-9]+", "-", symbol.lower()).strip("-")
+
     item: dict[str, Any] = {
         "symbol": symbol,
+        "slug": slug,
         "companyName": company_name,
         "segment": segment,
         "status": status,

@@ -191,7 +191,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Integrated manufacturer of high voltage conductivity products Oswal Cables Limited is an integrated manufacturer of high-voltage conductivity products with a voltage range of up to 765 kV, catering to critical sectors such as transmission a",
+      "about": "Integrated manufacturer of high voltage conductivity products Oswal Cables Limited is an integrated manufacturer of high-voltage conductivity products with a voltage range of up to 765 kV, catering to critical sectors such as…",
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -231,7 +231,8 @@
             "detail": "69% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "oswal-cables-limited"
     },
     {
       "symbol": "SFIL",
@@ -352,7 +353,8 @@
             "detail": "80% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "shriram-food-industry-limited"
     },
     {
       "symbol": "TRANSLINE",
@@ -429,7 +431,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "A specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems Transline Technologies Limited is a specialized provider of advanced technology solutions, with ex",
+      "about": "A specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems Transline Technologies Limited is a specialized provider of advanced technology…",
       "listingGain": null,
       "registrar": "Bigshare Services Private Limited",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -469,7 +471,8 @@
             "detail": "100% OFS: verify exit rationale"
           }
         ]
-      }
+      },
+      "slug": "transline-technologies-limited"
     },
     {
       "symbol": "CONCEPTIA",
@@ -594,7 +597,8 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      }
+      },
+      "slug": "conceptia-technologies-limited"
     },
     {
       "symbol": "SDE",
@@ -683,7 +687,7 @@
           "amount": "170.00"
         }
       ],
-      "about": "Technology-driven company focused on developing unmanned and autonomous systems for the defence, commercial and scientific sectors Sagar Defence Engineering Limited is a technology-driven company focused on developing unmanned and autonomou",
+      "about": "Technology-driven company focused on developing unmanned and autonomous systems for the defence, commercial and scientific sectors Sagar Defence Engineering Limited is a technology-driven company focused on developing unmanned…",
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -723,7 +727,8 @@
             "detail": "35% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "sagar-defence-engineering-limited"
     },
     {
       "symbol": "SUPREET",
@@ -808,7 +813,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Specialty chemical intermediates manufacturer with advanced expertise in managing complex chemistries and multi-step unit operations Supreet Chemicals Limited is a specialty chemical intermediates manufacturer with advanced expertise in man",
+      "about": "Specialty chemical intermediates manufacturer with advanced expertise in managing complex chemistries and multi-step unit operations Supreet Chemicals Limited is a specialty chemical intermediates manufacturer with advanced…",
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -848,7 +853,8 @@
             "detail": "100% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "supreet-chemicals-limited"
     },
     {
       "symbol": "KBUILD",
@@ -933,7 +939,7 @@
           "amount": "5.17"
         }
       ],
-      "about": "Offers designing, architecture, pre-construction planning, engineering, project management, execution, and allied services Established in 1995, Krishna Buildspace Limited has decades of operational experience and has built comprehensive in-",
+      "about": "Offers designing, architecture, pre-construction planning, engineering, project management, execution, and allied services Established in 1995, Krishna Buildspace Limited has decades of operational experience and has built…",
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -973,7 +979,8 @@
             "detail": "91% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "krishna-buildspace-limited"
     },
     {
       "symbol": "ECOFUEL",
@@ -1051,7 +1058,8 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      }
+      },
+      "slug": "eco-fuel-systems-india-limited"
     },
     {
       "symbol": "ANJALILAB",
@@ -1140,7 +1148,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery Anjali Labtech is engaged in the manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery, diamond semiconductor materials and Microwave Plasma C",
+      "about": "Manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery Anjali Labtech is engaged in the manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery, diamond semiconductor materials and…",
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -1180,7 +1188,8 @@
             "detail": "76% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "anjali-labtech-limited"
     },
     {
       "symbol": "NDRINVIT",
@@ -1304,7 +1313,8 @@
             "detail": "60% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "ndr-invit-trust"
     },
     {
       "symbol": "CARLINDIA",
@@ -1421,7 +1431,8 @@
             "detail": "100% OFS: verify exit rationale"
           }
         ]
-      }
+      },
+      "slug": "carlsberg-india-limited"
     },
     {
       "symbol": "HOTELPOLO",
@@ -1510,7 +1521,7 @@
           "amount": "29.30"
         }
       ],
-      "about": "Develops, owns, operates, and manages a portfolio of upscale and midscale hotels and resorts Hotel Polo Towers Limited develops, owns, operates, and manages a portfolio of upscale and midscale hotels and resorts across Northeast, East, and ",
+      "about": "Develops, owns, operates, and manages a portfolio of upscale and midscale hotels and resorts Hotel Polo Towers Limited develops, owns, operates, and manages a portfolio of upscale and midscale hotels and resorts across Northeast…",
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -1550,7 +1561,8 @@
             "detail": "60% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "hotel-polo-towers-limited"
     },
     {
       "symbol": "APPLCONTNR",
@@ -1675,7 +1687,8 @@
             "detail": "33% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "appl-containers-limited"
     },
     {
       "symbol": "UJINPHARMA",
@@ -1804,7 +1817,8 @@
             "detail": "62% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "ujin-pharma-limited"
     },
     {
       "symbol": "HARITIND",
@@ -1885,7 +1899,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Operating as a fully integrated textile manufacturing entity, Harit Industries Limited operates as a fully integrated home textile manufacturer producing readymade curtains and fabrics for curtains/upholstery across economy/premium segments",
+      "about": "Operating as a fully integrated textile manufacturing entity, Harit Industries Limited operates as a fully integrated home textile manufacturer producing readymade curtains and fabrics for curtains/upholstery across…",
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -1925,7 +1939,8 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      }
+      },
+      "slug": "harit-industries-limited"
     },
     {
       "symbol": "SVATANTRA",
@@ -2046,7 +2061,8 @@
             "detail": "65% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "svatantra-microfin-limited"
     },
     {
       "symbol": "SILLVERTON",
@@ -2135,7 +2151,7 @@
           "amount": "6.54"
         }
       ],
-      "about": "Manufacturing and marketing of eco-friendly specialty paper Sillverton Industries Limited specializes in the manufacturing and marketing of eco-friendly specialty paper, serving a wide spectrum of end-use industries through fully integrated",
+      "about": "Manufacturing and marketing of eco-friendly specialty paper Sillverton Industries Limited specializes in the manufacturing and marketing of eco-friendly specialty paper, serving a wide spectrum of end-use industries through fully…",
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2175,7 +2191,8 @@
             "detail": "60% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "sillverton-industries-limited"
     },
     {
       "symbol": "ADD",
@@ -2256,7 +2273,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Distribution and stockist of smartphones, digital devices and consumer technology products Alps Digital Devices Limited is a regional distributor and stockist of a leading global digital device manufacturer, referred to as its Principal.",
+      "about": "Distribution and stockist of smartphones, digital devices and consumer technology products Alps Digital Devices Limited is a regional distributor and stockist of a leading global digital device manufacturer, referred to as its…",
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2296,7 +2313,8 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      }
+      },
+      "slug": "alps-digital-devices-limited"
     },
     {
       "symbol": "DASRA",
@@ -2385,7 +2403,7 @@
           "amount": "21.00"
         }
       ],
-      "about": "Providing healthcare facilities Dasra Healthcare Limited provides healthcare facilities to the people of Bhilwara, Dr Kailash Chandra Kabra and Dr Sangeeta Kabra, our Promoters started Krishna Hospital with 30 beds in the year 1997.",
+      "about": "Providing healthcare facilities Dasra Healthcare Limited provides healthcare facilities to the people of Bhilwara, Dr Kailash Chandra Kabra and Dr Sangeeta Kabra, our Promoters started Krishna Hospital with 30 beds in the year…",
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2425,7 +2443,8 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      }
+      },
+      "slug": "dasra-healthcare-limited"
     },
     {
       "symbol": "ATOMBERG",
@@ -2513,7 +2532,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "R&D-led technology brand focused on building differentiated consumer appliances through proprietary engineering, premium product innovation, and an integrated operating model The Company was founded in 2012 at the Indian Institute of Techno",
+      "about": "R&D-led technology brand focused on building differentiated consumer appliances through proprietary engineering, premium product innovation, and an integrated operating model The Company was founded in 2012 at the Indian…",
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2553,7 +2572,8 @@
             "detail": "32% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "atomberg-technologies-limited"
     },
     {
       "symbol": "PRISMOYO",
@@ -2638,7 +2658,7 @@
           "amount": "233.81"
         }
       ],
-      "about": "Hospitality company that operates a large network of leased and franchised hotels, vacation homes, and living spaces around the world Oravel Stays Limited primarily operates a technology-driven hospitality platform that connects Patrons (ow",
+      "about": "Hospitality company that operates a large network of leased and franchised hotels, vacation homes, and living spaces around the world Oravel Stays Limited primarily operates a technology-driven hospitality platform that connects…",
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2678,7 +2698,8 @@
             "detail": "100% Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "oravel-stays-limited"
     },
     {
       "symbol": "FIBE",
@@ -2756,7 +2777,8 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "social-worth-technologies-limited"
     },
     {
       "symbol": "LALBABA",
@@ -2834,7 +2856,8 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "lalbaba-engineering-limited"
     },
     {
       "symbol": "VERITASFIN",
@@ -2912,7 +2935,8 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "veritas-finance-limited"
     },
     {
       "symbol": "INCRDFIN",
@@ -2990,7 +3014,8 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "incred-holdings-limited"
     },
     {
       "symbol": "9AEL29",
@@ -3068,7 +3093,8 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "adani-enterprises-limited"
     },
     {
       "symbol": "ACOL",
@@ -3146,7 +3172,8 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      }
+      },
+      "slug": "aditya-creative-ornaments-limited"
     },
     {
       "symbol": "MEHTAHITEC",
@@ -3224,7 +3251,8 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      }
+      },
+      "slug": "mehta-hitech-industries-limited"
     }
   ]
 }
