@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T08:56:14.158078Z",
-  "as_of_date": "2026-12-26",
+  "updated_at_utc": "2026-12-27T09:17:46.309050Z",
+  "as_of_date": "2026-12-27",
   "advisor": {
     "firm": "Sahare Financial Services",
     "arn": "ARN-151469",
@@ -23,8 +23,8 @@
     },
     {
       "name": "BSE Sensex",
-      "value": 82141.19,
-      "change_pct": -0.99,
+      "value": 82179.2,
+      "change_pct": -0.95,
       "pe": null
     },
     {
