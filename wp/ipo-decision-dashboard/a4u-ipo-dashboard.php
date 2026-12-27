@@ -1618,24 +1618,51 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
             $data = a4u_ipo_get_data();
             $c = is_array($data['counts'] ?? null) ? $data['counts'] : array();
             $hub_desc = 'Compare ' . (int) ($c['total'] ?? 0) . ' Indian Mainboard & SME IPOs (' . (int) ($c['open'] ?? 0) . ' open, ' . (int) ($c['upcoming'] ?? 0) . ' upcoming) with 5-point verdicts, P/E, ROCE, 3-year financials, lot calculator & official allotment links.';
-            $hub_title = 'IPO Decision Dashboard — Live Mainboard & SME Tracker | Advisor4u';
+            $hub_title = 'IPO Decision Dashboard — Live Mainboard & SME Tracker | Sahare Wealth';
+            add_filter('pre_get_document_title', static function () use ($hub_title) { return $hub_title; }, 1000);
+            add_filter('wpseo_title', static function () use ($hub_title) { return $hub_title; }, 99);
             add_filter('wpseo_metadesc', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('rank_math/frontend/title', static function () use ($hub_title) { return $hub_title; }, 99);
             add_filter('rank_math/frontend/description', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('aioseo_title', static function () use ($hub_title) { return $hub_title; }, 99);
             add_filter('aioseo_description', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('wpseo_opengraph_title', static function () use ($hub_title) { return $hub_title; }, 99);
             add_filter('wpseo_opengraph_desc', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('rank_math/opengraph/facebook/og_title', static function () use ($hub_title) { return $hub_title; }, 99);
             add_filter('rank_math/opengraph/facebook/og_description', static function () use ($hub_desc) { return $hub_desc; }, 99);
             if (!defined('WPSEO_VERSION') && !defined('RANK_MATH_VERSION') && !defined('AIOSEO_VERSION')) {
                 ob_start(static function ($html) use ($hub_desc, $hub_title) {
+                    $html = (string) $html;
+                    $t_tag = '<title>' . esc_html($hub_title) . '</title>';
+                    $t_seen = 0;
+                    $html = preg_replace_callback('/<title\b[^>]*>.*?<\/title>/is', static function () use (&$t_seen, $t_tag) {
+                        return 0 === $t_seen++ ? $t_tag : '';
+                    }, $html);
                     $d_tag = '<meta name="description" content="' . esc_attr($hub_desc) . '" />';
                     $seen = 0;
                     $html = preg_replace_callback('/<meta\b[^>]*\bname\s*=\s*["\']description["\'][^>]*>\s*/i', static function () use (&$seen, $d_tag) {
                         return 0 === $seen++ ? $d_tag . "\n" : '';
-                    }, (string) $html);
+                    }, $html);
                     if (0 === $seen) {
                         $html = preg_replace('/<\/head>/i', $d_tag . "\n</head>", $html, 1);
                     }
-                    $html = preg_replace('/<meta\b[^>]*\bproperty\s*=\s*["\']og:description["\'][^>]*>/i', '<meta property="og:description" content="' . esc_attr($hub_desc) . '" />', (string) $html, 1);
-                    $html = preg_replace('/<meta\b[^>]*\bproperty\s*=\s*["\']og:title["\'][^>]*>/i', '<meta property="og:title" content="' . esc_attr($hub_title) . '" />', (string) $html, 1);
+                    $meta_pairs = array(
+                        array('property', 'og:title', $hub_title),
+                        array('property', 'og:description', $hub_desc),
+                        array('name', 'twitter:title', $hub_title),
+                        array('name', 'twitter:description', $hub_desc),
+                    );
+                    foreach ($meta_pairs as $p) {
+                        $tag = '<meta ' . $p[0] . '="' . $p[1] . '" content="' . esc_attr($p[2]) . '" />';
+                        $found = 0;
+                        $pat = '/<meta\b[^>]*\b' . preg_quote($p[0], '/') . '\s*=\s*["\']' . preg_quote($p[1], '/') . '["\'][^>]*>\s*/i';
+                        $html = preg_replace_callback($pat, static function () use (&$found, $tag) {
+                            return 0 === $found++ ? $tag . "\n" : '';
+                        }, $html);
+                        if (0 === $found) {
+                            $html = preg_replace('/<\/head>/i', $tag . "\n</head>", $html, 1);
+                        }
+                    }
                     return $html;
                 });
             }
@@ -1649,6 +1676,7 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
             $lastmod = preg_match('/^\d{4}-\d{2}-\d{2}/', (string) ($data['updatedIso'] ?? '')) ? substr((string) $data['updatedIso'], 0, 10) : gmdate('Y-m-d');
             status_header(200);
             header('Content-Type: application/xml; charset=UTF-8');
+            header('X-Robots-Tag: noindex, follow');
             header('Cache-Control: public, max-age=1800');
             echo '<' . '?xml version="1.0" encoding="UTF-8"?' . ">\n";
             echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
@@ -1692,7 +1720,7 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
                 $name = (string) ($matched['companyName'] ?? $matched['symbol'] ?? 'IPO');
                 $slug = a4u_ipo_slug($matched);
                 $canon = home_url('/ipo-decision-dashboard/' . $slug . '/');
-                $title = $name . ' IPO Analysis, Price Band, Financials & Allotment — Advisor4u';
+                $title = $name . ' IPO Analysis, Price Band & Allotment | Sahare Wealth';
                 $desc = $name . ' (' . ($matched['segment'] ?? 'Mainboard') . ' ' . ($matched['status'] ?? '') . '): Price Band ' . ($matched['priceBand'] ?? 'TBA') . ', 5-point checklist score ' . (int) ($matched['score']['points'] ?? 0) . '/5, KPIs, 3-year financials, lot tiers & official allotment link.';
 
                 remove_action('template_redirect', 'redirect_canonical');
