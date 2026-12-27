@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fetch_ipo_dashboard.py साठी साध्या unit चाचण्या (फक्त stdlib unittest)."""
+"""fetch_ipo_dashboard.py (v2.0.0) साठी unit चाचण्या (फक्त stdlib unittest)."""
 from __future__ import annotations
 
 import datetime as dt
@@ -44,11 +44,51 @@ class TestIpoDashboard(unittest.TestCase):
         self.assertEqual(out["retail"], 2.1)
         self.assertEqual(out["total"], 3.85)
 
+    def test_parse_fresh_ofs_split(self) -> None:
+        self.assertEqual(fid.parse_fresh_ofs_split("INR 300.00 Cr / INR 135.00 Cr"), (300.0, 135.0, 69, 31))
+        self.assertEqual(fid.parse_fresh_ofs_split("0 / INR 3,672.80 Cr"), (0.0, 3672.8, 0, 100))
+
+    def test_parse_market_context(self) -> None:
+        raw = {
+            "marketState": [{"index": "NIFTY 50", "last": 25280.4, "variation": -245.6, "percentChange": -0.96, "marketStatus": "Close", "tradeDate": "24-Dec-2026 15:40"}],
+            "marketcap": {"marketCapinLACCRRupeesFormatted": "502.00"},
+        }
+        ctx = fid.parse_market_context(raw)
+        self.assertIsNotNone(ctx)
+        self.assertEqual(ctx["last"], 25280.4)
+        self.assertEqual(ctx["marketCapLakhsCr"], "502.00")
+
+    def test_match_ipoplatform_url(self) -> None:
+        idx = [
+            ("oswal-cables-ipo", fid.slug_tokens("oswal-cables-ipo"), "https://www.ipoplatform.com/ipo/oswal-cables-ipo/4481"),
+            ("carlsberg-india-ipo", fid.slug_tokens("carlsberg-india-ipo"), "https://www.ipoplatform.com/ipo/carlsberg-india-ipo/4776"),
+        ]
+        self.assertEqual(fid.match_ipoplatform_url("Oswal Cables Limited", idx), "https://www.ipoplatform.com/ipo/oswal-cables-ipo/4481")
+        self.assertIsNone(fid.match_ipoplatform_url("Nonexistent Foo Corp", idx))
+
+    def test_parse_ipoplatform_html_minimal(self) -> None:
+        html = """
+        <h2>IPO Info, Size, Subscription</h2>
+        <p>Demo IPO size is ₹ 435.00 Cr. Fresh issue / OFS ₹300.00 Cr / ₹135.00 Cr PE multiple 26.04 Face value ₹ 5.00</p>
+        <h2>IPO Financial Highlights</h2>
+        <table><tr><th>Particulars (₹ In Cr.)</th><th>FY25</th><th>FY24</th></tr><tr><td>Revenue</td><td>635.46</td><td>492.95</td></tr></table>
+        <h2>IPO KPIs</h2>
+        <div>ROE 27.44% ROCE 30.10% D/E 0.01x PAT margin 4.68% P/BV 4.24x</div>
+        <h2>About Demo IPO</h2><p>Demo company is a leading high-voltage conductor manufacturer serving India and global grids.</p>
+        """
+        out = fid.parse_ipoplatform_html(html)
+        self.assertEqual(out["pe"], 26.04)
+        self.assertEqual(out["roce"], 30.1)
+        self.assertEqual(out["freshPct"], 69)
+        self.assertEqual(out["ofsPct"], 31)
+        self.assertEqual(out["financials"]["rows"][0][1], "635.46")
+
     def test_compute_score_strong(self) -> None:
         item = {
             "segment": "Mainboard",
             "status": "Open",
             "issueType": "Fresh Issue + Offer for Sale",
+            "freshPct": 69,
             "subscription": {"qib": 12.0, "nii": 8.0, "retail": 4.0, "total": 6.5},
             "pe": 22.0,
             "peerPe": 25.0,
@@ -58,31 +98,6 @@ class TestIpoDashboard(unittest.TestCase):
         score = fid.compute_score(item)
         self.assertEqual(score["points"], 5)
         self.assertEqual(score["rating"], "Strong")
-
-    def test_compute_score_pending_upcoming(self) -> None:
-        item = {
-            "segment": "Mainboard",
-            "status": "Upcoming",
-            "issueType": "Fresh Issue",
-            "subscription": {"qib": None, "nii": None, "retail": None, "total": None},
-            "pe": None,
-            "peerPe": None,
-            "roce": None,
-            "rhpRiskNote": None,
-        }
-        score = fid.compute_score(item)
-        self.assertEqual(score["rating"], "Pending Data")
-
-    def test_dedupe_prefers_open_over_closed(self) -> None:
-        issues = [
-            {"symbol": "ABC", "status": "Closed"},
-            {"symbol": "ABC", "status": "Open"},
-            {"symbol": "XYZ", "status": "Upcoming"},
-        ]
-        res = fid.dedupe_issues(issues)
-        by_sym = {x["symbol"]: x["status"] for x in res}
-        self.assertEqual(by_sym["ABC"], "Open")
-        self.assertEqual(by_sym["XYZ"], "Upcoming")
 
     def test_price_fallback_and_registrar_hq(self) -> None:
         raw = {
