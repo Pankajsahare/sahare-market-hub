@@ -136,6 +136,32 @@ REGISTRAR_LINKS: list[dict[str, str]] = [
     },
 ]
 
+EXTENDED_REGISTRAR_URLS: tuple[tuple[tuple[str, ...], str], ...] = (
+    (("kfin", "karvy"), "https://ipostatus.kfintech.com/"),
+    (("mufg", "link intime", "linkintime"), "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"),
+    (("bigshare",), "https://ipo.bigshareonline.com/IPO_Status.html"),
+    (("cameo",), "https://ipo.cameoindia.com/"),
+    (("purva",), "https://www.purvashare.com/investor-service/ipo-query"),
+    (("skyline",), "https://www.skylinerta.com/ipo.php"),
+)
+
+
+def is_equity_ipo(raw: dict[str, Any]) -> bool:
+    """NCD / बॉन्ड / डिबेंचर नोंदी (उदा. '9AEL29') इक्विटी IPO बोर्डातून वगळतो."""
+    sym = clean_text(raw.get("symbol")).upper()
+    if not sym:
+        return False
+    # NSE NCD/Bond symbols typically start with coupon digits (e.g. 9AEL29, 85IIFL28)
+    if re.match(r"^\d+[A-Z0-9]+$", sym) and len(sym) >= 5:
+        return False
+    series = clean_text(raw.get("series") or raw.get("securityType")).upper()
+    if series in ("NC", "NCD", "BOND", "DEBT", "GS", "TB", "SG"):
+        return False
+    issue_type = clean_text(raw.get("issueType")).lower()
+    if any(k in issue_type for k in ("ncd", "debenture", "bond", "debt")):
+        return False
+    return True
+
 
 def parse_nse_date(raw: str | None) -> dt.date | None:
     """NSE तारखा (उदा. '28-Dec-2026', '24-DEC-2026', '2026-12-28') date मध्ये बदलतो."""
@@ -497,7 +523,9 @@ def compute_score(item: dict[str, Any]) -> dict[str, Any]:
     evaluated = 0
 
     # 1. संस्थात्मक मागणी (QIB / Total)
-    if qib is not None or (total is not None and total > 0):
+    # Treat 0.0 placeholders when no real bids are recorded (or issue is Upcoming) as pending, NOT fail.
+    has_bid_signal = (qib is not None and qib > 0) or (total is not None and total > 0)
+    if has_bid_signal and item.get("status") != "Upcoming":
         evaluated += 1
         if (qib is not None and qib >= 5.0) or (total is not None and total >= 3.0):
             points += 1
@@ -510,7 +538,8 @@ def compute_score(item: dict[str, Any]) -> dict[str, Any]:
         checks.append({"label": "Institutional Demand", "state": "pending", "detail": "Awaiting live bids"})
 
     # 2. रिटेल + NII सहभाग
-    if nii is not None or retail is not None:
+    has_part_signal = (nii is not None and nii > 0) or (retail is not None and retail > 0) or (total is not None and total > 0)
+    if has_part_signal and item.get("status") != "Upcoming":
         evaluated += 1
         if (retail or 0) >= 1.5 and (nii or 0) >= 2.0:
             points += 1
@@ -569,9 +598,11 @@ def compute_score(item: dict[str, Any]) -> dict[str, Any]:
     else:
         checks.append({"label": "Issue Structure & Risk", "state": "warn", "detail": "Review RHP objects of issue"})
 
-    if evaluated <= 1 and points == 0:
+    if evaluated <= 1:
         rating = "Pending Data"
     elif evaluated <= 2 and item.get("status") == "Upcoming":
+        rating = "Pending Data"
+    elif re.search(r"\b(invit|reit)\b", str(item.get("companyName") or ""), re.I) and pe is None and roce is None:
         rating = "Pending Data"
     elif points >= 4:
         rating = "Strong"
@@ -723,10 +754,9 @@ def parse_market_context(ms_raw: dict[str, Any] | None) -> dict[str, Any] | None
 def registrar_url_for(name: str | None) -> str:
     """रजिस्ट्रार नावावरून अधिकृत अलॉटमेंट लिंक देतो."""
     low = (name or "").lower()
-    if "kfin" in low or "karvy" in low:
-        return REGISTRAR_LINKS[0]["url"]
-    if "mufg" in low or "link intime" in low or "linkintime" in low:
-        return REGISTRAR_LINKS[1]["url"]
+    for keywords, url in EXTENDED_REGISTRAR_URLS:
+        if any(k in low for k in keywords):
+            return url
     return REGISTRAR_LINKS[3]["url"]
 
 
@@ -955,14 +985,14 @@ def fetch_dashboard(fetch_details: bool = True, enrich_financials: bool = True, 
         return res
 
     past_sorted = sorted(
-        [x for x in past_list if isinstance(x, dict) and x.get("symbol")],
+        [x for x in past_list if isinstance(x, dict) and is_equity_ipo(x)],
         key=lambda x: parse_nse_date(x.get("ipoEndDate")) or dt.date.min,
         reverse=True,
     )[:max_past]
 
     normalized: list[dict[str, Any]] = []
     for idx, raw in enumerate(cur_list):
-        if not isinstance(raw, dict) or not raw.get("symbol"):
+        if not isinstance(raw, dict) or not is_equity_ipo(raw):
             continue
         sym = clean_text(raw["symbol"]).upper()
         name = clean_text(raw.get("companyName") or sym)
@@ -974,7 +1004,7 @@ def fetch_dashboard(fetch_details: bool = True, enrich_financials: bool = True, 
         normalized.append(normalize_issue(raw, "Open", today_ist, ov, det, maybe_enrich(name, ov)))
 
     for idx, raw in enumerate(upc_list):
-        if not isinstance(raw, dict) or not raw.get("symbol"):
+        if not isinstance(raw, dict) or not is_equity_ipo(raw):
             continue
         sym = clean_text(raw["symbol"]).upper()
         name = clean_text(raw.get("companyName") or sym)
@@ -1007,7 +1037,7 @@ def fetch_dashboard(fetch_details: bool = True, enrich_financials: bool = True, 
     issues.sort(
         key=lambda x: (
             status_order.get(x["status"], 9),
-            x["endIso"] or "9999-99-99" if x["status"] in ("Open", "Upcoming") else "",
+            (x["endIso"] or "9999-99-99") if x["status"] in ("Open", "Upcoming") else -int((x["endIso"] or "0000-00-00").replace("-", "")),
         )
     )
 
@@ -1030,7 +1060,6 @@ def fetch_dashboard(fetch_details: bool = True, enrich_financials: bool = True, 
         "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
         "marketContext": market_context,
         "counts": counts,
-        "referencePlatforms": REFERENCE_PLATFORMS,
         "registrars": REGISTRAR_LINKS,
         "issues": issues,
     }

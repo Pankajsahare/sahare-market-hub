@@ -124,6 +124,42 @@ class TestIpoDashboard(unittest.TestCase):
         self.assertEqual(item["registrar"], "MUFG Intime (Link Intime)")
         self.assertEqual(item["minInvestment"], 153 * 98)
 
+    def test_is_equity_ipo_filters_ncds(self) -> None:
+        self.assertFalse(fid.is_equity_ipo({"symbol": "9AEL29", "companyName": "Adani Enterprises Limited"}))
+        self.assertFalse(fid.is_equity_ipo({"symbol": "TESTBOND", "series": "NCD"}))
+        self.assertTrue(fid.is_equity_ipo({"symbol": "OSWALCABLE", "series": "EQ", "issueType": "Book Building"}))
+
+    def test_registrar_url_bigshare(self) -> None:
+        self.assertEqual(fid.registrar_url_for("Bigshare Services Private Limited"), "https://ipo.bigshareonline.com/IPO_Status.html")
+        self.assertEqual(fid.registrar_url_for("MUFG Intime India Private Limited"), "https://in.mpms.mufg.com/Initial_Offer/public-issues.html")
+
+    def test_zero_sub_and_low_eval_are_pending_data(self) -> None:
+        ecofuel = {
+            "symbol": "ECOFUEL",
+            "companyName": "Eco Fuel Systems (India) Limited",
+            "segment": "SME",
+            "status": "Closed",
+            "issueType": "Fresh Issue",
+            "freshPct": None,
+            "subscription": {"qib": 0.0, "nii": 0.0, "retail": None, "total": 0.0},
+            "pe": None,
+            "roce": None,
+        }
+        sc = fid.compute_score(ecofuel)
+        self.assertEqual(sc["rating"], "Pending Data")
+        invit = {
+            "symbol": "NDRINVIT",
+            "companyName": "NDR InvIT Trust",
+            "segment": "Mainboard",
+            "status": "Closed",
+            "issueType": "Offer for Sale + Fresh Issue",
+            "freshPct": 60,
+            "subscription": {"qib": 0.73, "nii": 0.34, "retail": None, "total": 0.55},
+            "pe": None,
+            "roce": None,
+        }
+        self.assertEqual(fid.compute_score(invit)["rating"], "Pending Data")
+
 
 if __name__ == "__main__":
     unittest.main()

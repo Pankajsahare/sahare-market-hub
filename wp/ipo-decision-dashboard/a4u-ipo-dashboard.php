@@ -1,7 +1,19 @@
 <?php
 /**
  * A4U | IPO Decision Dashboard & Dynamic Per-IPO Pages (Shortcode: [a4u_ipo_dashboard])
- * Version: 3.0.0
+ * Version: 3.1.0
+ *
+ * बदल (v3.1.0):
+ *  - Performance/CLS: PHP मधूनच पहिला सक्रिय टॅब (`Open` -> `Upcoming` -> `All`) व `hidden` अवस्था सेट करून
+ *    लोडवेळी सर्व 28 कार्ड्स लपवताना होणारा layout shift (CLS) थांबवला.
+ *  - Performance: `onScroll()` मधून forced synchronous layout thrashing (`syncLayout` + `setTimeout`) काढले.
+ *  - CSS fixes: `[hidden]{display:none!important}` (रिकाम्या `Loaded:` badge चा बग दुरुस्त), Astra theme `table { margin:0!important }`,
+ *    FAQ accordion पूर्ण रुंदी (`max-width:none`) Allotment Portals व CTA शी संरेखित.
+ *  - Dynamic Lot Calculator defaults: hardcoded `106/141` ऐवजी पहिल्या उपलब्ध `Open`/`Upcoming` IPO वरून आपोआप.
+ *  - Caching: cached snapshot असताना `wp_safe_remote_get` timeout 3s (cold cache 5s).
+ *  - SEO: Hub पानासाठी dedicated meta description; dynamic detail पानांसाठी `og:*`, `twitter:*`,
+ *    Yoast SEO / Rank Math / AIOSEO filter hooks.
+ *  - Registrars: Bigshare, Cameo, Purva, Skyline अधिकृत allotment लिंक्स सपोर्ट.
  *
  * बदल (v3.0.0):
  *  - S1: डेटा स्रोत `cdn.jsdelivr.net` (प्राथमिक, workflow auto-purge) + `raw.githubusercontent.com` fallback;
@@ -23,7 +35,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
-    define('A4U_IPO_DASHBOARD_VERSION', '3.0.0');
+    define('A4U_IPO_DASHBOARD_VERSION', '3.1.0');
 
     add_action('customize_save_after', 'a4u_ipo_flush_caches');
     add_action('switch_theme', 'a4u_ipo_flush_caches');
@@ -83,14 +95,16 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
         $next_key = 'a4u_ipo_data_next_' . $v;
 
         if (!get_transient($next_key) || empty($snap['issues']) || (int) ($snap['schemaVersion'] ?? 0) < 2) {
-            set_transient($next_key, 1, 120);
+            set_transient($next_key, 1, 180);
+            $has_cache = !empty($snap['issues']);
+            $timeout = $has_cache ? 3 : 5;
             $sources = array(
                 'https://cdn.jsdelivr.net/gh/Pankajsahare/sahare-market-hub@main/data/ipo_dashboard.json',
                 'https://raw.githubusercontent.com/Pankajsahare/sahare-market-hub/main/data/ipo_dashboard.json',
             );
             foreach ($sources as $url) {
                 $res = wp_safe_remote_get($url, array(
-                    'timeout' => 6,
+                    'timeout' => $timeout,
                     'limit_response_size' => 1572864,
                 ));
                 if (!is_wp_error($res) && (int) wp_remote_retrieve_response_code($res) === 200) {
@@ -207,6 +221,7 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
 
         $raw = '
 #a4u-ipo-decision-dashboard{display:flow-root;position:relative;overflow-x:clip;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0f172a;line-height:1.5;background:linear-gradient(#061428,#061428) top/100% var(--ipo-topfill,420px) no-repeat,#f4f7fb}
+#a4u-ipo-decision-dashboard [hidden]{display:none!important}
 #a4u-ipo-decision-dashboard>.sw-sec,#a4u-ipo-decision-dashboard>nav{max-width:none!important;width:100%!important;margin-inline:0!important;box-sizing:border-box}
 #a4u-ipo-decision-dashboard .sw-in{max-width:1280px;margin-inline:auto;padding-inline:20px;box-sizing:border-box}
 #a4u-ipo-decision-dashboard .ipo-hero{background:radial-gradient(900px 420px at 88% 12%,rgba(242,201,76,.14),transparent 62%),linear-gradient(180deg,#061428 0%,#0b1f3b 100%);color:#f8fafc;padding:34px 0 32px;position:relative}
@@ -333,7 +348,7 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
 #a4u-ipo-decision-dashboard .ipo-chip-k{font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:#64748b;font-weight:700}
 #a4u-ipo-decision-dashboard .ipo-chip-v{font-size:13px;font-weight:800;color:#061428;font-variant-numeric:tabular-nums;margin-top:1px}
 #a4u-ipo-decision-dashboard .ipo-fin-wrap,#a4u-ipo-decision-dashboard .ipo-table-wrap{margin-top:10px;width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #e2e8f0;border-radius:10px;box-sizing:border-box;background:#fff}
-#a4u-ipo-decision-dashboard .ipo-fin-tbl,#a4u-ipo-decision-dashboard .ipo-table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+#a4u-ipo-decision-dashboard .ipo-fin-tbl,#a4u-ipo-decision-dashboard .ipo-table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums;margin:0!important;border:0!important}
 #a4u-ipo-decision-dashboard .ipo-fin-tbl th,#a4u-ipo-decision-dashboard .ipo-fin-tbl td,#a4u-ipo-decision-dashboard .ipo-table th,#a4u-ipo-decision-dashboard .ipo-table td{padding:8px 10px;border-bottom:1px solid #e2e8f0;text-align:right;white-space:nowrap}
 #a4u-ipo-decision-dashboard .ipo-fin-tbl th:first-child,#a4u-ipo-decision-dashboard .ipo-fin-tbl td:first-child,#a4u-ipo-decision-dashboard .ipo-table th:first-child,#a4u-ipo-decision-dashboard .ipo-table td:first-child{text-align:left;font-weight:700;color:#0f172a}
 #a4u-ipo-decision-dashboard .ipo-fin-tbl th,#a4u-ipo-decision-dashboard .ipo-table th{background:#f1f5f9;color:#334155;font-size:11px;text-transform:uppercase;letter-spacing:.03em}
@@ -378,7 +393,7 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
 #a4u-ipo-decision-dashboard .ipo-chk-num{font-size:12px;font-weight:800;color:#8a6508;background:#fef3c7;display:inline-flex;width:26px;height:26px;border-radius:999px;align-items:center;justify-content:center;margin-bottom:8px}
 #a4u-ipo-decision-dashboard .ipo-chk-card h3{margin:0 0 6px;font-size:14px;color:#061428}
 #a4u-ipo-decision-dashboard .ipo-chk-card p{margin:0;font-size:12.5px;color:#475569}
-#a4u-ipo-decision-dashboard .ipo-faq-list{display:grid;gap:10px;max-width:920px}
+#a4u-ipo-decision-dashboard .ipo-faq-list{display:grid;gap:10px;max-width:none}
 #a4u-ipo-decision-dashboard .ipo-faq-item{background:#fff;border:1px solid #d7e0ea;border-radius:12px;padding:14px 18px}
 #a4u-ipo-decision-dashboard .ipo-faq-item summary{cursor:pointer;font-size:14.5px;font-weight:700;color:#061428}
 #a4u-ipo-decision-dashboard .ipo-faq-item div{margin-top:8px;font-size:13.5px;color:#334155}
@@ -444,6 +459,25 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
       return id ? root.querySelector("#" + id) : null;
     }).filter(Boolean);
 
+    var lastObstacle = -1;
+    function getTopObstacle(){
+      var hBot = 0;
+      if (swh && swh.offsetHeight > 0) {
+        var hs = window.getComputedStyle(swh);
+        if (hs.display !== "none" && hs.visibility !== "hidden" && parseFloat(hs.opacity || "1") > 0.05) {
+          hBot = Math.max(0, swh.getBoundingClientRect().bottom);
+        }
+      }
+      var aBot = 0;
+      if (adminBar && adminBar.offsetHeight > 0) {
+        var as = window.getComputedStyle(adminBar);
+        if (as.display !== "none" && as.visibility !== "hidden") {
+          aBot = Math.max(0, adminBar.getBoundingClientRect().bottom);
+        }
+      }
+      return Math.round(Math.max(hBot, aBot, 0));
+    }
+
     function syncLayout(){
       try{
         var rRect = root.getBoundingClientRect();
@@ -456,35 +490,27 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
             hBot = Math.max(0, swh.getBoundingClientRect().bottom);
           }
         }
-        var aBot = 0;
-        if (adminBar && adminBar.offsetHeight > 0) {
-          var as = window.getComputedStyle(adminBar);
-          if (as.display !== "none" && as.visibility !== "hidden") {
-            aBot = Math.max(0, adminBar.getBoundingClientRect().bottom);
-          }
-        }
-        var topObstacle = Math.max(hBot, aBot, 0);
-
+        var topObstacle = getTopObstacle();
         if (window.scrollY < 2 && hBot > 0) {
           var needPad = Math.min(200, Math.max(0, Math.round(hBot - baseTop)));
-          root.style.paddingTop = needPad + "px";
+          if (needPad !== curPad) root.style.paddingTop = needPad + "px";
         }
         if (hero) {
           var hRect = hero.getBoundingClientRect();
           var fill = Math.max(240, Math.round(hRect.bottom - root.getBoundingClientRect().top));
           root.style.setProperty("--ipo-topfill", fill + "px");
         }
-        if (subnav) {
-          subnav.style.top = Math.round(topObstacle) + "px";
+        if (subnav && topObstacle !== lastObstacle) {
+          lastObstacle = topObstacle;
+          subnav.style.top = topObstacle + "px";
         }
       } catch(e){}
     }
 
     var settleTimer = 0;
     function scheduleSettle(){
-      syncLayout();
       if (settleTimer) window.clearTimeout(settleTimer);
-      settleTimer = window.setTimeout(syncLayout, 280);
+      settleTimer = window.setTimeout(syncLayout, 200);
     }
 
     var ticking = false;
@@ -492,9 +518,13 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(function(){
-        scheduleSettle();
+        var topObs = getTopObstacle();
+        if (subnav && topObs !== lastObstacle) {
+          lastObstacle = topObs;
+          subnav.style.top = topObs + "px";
+        }
         var activeId = "";
-        var probe = 190;
+        var probe = Math.max(150, topObs + 70);
         for (var i = 0; i < sections.length; i++) {
           if (sections[i].getBoundingClientRect().top <= probe) {
             activeId = sections[i].id;
@@ -1068,6 +1098,20 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
         $wa_url = 'https://wa.me/917264929001?text=' . rawurlencode('Hi Advisor4u, I need help evaluating an upcoming IPO or checking allotment guidance.');
 
         // Decision highlights स्वतः काढा
+        $default_status = ((int) ($counts['open'] ?? 0) > 0) ? 'Open' : (((int) ($counts['upcoming'] ?? 0) > 0) ? 'Upcoming' : 'All');
+        $calc_default_price = 106.0;
+        $calc_default_lot = 141;
+        $calc_default_name = '';
+        foreach ($issues as $it) {
+            $ist = (string) ($it['status'] ?? '');
+            if (($ist === 'Open' || $ist === 'Upcoming') && !empty($it['priceHigh']) && !empty($it['lotSize'])) {
+                $calc_default_price = (float) $it['priceHigh'];
+                $calc_default_lot = (int) $it['lotSize'];
+                $calc_default_name = (string) ($it['companyName'] ?? '');
+                break;
+            }
+        }
+
         $strong_cnt = 0;
         $fresh100_cnt = 0;
         $best_roce = null;
@@ -1238,11 +1282,11 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
       <div class="ipo-toolbar">
         <div class="ipo-toolbar-row">
           <div class="ipo-tabs" role="tablist" aria-label="IPO Status">
-            <button type="button" class="ipo-tab" role="tab" data-tab="Open" aria-selected="true">Open <span class="ipo-tab-cnt"><?php echo (int) ($counts['open'] ?? 0); ?></span></button>
-            <button type="button" class="ipo-tab" role="tab" data-tab="Upcoming" aria-selected="false">Upcoming <span class="ipo-tab-cnt"><?php echo (int) ($counts['upcoming'] ?? 0); ?></span></button>
+            <button type="button" class="ipo-tab" role="tab" data-tab="Open" aria-selected="<?php echo $default_status === 'Open' ? 'true' : 'false'; ?>">Open <span class="ipo-tab-cnt"><?php echo (int) ($counts['open'] ?? 0); ?></span></button>
+            <button type="button" class="ipo-tab" role="tab" data-tab="Upcoming" aria-selected="<?php echo $default_status === 'Upcoming' ? 'true' : 'false'; ?>">Upcoming <span class="ipo-tab-cnt"><?php echo (int) ($counts['upcoming'] ?? 0); ?></span></button>
             <button type="button" class="ipo-tab" role="tab" data-tab="Closed" aria-selected="false">Closed <span class="ipo-tab-cnt"><?php echo (int) ($counts['closed'] ?? 0); ?></span></button>
             <button type="button" class="ipo-tab" role="tab" data-tab="Listed" aria-selected="false">Listed <span class="ipo-tab-cnt"><?php echo (int) ($counts['listed'] ?? 0); ?></span></button>
-            <button type="button" class="ipo-tab" role="tab" data-tab="All" aria-selected="false">All <span class="ipo-tab-cnt"><?php echo (int) ($counts['total'] ?? 0); ?></span></button>
+            <button type="button" class="ipo-tab" role="tab" data-tab="All" aria-selected="<?php echo $default_status === 'All' ? 'true' : 'false'; ?>">All <span class="ipo-tab-cnt"><?php echo (int) ($counts['total'] ?? 0); ?></span></button>
           </div>
           <input id="ipo-search-input" class="ipo-search" type="search" placeholder="Search company, symbol, registrar..." aria-label="Search IPO by company or symbol">
         </div>
@@ -1286,8 +1330,9 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
             $p_high = $ipo['priceHigh'] ?? null;
             $lot_sz = $ipo['lotSize'] ?? null;
             $search_blob = $name . ' ' . $sym . ' ' . $seg . ' ' . $st . ' ' . ($ipo['registrar'] ?? '');
+            $card_hidden = ($default_status !== 'All' && $st !== $default_status) ? ' hidden' : '';
         ?>
-        <article class="ipo-card <?php echo esc_attr(a4u_ipo_card_accent($rating)); ?>" data-status="<?php echo esc_attr($st); ?>" data-segment="<?php echo esc_attr($seg); ?>" data-rating="<?php echo esc_attr($rating); ?>" data-search="<?php echo esc_attr($search_blob); ?>">
+        <article class="ipo-card <?php echo esc_attr(a4u_ipo_card_accent($rating)); ?>" data-status="<?php echo esc_attr($st); ?>" data-segment="<?php echo esc_attr($seg); ?>" data-rating="<?php echo esc_attr($rating); ?>" data-search="<?php echo esc_attr($search_blob); ?>"<?php echo $card_hidden; ?>>
           <div class="ipo-card-top">
             <div>
               <h3 class="ipo-name"><a class="ipo-name-link" href="<?php echo esc_url($detail_url); ?>" data-sw-cta="ipo_card_to_detail"><?php echo esc_html($name); ?></a></h3>
@@ -1435,8 +1480,9 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
                 $k = is_array($ipo['kpis'] ?? null) ? $ipo['kpis'] : array();
                 $sb = is_array($ipo['subscription'] ?? null) ? $ipo['subscription'] : array();
                 $blob = ($ipo['companyName'] ?? '') . ' ' . $sym . ' ' . $seg . ' ' . $st . ' ' . ($ipo['registrar'] ?? '');
+                $row_hidden = ($default_status !== 'All' && $st !== $default_status) ? ' hidden' : '';
             ?>
-            <tr class="ipo-cmp-row" data-status="<?php echo esc_attr($st); ?>" data-segment="<?php echo esc_attr($seg); ?>" data-rating="<?php echo esc_attr($rt); ?>" data-search="<?php echo esc_attr($blob); ?>">
+            <tr class="ipo-cmp-row" data-status="<?php echo esc_attr($st); ?>" data-segment="<?php echo esc_attr($seg); ?>" data-rating="<?php echo esc_attr($rt); ?>" data-search="<?php echo esc_attr($blob); ?>"<?php echo $row_hidden; ?>>
               <td><a class="ipo-name-link" href="/ipo-decision-dashboard/<?php echo esc_attr($slug); ?>/"><?php echo esc_html((string) ($ipo['companyName'] ?? $sym)); ?></a></td>
               <td><?php echo esc_html($seg); ?></td>
               <td><?php echo esc_html($st); ?></td>
@@ -1465,7 +1511,7 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
           <p class="ipo-sub">Click “Calculator” on any IPO card—or enter values manually—to check blocked amount, Retail/sHNI/bHNI eligibility, and listing-day P&amp;L.</p>
         </div>
       </div>
-      <?php echo a4u_ipo_render_calculator(106, 141, ''); ?>
+      <?php echo a4u_ipo_render_calculator($calc_default_price, $calc_default_lot, $calc_default_name); ?>
     </div>
   </section>
 
@@ -1566,6 +1612,36 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
 
     $a4u_ipo_path = trim((string) wp_parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
 
+    // 0) Hub page SEO meta description (replaces generic sitewide description)
+    if ($a4u_ipo_path === 'ipo-decision-dashboard') {
+        add_action('template_redirect', static function () {
+            $data = a4u_ipo_get_data();
+            $c = is_array($data['counts'] ?? null) ? $data['counts'] : array();
+            $hub_desc = 'Compare ' . (int) ($c['total'] ?? 0) . ' Indian Mainboard & SME IPOs (' . (int) ($c['open'] ?? 0) . ' open, ' . (int) ($c['upcoming'] ?? 0) . ' upcoming) with 5-point verdicts, P/E, ROCE, 3-year financials, lot calculator & official allotment links.';
+            $hub_title = 'IPO Decision Dashboard — Live Mainboard & SME Tracker | Advisor4u';
+            add_filter('wpseo_metadesc', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('rank_math/frontend/description', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('aioseo_description', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('wpseo_opengraph_desc', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            add_filter('rank_math/opengraph/facebook/og_description', static function () use ($hub_desc) { return $hub_desc; }, 99);
+            if (!defined('WPSEO_VERSION') && !defined('RANK_MATH_VERSION') && !defined('AIOSEO_VERSION')) {
+                ob_start(static function ($html) use ($hub_desc, $hub_title) {
+                    $d_tag = '<meta name="description" content="' . esc_attr($hub_desc) . '" />';
+                    $seen = 0;
+                    $html = preg_replace_callback('/<meta\b[^>]*\bname\s*=\s*["\']description["\'][^>]*>\s*/i', static function () use (&$seen, $d_tag) {
+                        return 0 === $seen++ ? $d_tag . "\n" : '';
+                    }, (string) $html);
+                    if (0 === $seen) {
+                        $html = preg_replace('/<\/head>/i', $d_tag . "\n</head>", $html, 1);
+                    }
+                    $html = preg_replace('/<meta\b[^>]*\bproperty\s*=\s*["\']og:description["\'][^>]*>/i', '<meta property="og:description" content="' . esc_attr($hub_desc) . '" />', (string) $html, 1);
+                    $html = preg_replace('/<meta\b[^>]*\bproperty\s*=\s*["\']og:title["\'][^>]*>/i', '<meta property="og:title" content="' . esc_attr($hub_title) . '" />', (string) $html, 1);
+                    return $html;
+                });
+            }
+        }, -30);
+    }
+
     // 1) Dynamic XML sitemap
     if ($a4u_ipo_path === 'ipo-sitemap.xml') {
         add_action('template_redirect', static function () {
@@ -1622,6 +1698,21 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
                 remove_action('template_redirect', 'redirect_canonical');
                 remove_action('wp_head', 'rel_canonical');
                 add_filter('pre_get_document_title', static function () use ($title) { return $title; }, 1000);
+                add_filter('wpseo_title', static function () use ($title) { return $title; }, 1000);
+                add_filter('wpseo_metadesc', static function () use ($desc) { return $desc; }, 1000);
+                add_filter('wpseo_canonical', static function () use ($canon) { return $canon; }, 1000);
+                add_filter('wpseo_opengraph_title', static function () use ($title) { return $title; }, 1000);
+                add_filter('wpseo_opengraph_desc', static function () use ($desc) { return $desc; }, 1000);
+                add_filter('wpseo_opengraph_url', static function () use ($canon) { return $canon; }, 1000);
+                add_filter('rank_math/frontend/title', static function () use ($title) { return $title; }, 1000);
+                add_filter('rank_math/frontend/description', static function () use ($desc) { return $desc; }, 1000);
+                add_filter('rank_math/frontend/canonical', static function () use ($canon) { return $canon; }, 1000);
+                add_filter('rank_math/opengraph/facebook/og_title', static function () use ($title) { return $title; }, 1000);
+                add_filter('rank_math/opengraph/facebook/og_description', static function () use ($desc) { return $desc; }, 1000);
+                add_filter('rank_math/opengraph/facebook/og_url', static function () use ($canon) { return $canon; }, 1000);
+                add_filter('aioseo_title', static function () use ($title) { return $title; }, 1000);
+                add_filter('aioseo_description', static function () use ($desc) { return $desc; }, 1000);
+                add_filter('aioseo_canonical_url', static function () use ($canon) { return $canon; }, 1000);
 
                 add_action('wp_head', static function () use ($canon, $name, $desc, $matched) {
                     $bc = array(
@@ -1661,6 +1752,24 @@ if (!defined('A4U_IPO_DASHBOARD_VERSION')) {
                     }, (string) $html);
                     if (0 === $seen_d) {
                         $html = preg_replace('/<\/head>/i', $d_tag . "\n</head>", $html, 1);
+                    }
+                    $og_pairs = array(
+                        array('property', 'og:title', $title),
+                        array('property', 'og:description', $desc),
+                        array('property', 'og:url', $canon),
+                        array('name', 'twitter:title', $title),
+                        array('name', 'twitter:description', $desc),
+                    );
+                    foreach ($og_pairs as $p) {
+                        $tag = '<meta ' . $p[0] . '="' . $p[1] . '" content="' . esc_attr($p[2]) . '" />';
+                        $found = 0;
+                        $pat = '/<meta\b[^>]*\b' . preg_quote($p[0], '/') . '\s*=\s*["\']' . preg_quote($p[1], '/') . '["\'][^>]*>\s*/i';
+                        $html = preg_replace_callback($pat, static function () use (&$found, $tag) {
+                            return 0 === $found++ ? $tag . "\n" : '';
+                        }, (string) $html);
+                        if (0 === $found) {
+                            $html = preg_replace('/<\/head>/i', $tag . "\n</head>", $html, 1);
+                        }
                     }
                     return $html;
                 });
