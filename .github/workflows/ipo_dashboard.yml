@@ -1,0 +1,62 @@
+# IPO Decision Dashboard — सोमवार ते शुक्रवार दिवसातून 3 वेळा (IST) NSE डेटा आणतो
+#   scripts/fetch_ipo_dashboard.py → data/ipo_dashboard.json (+ S3 Google Sheet CSV merge)
+#   S1 Telegram अलर्ट: Repo Variable IPO_TG_SEND_ENABLED = true केल्यावरच पाठवला जाईल (आधी चाचणी घ्या).
+# हाताने चालवायचे असल्यास: Actions टॅब → "Update IPO Decision Dashboard" → "Run workflow"
+name: Update IPO Decision Dashboard
+
+on:
+  schedule:
+    - cron: "45 4 * * 1-5"    # 10:15 AM IST (Mon-Fri)
+    - cron: "15 9 * * 1-5"    # 02:45 PM IST (Mon-Fri)
+    - cron: "10 12 * * 1-5"   # 05:40 PM IST (Mon-Fri)
+  workflow_dispatch:
+    inputs:
+      send_telegram:
+        description: "Send due Telegram IPO alerts? (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ipo-dashboard-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IPO_OVERRIDES_SHEET_CSV_URL: ${{ vars.IPO_OVERRIDES_SHEET_CSV_URL }}
+      IPO_TG_SEND_ENABLED: ${{ github.event.inputs.send_telegram || vars.IPO_TG_SEND_ENABLED || 'false' }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest tests/test_fetch_ipo_dashboard.py -v
+
+      - name: Fetch IPO data and build JSON
+        run: python scripts/fetch_ipo_dashboard.py --send-telegram
+
+      - name: Commit if changed and purge jsDelivr
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/ipo_dashboard.json data/ipo_tg_state.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "Update IPO decision dashboard data"
+            git pull --rebase
+            git push
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/data/ipo_dashboard.json")
+            echo "jsDelivr purge HTTP $code for data/ipo_dashboard.json"
+          fi
