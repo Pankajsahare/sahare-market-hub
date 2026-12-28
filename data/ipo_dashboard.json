@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAtIst": "29 Dec 2026, 01:31 IST",
-  "updatedIso": "2026-12-29T01:31:55.200410+05:30",
+  "updatedAtIst": "29 Dec 2026, 03:49 IST",
+  "updatedIso": "2026-12-29T03:49:22.098093+05:30",
   "dataNotice": "Indicative snapshot compiled from exchange feeds and public IPO filings/summaries. Always verify final figures in the official DRHP/RHP and registrar portals.",
   "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
   "marketContext": {
@@ -17,8 +17,8 @@
     "total": 32,
     "open": 4,
     "upcoming": 0,
-    "closed": 5,
-    "listed": 23,
+    "closed": 4,
+    "listed": 24,
     "mainboard": 24,
     "sme": 8,
     "enriched": 20
@@ -925,85 +925,6 @@
       }
     },
     {
-      "symbol": "ECOFUEL",
-      "slug": "eco-fuel-systems-india-limited",
-      "companyName": "Eco Fuel Systems (India) Limited",
-      "segment": "SME",
-      "status": "Closed",
-      "issueStartDate": "21 Dec 2026",
-      "issueEndDate": "23 Dec 2026",
-      "listingDate": "TBA",
-      "startIso": "2026-12-21",
-      "endIso": "2026-12-23",
-      "listingIso": null,
-      "priceBand": "INR 102 to INR 108",
-      "priceLow": 102.0,
-      "priceHigh": 108.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Fresh Issue",
-      "issueSize": "Check RHP",
-      "freshVsOfs": null,
-      "freshPct": null,
-      "ofsPct": null,
-      "faceValue": null,
-      "upiCutoff": null,
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": null,
-        "employee": null,
-        "total": 0.0
-      },
-      "pe": null,
-      "roce": null,
-      "peerPe": null,
-      "kpis": null,
-      "financials": null,
-      "objectives": null,
-      "about": null,
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE India",
-      "score": {
-        "rating": "Pending Data",
-        "points": 0,
-        "maxPoints": 5,
-        "evaluatedChecks": 1,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pending",
-            "detail": "Check RHP valuation"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pending",
-            "detail": "Check DRHP/RHP ratios"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "warn",
-            "detail": "SME IPO: larger lot & liquidity risk"
-          }
-        ]
-      }
-    },
-    {
       "symbol": "NDRINVIT",
       "slug": "ndr-invit-trust",
       "companyName": "NDR InvIT Trust",
@@ -1124,6 +1045,85 @@
             "label": "Issue Structure & Risk",
             "state": "pass",
             "detail": "60% Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ECOFUEL",
+      "slug": "eco-fuel-systems-india-limited",
+      "companyName": "Eco Fuel Systems (India) Limited",
+      "segment": "SME",
+      "status": "Listed",
+      "issueStartDate": "21 Dec 2026",
+      "issueEndDate": "23 Dec 2026",
+      "listingDate": "29 Dec 2026",
+      "startIso": "2026-12-21",
+      "endIso": "2026-12-23",
+      "listingIso": "2026-12-29",
+      "priceBand": "INR 108",
+      "priceLow": 108.0,
+      "priceHigh": 108.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": null,
+        "employee": null,
+        "total": 0.0
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 0,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
       }
