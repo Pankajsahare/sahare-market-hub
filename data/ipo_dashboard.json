@@ -1,86 +1,28 @@
 {
   "schemaVersion": 2,
-  "updatedAtIst": "27 Dec 2026, 14:13 IST",
-  "updatedIso": "2026-12-27T14:13:16.779789+05:30",
+  "updatedAtIst": "28 Dec 2026, 19:11 IST",
+  "updatedIso": "2026-12-28T19:11:16.835066+05:30",
   "dataNotice": "Indicative snapshot compiled from exchange feeds and public IPO filings/summaries. Always verify final figures in the official DRHP/RHP and registrar portals.",
   "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
   "marketContext": {
     "index": "NIFTY 50",
-    "last": 25280.4,
-    "change": -245.6,
-    "percentChange": -0.96,
-    "status": "Close",
-    "tradeDate": "24-Dec-2026 15:40",
-    "marketCapLakhsCr": "502.00"
+    "last": 25390.65,
+    "change": 110.25,
+    "percentChange": 0.44,
+    "status": "Closed",
+    "tradeDate": "28-Dec-2026 15:40",
+    "marketCapLakhsCr": "502.98"
   },
   "counts": {
-    "total": 28,
-    "open": 0,
-    "upcoming": 4,
-    "closed": 6,
-    "listed": 18,
-    "mainboard": 22,
-    "sme": 6,
+    "total": 32,
+    "open": 4,
+    "upcoming": 0,
+    "closed": 5,
+    "listed": 23,
+    "mainboard": 24,
+    "sme": 8,
     "enriched": 20
   },
-  "referencePlatforms": [
-    {
-      "id": "chittorgarh",
-      "name": "Chittorgarh.com",
-      "bestFor": "Complete Data",
-      "summary": "Mainboard and SME IPO directory, broker reviews, DRHP/RHP filings, and historical tables.",
-      "url": "https://www.chittorgarh.com/report/ipo-in-india-list-main-board-sme/82/"
-    },
-    {
-      "id": "nse",
-      "name": "NSE India",
-      "bestFor": "Official Bids",
-      "summary": "Exchange-published live bidding data across QIB, NII, and Retail investor categories.",
-      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
-    },
-    {
-      "id": "screener",
-      "name": "Screener.in",
-      "bestFor": "Valuation Check",
-      "summary": "Quick checks of P/E, ROCE, market cap, and post-listing financial ratios.",
-      "url": "https://www.screener.in/screens/"
-    },
-    {
-      "id": "trendlyne",
-      "name": "Trendlyne",
-      "bestFor": "Peers & History",
-      "summary": "Peer comparison metrics and historical listing-gain performance trackers.",
-      "url": "https://trendlyne.com/ipo/"
-    },
-    {
-      "id": "moneycontrol",
-      "name": "Moneycontrol",
-      "bestFor": "News & Dates",
-      "summary": "Daily IPO news coverage, subscription updates, allotment dates, and listing calendars.",
-      "url": "https://www.moneycontrol.com/ipo/"
-    },
-    {
-      "id": "groww",
-      "name": "Groww",
-      "bestFor": "Simple Tracker",
-      "summary": "Clean interface to browse Open, Upcoming, and Closed IPOs in one view.",
-      "url": "https://groww.in/ipo"
-    },
-    {
-      "id": "ipoplatform",
-      "name": "IPOPlatform",
-      "bestFor": "Financials & KPIs",
-      "summary": "3-year financials, DRHP/RHP highlights, objects of issue, and post-listing trackers.",
-      "url": "https://www.ipoplatform.com/"
-    },
-    {
-      "id": "valueresearch",
-      "name": "Value Research",
-      "bestFor": "Expert Analysis",
-      "summary": "Deep-dive valuation and business-quality articles for major Mainboard IPOs.",
-      "url": "https://www.valueresearchonline.com/"
-    }
-  ],
   "registrars": [
     {
       "id": "kfintech",
@@ -110,9 +52,10 @@
   "issues": [
     {
       "symbol": "OSWALCABLE",
+      "slug": "oswal-cables-limited",
       "companyName": "Oswal Cables Limited",
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "issueStartDate": "28 Dec 2026",
       "issueEndDate": "30 Dec 2026",
       "listingDate": "TBA",
@@ -132,11 +75,11 @@
       "faceValue": "INR 5.00",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.06,
+        "nii": 0.34,
+        "retail": 0.32,
         "employee": null,
-        "total": 0.0
+        "total": 0.24
       },
       "pe": 26.04,
       "roce": 30.1,
@@ -203,17 +146,17 @@
         "rating": "Watch",
         "points": 3,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 5,
         "checks": [
           {
             "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
+            "state": "fail",
+            "detail": "Weak QIB 0.06x / Total 0.24x"
           },
           {
             "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
+            "state": "fail",
+            "detail": "Low NII 0.34x, Retail 0.32x"
           },
           {
             "label": "Valuation (P/E)",
@@ -231,14 +174,14 @@
             "detail": "69% Fresh Issue"
           }
         ]
-      },
-      "slug": "oswal-cables-limited"
+      }
     },
     {
       "symbol": "SFIL",
+      "slug": "shriram-food-industry-limited",
       "companyName": "Shriram Food Industry Limited",
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "issueStartDate": "28 Dec 2026",
       "issueEndDate": "30 Dec 2026",
       "listingDate": "TBA",
@@ -258,11 +201,11 @@
       "faceValue": "INR 10.00",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": 0.0
+        "qib": 7.89,
+        "nii": 0.95,
+        "retail": 0.27,
+        "employee": 0.67,
+        "total": 2.35
       },
       "pe": 10.9,
       "roce": 28.14,
@@ -322,20 +265,20 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Watch",
-        "points": 3,
+        "rating": "Strong",
+        "points": 4,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 5,
         "checks": [
           {
             "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
+            "state": "pass",
+            "detail": "QIB 7.89x / Total 2.35x"
           },
           {
             "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
+            "state": "warn",
+            "detail": "NII 0.95x, Retail 0.27x"
           },
           {
             "label": "Valuation (P/E)",
@@ -353,14 +296,14 @@
             "detail": "80% Fresh Issue"
           }
         ]
-      },
-      "slug": "shriram-food-industry-limited"
+      }
     },
     {
       "symbol": "TRANSLINE",
+      "slug": "transline-technologies-limited",
       "companyName": "Transline Technologies Limited",
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "issueStartDate": "28 Dec 2026",
       "issueEndDate": "30 Dec 2026",
       "listingDate": "TBA",
@@ -380,11 +323,11 @@
       "faceValue": "INR 2.00",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
+        "qib": 0.54,
+        "nii": 0.9,
+        "retail": 0.37,
         "employee": null,
-        "total": 0.0
+        "total": 1.3
       },
       "pe": 33.8,
       "roce": 0.48,
@@ -434,7 +377,7 @@
       "about": "A specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems Transline Technologies Limited is a specialized provider of advanced technology…",
       "listingGain": null,
       "registrar": "Bigshare Services Private Limited",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
       "rhpUrl": null,
       "rhpRiskNote": null,
       "gmpReference": null,
@@ -443,17 +386,17 @@
         "rating": "Caution",
         "points": 0,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 5,
         "checks": [
           {
             "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
+            "state": "warn",
+            "detail": "Moderate QIB 0.54x / Total 1.3x"
           },
           {
             "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
+            "state": "warn",
+            "detail": "NII 0.9x, Retail 0.37x"
           },
           {
             "label": "Valuation (P/E)",
@@ -471,14 +414,14 @@
             "detail": "100% OFS: verify exit rationale"
           }
         ]
-      },
-      "slug": "transline-technologies-limited"
+      }
     },
     {
       "symbol": "CONCEPTIA",
+      "slug": "conceptia-technologies-limited",
       "companyName": "Conceptia Technologies Limited",
       "segment": "SME",
-      "status": "Upcoming",
+      "status": "Open",
       "issueStartDate": "28 Dec 2026",
       "issueEndDate": "30 Dec 2026",
       "listingDate": "TBA",
@@ -498,48 +441,48 @@
       "faceValue": "INR 10.00",
       "upiCutoff": null,
       "subscription": {
-        "qib": null,
-        "nii": null,
+        "qib": 0.0,
+        "nii": 0.0,
         "retail": null,
         "employee": null,
         "total": 0.0
       },
       "pe": 12.96,
-      "roce": 32.82,
+      "roce": 5.9,
       "peerPe": null,
       "kpis": {
-        "roe": 28.35,
-        "roce": 32.82,
-        "de": 0.2,
-        "patMargin": 6.57,
-        "ebitdaMargin": 11.09,
-        "pbv": 1.84
+        "roe": 19.47,
+        "roce": 5.9,
+        "de": 0.31,
+        "patMargin": 6.79,
+        "ebitdaMargin": 13.02,
+        "pbv": 1.8
       },
       "financials": {
         "headers": [
           "Particulars (INR In Cr.)",
+          "Jun-26",
           "FY26",
-          "FY25",
-          "FY24"
+          "FY25"
         ],
         "rows": [
           [
             "Revenue",
+            "16.05",
             "91.78",
-            "62.19",
-            "69.19"
+            "62.19"
           ],
           [
             "EBITDA",
+            "2.09",
             "10.18",
-            "4.24",
-            "5.96"
+            "4.24"
           ],
           [
             "PAT",
+            "1.09",
             "6.03",
-            "1.79",
-            "3.13"
+            "1.79"
           ]
         ]
       },
@@ -566,8 +509,8 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Watch",
-        "points": 2,
+        "rating": "Caution",
+        "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 3,
         "checks": [
@@ -588,8 +531,8 @@
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "pass",
-            "detail": "ROCE 32.82%"
+            "state": "fail",
+            "detail": "ROCE 5.9%"
           },
           {
             "label": "Issue Structure & Risk",
@@ -597,11 +540,11 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      },
-      "slug": "conceptia-technologies-limited"
+      }
     },
     {
       "symbol": "SDE",
+      "slug": "sagar-defence-engineering-limited",
       "companyName": "Sagar Defence Engineering Limited",
       "segment": "Mainboard",
       "status": "Closed",
@@ -727,11 +670,11 @@
             "detail": "35% Fresh Issue"
           }
         ]
-      },
-      "slug": "sagar-defence-engineering-limited"
+      }
     },
     {
       "symbol": "SUPREET",
+      "slug": "supreet-chemicals-limited",
       "companyName": "Supreet Chemicals Limited",
       "segment": "Mainboard",
       "status": "Closed",
@@ -853,11 +796,11 @@
             "detail": "100% Fresh Issue"
           }
         ]
-      },
-      "slug": "supreet-chemicals-limited"
+      }
     },
     {
       "symbol": "KBUILD",
+      "slug": "krishna-buildspace-limited",
       "companyName": "Krishna Buildspace Limited",
       "segment": "Mainboard",
       "status": "Closed",
@@ -979,11 +922,11 @@
             "detail": "91% Fresh Issue"
           }
         ]
-      },
-      "slug": "krishna-buildspace-limited"
+      }
     },
     {
       "symbol": "ECOFUEL",
+      "slug": "eco-fuel-systems-india-limited",
       "companyName": "Eco Fuel Systems (India) Limited",
       "segment": "SME",
       "status": "Closed",
@@ -1027,20 +970,20 @@
       "gmpReference": null,
       "source": "NSE India",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 0,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 1,
         "checks": [
           {
             "label": "Institutional Demand",
-            "state": "fail",
-            "detail": "Weak QIB 0x / Total 0x"
+            "state": "pending",
+            "detail": "Awaiting live bids"
           },
           {
             "label": "Broad Participation",
-            "state": "fail",
-            "detail": "Low NII 0x, Retail 0x"
+            "state": "pending",
+            "detail": "Awaiting category bids"
           },
           {
             "label": "Valuation (P/E)",
@@ -1058,12 +1001,12 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      },
-      "slug": "eco-fuel-systems-india-limited"
+      }
     },
     {
-      "symbol": "ANJALILAB",
-      "companyName": "Anjali Labtech Limited",
+      "symbol": "NDRINVIT",
+      "slug": "ndr-invit-trust",
+      "companyName": "NDR InvIT Trust",
       "segment": "Mainboard",
       "status": "Closed",
       "issueStartDate": "18 Dec 2026",
@@ -1072,8 +1015,133 @@
       "startIso": "2026-12-18",
       "endIso": "2026-12-22",
       "listingIso": null,
-      "priceBand": "INR 512 to INR 539",
-      "priceLow": 512.0,
+      "priceBand": "INR 144 to INR 145",
+      "priceLow": 144.0,
+      "priceHigh": 145.0,
+      "lotSize": 103,
+      "minInvestment": 14935,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "INR 750.00 Cr",
+      "freshVsOfs": "INR 450.00 Cr / INR 300.00 Cr",
+      "freshPct": 60,
+      "ofsPct": 40,
+      "faceValue": "INR 10.00",
+      "upiCutoff": "23-Dec-2026 (upto 12.00 PM)",
+      "subscription": {
+        "qib": 0.73,
+        "nii": 0.34,
+        "retail": null,
+        "employee": null,
+        "total": 0.55
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": {
+        "roe": 3.22,
+        "de": 0.4,
+        "patMargin": 29.03,
+        "ebitdaMargin": 0.0,
+        "pbv": 1.36
+      },
+      "financials": {
+        "headers": [
+          "Particulars (INR In Cr.)",
+          "Jun-26",
+          "FY26",
+          "FY25"
+        ],
+        "rows": [
+          [
+            "Revenue",
+            "124.02",
+            "420.23",
+            "324.11"
+          ],
+          [
+            "EBITDA",
+            "[●]",
+            "[●]",
+            "[●]"
+          ],
+          [
+            "PAT",
+            "36.00",
+            "114.95",
+            "135.62"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Acquisition of 100% of the issued and paid up equity share capital of NDR Advanced Storage Priv",
+          "amount": "297.60"
+        },
+        {
+          "label": "General Corporate Purposes",
+          "amount": "TBD"
+        },
+        {
+          "label": "Acquisition of 100% of the interest of NDR Storewell Warehousing LLP",
+          "amount": "84.20"
+        }
+      ],
+      "about": "India's first perpetual warehousing and industrial parks Infrastructure Investment Trust (InvIT).",
+      "listingGain": null,
+      "registrar": "MUFG Intime India Private Limited",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 3,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "fail",
+            "detail": "Weak QIB 0.73x / Total 0.55x"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "fail",
+            "detail": "Low NII 0.34x, Retail 0x"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "60% Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ANJALILAB",
+      "slug": "anjali-labtech-limited",
+      "companyName": "Anjali Labtech Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "18 Dec 2026",
+      "issueEndDate": "22 Dec 2026",
+      "listingDate": "28 Dec 2026",
+      "startIso": "2026-12-18",
+      "endIso": "2026-12-22",
+      "listingIso": "2026-12-28",
+      "priceBand": "INR 539",
+      "priceLow": 539.0,
       "priceHigh": 539.0,
       "lotSize": 27,
       "minInvestment": 14553,
@@ -1188,136 +1256,11 @@
             "detail": "76% Fresh Issue"
           }
         ]
-      },
-      "slug": "anjali-labtech-limited"
-    },
-    {
-      "symbol": "NDRINVIT",
-      "companyName": "NDR InvIT Trust",
-      "segment": "Mainboard",
-      "status": "Closed",
-      "issueStartDate": "18 Dec 2026",
-      "issueEndDate": "22 Dec 2026",
-      "listingDate": "TBA",
-      "startIso": "2026-12-18",
-      "endIso": "2026-12-22",
-      "listingIso": null,
-      "priceBand": "INR 144 to INR 145",
-      "priceLow": 144.0,
-      "priceHigh": 145.0,
-      "lotSize": 103,
-      "minInvestment": 14935,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 750.00 Cr",
-      "freshVsOfs": "INR 450.00 Cr / INR 300.00 Cr",
-      "freshPct": 60,
-      "ofsPct": 40,
-      "faceValue": "INR 10.00",
-      "upiCutoff": "23-Dec-2026 (upto 12.00 PM)",
-      "subscription": {
-        "qib": 0.73,
-        "nii": 0.34,
-        "retail": null,
-        "employee": null,
-        "total": 0.55
-      },
-      "pe": null,
-      "roce": null,
-      "peerPe": null,
-      "kpis": {
-        "roe": 3.22,
-        "de": 0.4,
-        "patMargin": 29.03,
-        "ebitdaMargin": 0.0,
-        "pbv": 1.36
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Jun-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "124.02",
-            "420.23",
-            "324.11"
-          ],
-          [
-            "EBITDA",
-            "[●]",
-            "[●]",
-            "[●]"
-          ],
-          [
-            "PAT",
-            "36.00",
-            "114.95",
-            "135.62"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Acquisition of 100% of the issued and paid up equity share capital of NDR Advanced Storage Priv",
-          "amount": "297.60"
-        },
-        {
-          "label": "General Corporate Purposes",
-          "amount": "TBD"
-        },
-        {
-          "label": "Acquisition of 100% of the interest of NDR Storewell Warehousing LLP",
-          "amount": "84.20"
-        }
-      ],
-      "about": "India's first perpetual warehousing and industrial parks Infrastructure Investment Trust (InvIT).",
-      "listingGain": null,
-      "registrar": "MUFG Intime India Private Limited",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Caution",
-        "points": 1,
-        "maxPoints": 5,
-        "evaluatedChecks": 3,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "fail",
-            "detail": "Weak QIB 0.73x / Total 0.55x"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "fail",
-            "detail": "Low NII 0.34x, Retail 0x"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pending",
-            "detail": "Check RHP valuation"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pending",
-            "detail": "Check DRHP/RHP ratios"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "pass",
-            "detail": "60% Fresh Issue"
-          }
-        ]
-      },
-      "slug": "ndr-invit-trust"
+      }
     },
     {
       "symbol": "CARLINDIA",
+      "slug": "carlsberg-india-limited",
       "companyName": "Carlsberg India Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -1431,11 +1374,11 @@
             "detail": "100% OFS: verify exit rationale"
           }
         ]
-      },
-      "slug": "carlsberg-india-limited"
+      }
     },
     {
       "symbol": "HOTELPOLO",
+      "slug": "hotel-polo-towers-limited",
       "companyName": "Hotel Polo Towers Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -1561,11 +1504,11 @@
             "detail": "60% Fresh Issue"
           }
         ]
-      },
-      "slug": "hotel-polo-towers-limited"
+      }
     },
     {
       "symbol": "APPLCONTNR",
+      "slug": "appl-containers-limited",
       "companyName": "APPL Containers Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -1650,7 +1593,7 @@
       "about": "Container manufacturing Appl Containers Limited is a container manufacturing enterprise headquartered in Bhavnagar, Gujarat, with a primary focus on producing a wide range of shipping and specialized containers.",
       "listingGain": null,
       "registrar": "Bigshare Services Private Limited",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
       "rhpUrl": null,
       "rhpRiskNote": null,
       "gmpReference": null,
@@ -1687,11 +1630,11 @@
             "detail": "33% Fresh Issue"
           }
         ]
-      },
-      "slug": "appl-containers-limited"
+      }
     },
     {
       "symbol": "UJINPHARMA",
+      "slug": "ujin-pharma-limited",
       "companyName": "Ujin Pharma Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -1817,11 +1760,11 @@
             "detail": "62% Fresh Issue"
           }
         ]
-      },
-      "slug": "ujin-pharma-limited"
+      }
     },
     {
       "symbol": "HARITIND",
+      "slug": "harit-industries-limited",
       "companyName": "Harit Industries Limited",
       "segment": "SME",
       "status": "Listed",
@@ -1939,11 +1882,11 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      },
-      "slug": "harit-industries-limited"
+      }
     },
     {
       "symbol": "SVATANTRA",
+      "slug": "svatantra-microfin-limited",
       "companyName": "Svatantra Microfin Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2061,11 +2004,11 @@
             "detail": "65% Fresh Issue"
           }
         ]
-      },
-      "slug": "svatantra-microfin-limited"
+      }
     },
     {
       "symbol": "SILLVERTON",
+      "slug": "sillverton-industries-limited",
       "companyName": "Sillverton Industries Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2191,11 +2134,11 @@
             "detail": "60% Fresh Issue"
           }
         ]
-      },
-      "slug": "sillverton-industries-limited"
+      }
     },
     {
       "symbol": "ADD",
+      "slug": "alps-digital-devices-limited",
       "companyName": "Alps Digital Devices Limited",
       "segment": "SME",
       "status": "Listed",
@@ -2313,11 +2256,11 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      },
-      "slug": "alps-digital-devices-limited"
+      }
     },
     {
       "symbol": "DASRA",
+      "slug": "dasra-healthcare-limited",
       "companyName": "Dasra Healthcare Limited",
       "segment": "SME",
       "status": "Listed",
@@ -2443,11 +2386,11 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      },
-      "slug": "dasra-healthcare-limited"
+      }
     },
     {
       "symbol": "ATOMBERG",
+      "slug": "atomberg-technologies-limited",
       "companyName": "Atomberg Technologies Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2541,7 +2484,7 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 1,
@@ -2572,11 +2515,11 @@
             "detail": "32% Fresh Issue"
           }
         ]
-      },
-      "slug": "atomberg-technologies-limited"
+      }
     },
     {
       "symbol": "PRISMOYO",
+      "slug": "oravel-stays-limited",
       "companyName": "Oravel Stays Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2698,11 +2641,11 @@
             "detail": "100% Fresh Issue"
           }
         ]
-      },
-      "slug": "oravel-stays-limited"
+      }
     },
     {
       "symbol": "FIBE",
+      "slug": "social-worth-technologies-limited",
       "companyName": "Social Worth Technologies Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2746,7 +2689,7 @@
       "gmpReference": null,
       "source": "NSE India",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 1,
@@ -2777,11 +2720,11 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      },
-      "slug": "social-worth-technologies-limited"
+      }
     },
     {
       "symbol": "LALBABA",
+      "slug": "lalbaba-engineering-limited",
       "companyName": "Lalbaba Engineering Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2825,7 +2768,7 @@
       "gmpReference": null,
       "source": "NSE India",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 1,
@@ -2856,11 +2799,11 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      },
-      "slug": "lalbaba-engineering-limited"
+      }
     },
     {
       "symbol": "VERITASFIN",
+      "slug": "veritas-finance-limited",
       "companyName": "Veritas Finance Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2904,7 +2847,7 @@
       "gmpReference": null,
       "source": "NSE India",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 1,
@@ -2935,11 +2878,11 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      },
-      "slug": "veritas-finance-limited"
+      }
     },
     {
       "symbol": "INCRDFIN",
+      "slug": "incred-holdings-limited",
       "companyName": "InCred Holdings Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -2983,7 +2926,7 @@
       "gmpReference": null,
       "source": "NSE India",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 1,
@@ -3014,90 +2957,11 @@
             "detail": "Includes Fresh Issue"
           }
         ]
-      },
-      "slug": "incred-holdings-limited"
-    },
-    {
-      "symbol": "9AEL29",
-      "companyName": "Adani Enterprises Limited",
-      "segment": "Mainboard",
-      "status": "Listed",
-      "issueStartDate": "09 Dec 2026",
-      "issueEndDate": "11 Dec 2026",
-      "listingDate": "16 Dec 2026",
-      "startIso": "2026-12-09",
-      "endIso": "2026-12-11",
-      "listingIso": "2026-12-16",
-      "priceBand": "INR 1000",
-      "priceLow": 1000.0,
-      "priceHigh": 1000.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Fresh Issue",
-      "issueSize": "Check RHP",
-      "freshVsOfs": null,
-      "freshPct": null,
-      "ofsPct": null,
-      "faceValue": null,
-      "upiCutoff": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null
-      },
-      "pe": null,
-      "roce": null,
-      "peerPe": null,
-      "kpis": null,
-      "financials": null,
-      "objectives": null,
-      "about": null,
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE India",
-      "score": {
-        "rating": "Caution",
-        "points": 1,
-        "maxPoints": 5,
-        "evaluatedChecks": 1,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pending",
-            "detail": "Check RHP valuation"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pending",
-            "detail": "Check DRHP/RHP ratios"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "pass",
-            "detail": "Includes Fresh Issue"
-          }
-        ]
-      },
-      "slug": "adani-enterprises-limited"
+      }
     },
     {
       "symbol": "ACOL",
+      "slug": "aditya-creative-ornaments-limited",
       "companyName": "Aditya Creative Ornaments Limited",
       "segment": "SME",
       "status": "Listed",
@@ -3172,11 +3036,11 @@
             "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
-      },
-      "slug": "aditya-creative-ornaments-limited"
+      }
     },
     {
       "symbol": "MEHTAHITEC",
+      "slug": "mehta-hitech-industries-limited",
       "companyName": "Mehta Hitech Industries Limited",
       "segment": "Mainboard",
       "status": "Listed",
@@ -3220,7 +3084,7 @@
       "gmpReference": null,
       "source": "NSE India",
       "score": {
-        "rating": "Caution",
+        "rating": "Pending Data",
         "points": 1,
         "maxPoints": 5,
         "evaluatedChecks": 1,
@@ -3251,8 +3115,402 @@
             "detail": "Includes Fresh Issue"
           }
         ]
+      }
+    },
+    {
+      "symbol": "MILEGEARS",
+      "slug": "milestone-gears-limited",
+      "companyName": "Milestone Gears Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "08 Dec 2026",
+      "issueEndDate": "10 Dec 2026",
+      "listingDate": "15 Dec 2026",
+      "startIso": "2026-12-08",
+      "endIso": "2026-12-10",
+      "listingIso": "2026-12-15",
+      "priceBand": "INR 222",
+      "priceLow": 222.0,
+      "priceHigh": 222.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
       },
-      "slug": "mehta-hitech-industries-limited"
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "GUJVICTORY",
+      "slug": "gujarat-victory-forgings-limited",
+      "companyName": "Gujarat Victory Forgings Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "07 Dec 2026",
+      "issueEndDate": "09 Dec 2026",
+      "listingDate": "14 Dec 2026",
+      "startIso": "2026-12-07",
+      "endIso": "2026-12-09",
+      "listingIso": "2026-12-14",
+      "priceBand": "INR 152",
+      "priceLow": 152.0,
+      "priceHigh": 152.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SFABTECH",
+      "slug": "shreyas-fabtech-limited",
+      "companyName": "Shreyas Fabtech Limited",
+      "segment": "SME",
+      "status": "Listed",
+      "issueStartDate": "07 Dec 2026",
+      "issueEndDate": "09 Dec 2026",
+      "listingDate": "14 Dec 2026",
+      "startIso": "2026-12-07",
+      "endIso": "2026-12-09",
+      "listingIso": "2026-12-14",
+      "priceBand": "INR 70",
+      "priceLow": 70.0,
+      "priceHigh": 70.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 0,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "SME IPO: larger lot & liquidity risk"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "YOGIRAJ",
+      "slug": "yogiraj-powertech-limited",
+      "companyName": "Yogiraj Powertech Limited",
+      "segment": "SME",
+      "status": "Listed",
+      "issueStartDate": "07 Dec 2026",
+      "issueEndDate": "09 Dec 2026",
+      "listingDate": "14 Dec 2026",
+      "startIso": "2026-12-07",
+      "endIso": "2026-12-09",
+      "listingIso": "2026-12-14",
+      "priceBand": "INR 81",
+      "priceLow": 81.0,
+      "priceHigh": 81.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 0,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "SME IPO: larger lot & liquidity risk"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TMCINDIA",
+      "slug": "tmc-transformers-india-limited",
+      "companyName": "TMC Transformers (India) Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "04 Dec 2026",
+      "issueEndDate": "08 Dec 2026",
+      "listingDate": "11 Dec 2026",
+      "startIso": "2026-12-04",
+      "endIso": "2026-12-08",
+      "listingIso": "2026-12-11",
+      "priceBand": "INR 642",
+      "priceLow": 642.0,
+      "priceHigh": 642.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
     }
   ]
 }
