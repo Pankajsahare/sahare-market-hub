@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAtIst": "29 Dec 2026, 03:49 IST",
-  "updatedIso": "2026-12-29T03:49:22.098093+05:30",
+  "updatedAtIst": "29 Dec 2026, 18:34 IST",
+  "updatedIso": "2026-12-29T18:34:03.672923+05:30",
   "dataNotice": "Indicative snapshot compiled from exchange feeds and public IPO filings/summaries. Always verify final figures in the official DRHP/RHP and registrar portals.",
   "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
   "marketContext": {
     "index": "NIFTY 50",
-    "last": 25390.65,
-    "change": 110.25,
-    "percentChange": 0.44,
+    "last": 25274.85,
+    "change": -115.8,
+    "percentChange": -0.46,
     "status": "Closed",
-    "tradeDate": "28-Dec-2026 15:40",
-    "marketCapLakhsCr": "502.98"
+    "tradeDate": "29-Dec-2026 15:40",
+    "marketCapLakhsCr": "501.26"
   },
   "counts": {
     "total": 32,
@@ -68,55 +68,54 @@
       "lotSize": 141,
       "minInvestment": 14946,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 435.00 Cr",
-      "freshVsOfs": "INR 300.00 Cr / INR 135.00 Cr",
-      "freshPct": 69,
-      "ofsPct": 31,
-      "faceValue": "INR 5.00",
+      "issueSize": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 3,000.00 million and Offer for Sale of up to 12,736,000 Equity shares (Anchor Allocation portion of 1,23,11,365 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 5 per Equity Share",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": 0.06,
-        "nii": 0.34,
-        "retail": 0.32,
+        "qib": 0.23,
+        "nii": 1.43,
+        "retail": 0.95,
         "employee": null,
-        "total": 0.24
+        "total": 0.78
       },
-      "pe": 26.04,
-      "roce": 30.1,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 27.44,
-        "roce": 30.1,
-        "de": 0.01,
-        "patMargin": 4.68,
-        "ebitdaMargin": 9.77,
-        "pbv": 4.24
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "FY25",
           "FY24",
           "FY23"
         ],
         "rows": [
           [
-            "Revenue",
-            "635.46",
-            "492.95",
-            "337.37"
+            "EBITDA Margin (%)",
+            "9.77",
+            "10.34",
+            "8.01"
           ],
           [
-            "EBITDA",
-            "62.06",
-            "50.97",
-            "27.02"
+            "PAT Margin (%)",
+            "4.68",
+            "5.42",
+            "3.32"
           ],
           [
-            "PAT",
-            "29.77",
-            "26.74",
-            "11.19"
+            "EPS (INR)",
+            "1.58",
+            "1.41",
+            "0.59"
+          ],
+          [
+            "ROE (%)",
+            "27.44",
+            "33.87",
+            "21.48"
           ]
         ]
       },
@@ -134,7 +133,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Integrated manufacturer of high voltage conductivity products Oswal Cables Limited is an integrated manufacturer of high-voltage conductivity products with a voltage range of up to 765 kV, catering to critical sectors such as…",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -143,35 +142,35 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Watch",
-        "points": 3,
+        "rating": "Caution",
+        "points": 1,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
             "state": "fail",
-            "detail": "Weak QIB 0.06x / Total 0.24x"
+            "detail": "Weak QIB 0.23x / Total 0.78x"
           },
           {
             "label": "Broad Participation",
             "state": "fail",
-            "detail": "Low NII 0.34x, Retail 0.32x"
+            "detail": "Low NII 1.43x, Retail 0.95x"
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 26.04x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "pass",
-            "detail": "ROCE 30.1%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "69% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -194,55 +193,54 @@
       "lotSize": 260,
       "minInvestment": 14820,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 150.43 Cr",
-      "freshVsOfs": "INR 120.79 Cr / INR 29.64 Cr",
-      "freshPct": 80,
-      "ofsPct": 20,
-      "faceValue": "INR 10.00",
+      "issueSize": "Initial Public offer comprising of Fresh issue up to 2,12,00,000 Equity Shares and Offer for Sale upto 52,00,000 Equity Shares (Including Employee Reservation upto 1,00,000 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 10 per Equity Share",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": 7.89,
-        "nii": 0.95,
-        "retail": 0.27,
-        "employee": 0.67,
-        "total": 2.35
+        "qib": 8.02,
+        "nii": 2.28,
+        "retail": 1.21,
+        "employee": 2.09,
+        "total": 4.51
       },
-      "pe": 10.9,
-      "roce": 28.14,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 29.35,
-        "roce": 28.14,
-        "de": 1.53,
-        "patMargin": 3.15,
-        "ebitdaMargin": 5.41,
-        "pbv": 2.02
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "FY25",
           "FY24",
           "FY23"
         ],
         "rows": [
           [
-            "Revenue",
-            "1,359.45",
-            "660.45",
-            "1,259.66"
+            "EBITDA Margin (%)",
+            "5.41",
+            "4.21",
+            "4.33"
           ],
           [
-            "EBITDA",
-            "73.55",
-            "27.82",
-            "54.56"
+            "PAT Margin (%)",
+            "3.15",
+            "2.19",
+            "2.69"
           ],
           [
-            "PAT",
-            "42.76",
-            "14.48",
-            "33.91"
+            "EPS (INR)",
+            "5.09",
+            "1.72",
+            "4.04"
+          ],
+          [
+            "ROE (%)",
+            "29.35",
+            "14.06",
+            "38.08"
           ]
         ]
       },
@@ -256,7 +254,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Engaged in export of rice to international markets Shriram Food Industry Limited was incorporated in 2014.",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -265,35 +263,35 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Strong",
-        "points": 4,
+        "rating": "Watch",
+        "points": 2,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
             "state": "pass",
-            "detail": "QIB 7.89x / Total 2.35x"
+            "detail": "QIB 8.02x / Total 4.51x"
           },
           {
             "label": "Broad Participation",
             "state": "warn",
-            "detail": "NII 0.95x, Retail 0.27x"
+            "detail": "NII 2.28x, Retail 1.21x"
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 10.9x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "pass",
-            "detail": "ROCE 28.14%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "80% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -316,55 +314,59 @@
       "lotSize": 56,
       "minInvestment": 14840,
       "issueType": "Offer for Sale",
-      "issueSize": "INR 429.07 Cr",
-      "freshVsOfs": "0 / INR 429.07 Cr",
-      "freshPct": 0,
-      "ofsPct": 100,
-      "faceValue": "INR 2.00",
+      "issueSize": "Initial Public Offering comprising of Offer of sale up to 16,191,500 Equity Shares. (Including Anchor allocation portion of 48,57,450 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 2 per Equity Share",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": 0.54,
-        "nii": 0.9,
-        "retail": 0.37,
+        "qib": 0.67,
+        "nii": 3.33,
+        "retail": 1.33,
         "employee": null,
-        "total": 1.3
+        "total": 2.46
       },
-      "pe": 33.8,
-      "roce": 0.48,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": -3.68,
-        "roce": 0.48,
-        "de": 0.46,
-        "patMargin": -4.84,
-        "ebitdaMargin": 4.99,
-        "pbv": 3.52
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "46.93",
-            "488.46",
-            "371.08"
+            "EBITDA Margin (%)",
+            "4.99",
+            "22.36",
+            "21.39",
+            "23.14"
           ],
           [
-            "EBITDA",
-            "2.34",
-            "109.23",
-            "79.37"
+            "PAT Margin (%)",
+            "-4.84",
+            "14.39",
+            "13.02",
+            "15.70"
           ],
           [
-            "PAT",
-            "-2.27",
-            "70.28",
-            "48.33"
+            "EPS (INR)",
+            "-0.25",
+            "7.84",
+            "5.44",
+            "4.51"
+          ],
+          [
+            "ROE (%)",
+            "-0.92",
+            "28.21",
+            "27.07",
+            "42.38"
           ]
         ]
       },
@@ -374,7 +376,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "A specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems Transline Technologies Limited is a specialized provider of advanced technology…",
+      "about": null,
       "listingGain": null,
       "registrar": "Bigshare Services Private Limited",
       "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
@@ -386,27 +388,27 @@
         "rating": "Caution",
         "points": 0,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
             "state": "warn",
-            "detail": "Moderate QIB 0.54x / Total 1.3x"
+            "detail": "Moderate QIB 0.67x / Total 2.46x"
           },
           {
             "label": "Broad Participation",
             "state": "warn",
-            "detail": "NII 0.9x, Retail 0.37x"
+            "detail": "NII 3.33x, Retail 1.33x"
           },
           {
             "label": "Valuation (P/E)",
-            "state": "warn",
-            "detail": "Premium P/E 33.8x"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 0.48%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
@@ -434,11 +436,11 @@
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Fresh Issue",
-      "issueSize": "INR 21.07 Cr",
-      "freshVsOfs": "INR 21.07 Cr / 0",
-      "freshPct": 100,
-      "ofsPct": 0,
-      "faceValue": "INR 10.00",
+      "issueSize": "~INR 15.1 Cr",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
       "upiCutoff": null,
       "subscription": {
         "qib": 0.0,
@@ -447,42 +449,46 @@
         "employee": null,
         "total": 0.0
       },
-      "pe": 12.96,
-      "roce": 5.9,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 19.47,
-        "roce": 5.9,
-        "de": 0.31,
-        "patMargin": 6.79,
-        "ebitdaMargin": 13.02,
-        "pbv": 1.8
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "16.05",
-            "91.78",
-            "62.19"
+            "EBITDA Margin (%)",
+            "13.02",
+            "11.09",
+            "6.82",
+            "8.61"
           ],
           [
-            "EBITDA",
-            "2.09",
-            "10.18",
-            "4.24"
+            "PAT Margin (%)",
+            "6.79",
+            "6.57",
+            "2.88",
+            "4.52"
           ],
           [
-            "PAT",
-            "1.09",
-            "6.03",
-            "1.79"
+            "EPS (INR)",
+            "1.55",
+            "8.57",
+            "2.55",
+            "4.46"
+          ],
+          [
+            "ROE (%)",
+            "4.87",
+            "28.35",
+            "11.59",
+            "22.91"
           ]
         ]
       },
@@ -500,7 +506,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Engineering Technology, CAD/CAM/CAE & Marine Engineering Services Conceptia Technologies Limited is an engineering technology company with a strong foundation in naval architecture and marine engineering services.",
+      "about": null,
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -509,10 +515,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Caution",
-        "points": 1,
+        "rating": "Pending Data",
+        "points": 0,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 1,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -526,13 +532,13 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 12.96x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 5.9%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
@@ -560,11 +566,11 @@
       "lotSize": 153,
       "minInvestment": 14994,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 3409.29 Cr",
-      "freshVsOfs": "INR 1,199.79 Cr / INR 2,209.50 Cr",
-      "freshPct": 35,
-      "ofsPct": 65,
-      "faceValue": "INR 2.00",
+      "issueSize": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 12,000 million and Offer for sale aggregating up to Rs. 22,095 million (Including Eligible Employee Reservation portion aggregating up to Rs. 22.50 ",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 2 per Equity Share",
       "upiCutoff": "24-Dec-2026 (upto 5:00 PM)",
       "subscription": {
         "qib": 1.3,
@@ -573,42 +579,46 @@
         "employee": 1.85,
         "total": 1.3
       },
-      "pe": 106.52,
-      "roce": 18.28,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 31.18,
-        "roce": 18.28,
-        "de": 0.26,
-        "patMargin": 45.72,
-        "ebitdaMargin": 60.29,
-        "pbv": 5.33
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Sep-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "222.24",
-            "254.58",
-            "103.87"
+            "EBITDA Margin (%)",
+            "60.29",
+            "47.50",
+            "47.69",
+            "13.39"
           ],
           [
-            "EBITDA",
-            "133.98",
-            "120.92",
-            "49.54"
+            "PAT Margin (%)",
+            "45.72",
+            "34.53",
+            "29.70",
+            "-15.85"
           ],
           [
-            "PAT",
-            "101.61",
-            "87.90",
-            "30.85"
+            "EPS (INR)",
+            "0.70",
+            "0.61",
+            "0.21",
+            "-0.04"
+          ],
+          [
+            "ROE (%)",
+            "15.59",
+            "19.47",
+            "11.51",
+            "437.76"
           ]
         ]
       },
@@ -630,7 +640,7 @@
           "amount": "170.00"
         }
       ],
-      "about": "Technology-driven company focused on developing unmanned and autonomous systems for the defence, commercial and scientific sectors Sagar Defence Engineering Limited is a technology-driven company focused on developing unmanned…",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -639,10 +649,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Watch",
-        "points": 2,
+        "rating": "Caution",
+        "points": 1,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -656,18 +666,18 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "fail",
-            "detail": "Rich P/E 106.52x"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "pass",
-            "detail": "ROCE 18.28%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "35% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -690,11 +700,11 @@
       "lotSize": 105,
       "minInvestment": 14910,
       "issueType": "Fresh Issue",
-      "issueSize": "INR 400.00 Cr",
-      "freshVsOfs": "INR 400.00 Cr / 0",
-      "freshPct": 100,
-      "ofsPct": 0,
-      "faceValue": "INR 2.00",
+      "issueSize": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 4,000 million. (Including Anchor Allocation portion of 84,50,703 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 2 per Equity Share",
       "upiCutoff": "24-Dec-2026 (upto 5:00 PM)",
       "subscription": {
         "qib": 14.92,
@@ -703,42 +713,46 @@
         "employee": null,
         "total": 28.58
       },
-      "pe": 13.87,
-      "roce": 5.44,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 31.63,
-        "roce": 5.44,
-        "de": 0.45,
-        "patMargin": 23.78,
-        "ebitdaMargin": 24.45,
-        "pbv": 1.95
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "106.20",
-            "407.20",
-            "362.55"
+            "EBITDA Margin (%)",
+            "24.45",
+            "22.61",
+            "21.63",
+            "16.82"
           ],
           [
-            "EBITDA",
-            "25.97",
-            "92.08",
-            "78.42"
+            "PAT Margin (%)",
+            "23.78",
+            "14.30",
+            "14.32",
+            "10.67"
           ],
           [
-            "PAT",
-            "25.25",
-            "58.22",
-            "51.92"
+            "EPS (INR)",
+            "3.98",
+            "9.17",
+            "8.17",
+            "4.03"
+          ],
+          [
+            "ROE (%)",
+            "7.91",
+            "19.79",
+            "21.89",
+            "13.72"
           ]
         ]
       },
@@ -756,7 +770,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Specialty chemical intermediates manufacturer with advanced expertise in managing complex chemistries and multi-step unit operations Supreet Chemicals Limited is a specialty chemical intermediates manufacturer with advanced…",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -765,10 +779,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Strong",
-        "points": 4,
+        "rating": "Watch",
+        "points": 3,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -782,18 +796,18 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 13.87x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 5.44%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "100% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -816,11 +830,11 @@
       "lotSize": 110,
       "minInvestment": 14960,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 134.64 Cr",
-      "freshVsOfs": "INR 122.40 Cr / INR 12.24 Cr",
-      "freshPct": 91,
-      "ofsPct": 9,
-      "faceValue": "INR 10.00",
+      "issueSize": "Initial Public Offer comprising of Fresh Issue of up to 90,00,000 Equity Shares and offer for sale of up to 9,00,000 Equity Shares (including Anchor Allocation portion of 29,70,000 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 10 per Equity Share",
       "upiCutoff": "24-Dec-2026 (upto 5:00 PM)",
       "subscription": {
         "qib": 0.84,
@@ -829,42 +843,46 @@
         "employee": null,
         "total": 4.15
       },
-      "pe": 19.15,
-      "roce": 13.85,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 29.35,
-        "roce": 13.85,
-        "de": 0.94,
-        "patMargin": 8.87,
-        "ebitdaMargin": 16.0,
-        "pbv": 2.33
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Sep-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "157.90",
-            "255.81",
-            "183.29"
+            "EBITDA Margin (%)",
+            "16.00",
+            "16.62",
+            "15.50",
+            "13.09"
           ],
           [
-            "EBITDA",
-            "25.27",
-            "42.51",
-            "28.41"
+            "PAT Margin (%)",
+            "8.87",
+            "9.80",
+            "8.24",
+            "6.57"
           ],
           [
-            "PAT",
-            "14.00",
-            "25.08",
-            "15.10"
+            "EPS (INR)",
+            "4.45",
+            "8.29",
+            "5.13",
+            "3.82"
+          ],
+          [
+            "ROE (%)",
+            "14.68",
+            "30.73",
+            "35.45",
+            "40.79"
           ]
         ]
       },
@@ -882,7 +900,7 @@
           "amount": "5.17"
         }
       ],
-      "about": "Offers designing, architecture, pre-construction planning, engineering, project management, execution, and allied services Established in 1995, Krishna Buildspace Limited has decades of operational experience and has built…",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -891,10 +909,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Strong",
-        "points": 4,
+        "rating": "Watch",
+        "points": 3,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -908,18 +926,18 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 19.15x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "warn",
-            "detail": "ROCE 13.85%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "91% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -942,11 +960,11 @@
       "lotSize": 103,
       "minInvestment": 14935,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 750.00 Cr",
-      "freshVsOfs": "INR 450.00 Cr / INR 300.00 Cr",
-      "freshPct": 60,
-      "ofsPct": 40,
-      "faceValue": "INR 10.00",
+      "issueSize": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,500 million and an Offer for sale of up to Rs. 3,000 million (including Anchor allocation portion of 2,32,75,734 units)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
       "upiCutoff": "23-Dec-2026 (upto 12.00 PM)",
       "subscription": {
         "qib": 0.73,
@@ -958,38 +976,38 @@
       "pe": null,
       "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 3.22,
-        "de": 0.4,
-        "patMargin": 29.03,
-        "ebitdaMargin": 0.0,
-        "pbv": 1.36
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
           "FY25"
         ],
         "rows": [
           [
-            "Revenue",
-            "124.02",
-            "420.23",
-            "324.11"
-          ],
-          [
-            "EBITDA",
+            "EBITDA Margin (%)",
             "[●]",
             "[●]",
             "[●]"
           ],
           [
-            "PAT",
-            "36.00",
-            "114.95",
-            "135.62"
+            "PAT Margin (%)",
+            "29.03",
+            "27.35",
+            "41.84"
+          ],
+          [
+            "EPS (INR)",
+            "0.85",
+            "2.90",
+            "3.51"
+          ],
+          [
+            "ROE (%)",
+            "0.80",
+            "3.04",
+            "3.50"
           ]
         ]
       },
@@ -1007,7 +1025,7 @@
           "amount": "84.20"
         }
       ],
-      "about": "India's first perpetual warehousing and industrial parks Infrastructure Investment Trust (InvIT).",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -1044,7 +1062,7 @@
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "60% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -1146,11 +1164,11 @@
       "lotSize": 27,
       "minInvestment": 14553,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 1225.00 Cr",
-      "freshVsOfs": "INR 925.00 Cr / INR 300.00 Cr",
-      "freshPct": 76,
-      "ofsPct": 24,
-      "faceValue": "INR 5.00",
+      "issueSize": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 9,250 million and offer for sale aggregating up to Rs. 1,750 million (Including Anchor reservation portion of 61,22,447 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 5 per Equity Share",
       "upiCutoff": "22-Dec-2026 (upto 5:00 PM)",
       "subscription": {
         "qib": 129.28,
@@ -1159,42 +1177,46 @@
         "employee": null,
         "total": 61.91
       },
-      "pe": 29.03,
-      "roce": 14.29,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 52.02,
-        "roce": 14.29,
-        "de": 0.25,
-        "patMargin": 32.45,
-        "ebitdaMargin": 42.58,
-        "pbv": 4.95
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "239.06",
-            "615.51",
-            "472.50"
+            "EBITDA Margin (%)",
+            "42.58",
+            "42.93",
+            "39.08",
+            "49.23"
           ],
           [
-            "EBITDA",
-            "101.79",
-            "264.22",
-            "184.64"
+            "PAT Margin (%)",
+            "32.45",
+            "32.64",
+            "31.07",
+            "40.35"
           ],
           [
-            "PAT",
-            "77.58",
-            "200.92",
-            "146.79"
+            "EPS (INR)",
+            "5.17",
+            "13.40",
+            "9.79",
+            "6.00"
+          ],
+          [
+            "ROE (%)",
+            "13.01",
+            "38.72",
+            "46.08",
+            "52.26"
           ]
         ]
       },
@@ -1216,7 +1238,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery Anjali Labtech is engaged in the manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery, diamond semiconductor materials and…",
+      "about": null,
       "listingGain": null,
       "registrar": "MUFG Intime India Private Limited",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
@@ -1225,10 +1247,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Strong",
-        "points": 4,
+        "rating": "Watch",
+        "points": 3,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -1242,266 +1264,18 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 29.03x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "warn",
-            "detail": "ROCE 14.29%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "76% Fresh Issue"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "CARLINDIA",
-      "slug": "carlsberg-india-limited",
-      "companyName": "Carlsberg India Limited",
-      "segment": "Mainboard",
-      "status": "Listed",
-      "issueStartDate": "17 Dec 2026",
-      "issueEndDate": "21 Dec 2026",
-      "listingDate": "24 Dec 2026",
-      "startIso": "2026-12-17",
-      "endIso": "2026-12-21",
-      "listingIso": "2026-12-24",
-      "priceBand": "INR 425",
-      "priceLow": 425.0,
-      "priceHigh": 425.0,
-      "lotSize": 35,
-      "minInvestment": 14875,
-      "issueType": "Offer for Sale",
-      "issueSize": "INR 3672.80 Cr",
-      "freshVsOfs": "0 / INR 3,672.80 Cr",
-      "freshPct": 0,
-      "ofsPct": 100,
-      "faceValue": "INR 1.00",
-      "upiCutoff": "21-Dec-2026 (upto 5:00 PM)",
-      "subscription": {
-        "qib": 115.77,
-        "nii": 24.01,
-        "retail": 4.86,
-        "employee": null,
-        "total": 43.54
-      },
-      "pe": 45.8,
-      "roce": 54.0,
-      "peerPe": null,
-      "kpis": {
-        "roe": 24.92,
-        "roce": 54.0,
-        "de": 0.01,
-        "patMargin": 5.57,
-        "ebitdaMargin": 8.33,
-        "pbv": 3.99
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Sep-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "5,496.46",
-            "8,708.79",
-            "8,906.49"
-          ],
-          [
-            "EBITDA",
-            "457.66",
-            "813.24",
-            "682.54"
-          ],
-          [
-            "PAT",
-            "306.39",
-            "534.50",
-            "437.94"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Offer for sale",
-          "amount": "TBD"
-        }
-      ],
-      "about": "Alcoholic beverage (“alcobev”) company offering a portfolio of internationally recognised beer brands in India.",
-      "listingGain": null,
-      "registrar": "MUFG Intime India Private Limited",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Watch",
-        "points": 3,
-        "maxPoints": 5,
-        "evaluatedChecks": 5,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pass",
-            "detail": "QIB 115.77x / Total 43.54x"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pass",
-            "detail": "NII 24.01x, Retail 4.86x"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "fail",
-            "detail": "Rich P/E 45.8x"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pass",
-            "detail": "ROCE 54.0%"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "warn",
-            "detail": "100% OFS: verify exit rationale"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "HOTELPOLO",
-      "slug": "hotel-polo-towers-limited",
-      "companyName": "Hotel Polo Towers Limited",
-      "segment": "Mainboard",
-      "status": "Listed",
-      "issueStartDate": "17 Dec 2026",
-      "issueEndDate": "21 Dec 2026",
-      "listingDate": "24 Dec 2026",
-      "startIso": "2026-12-17",
-      "endIso": "2026-12-21",
-      "listingIso": "2026-12-24",
-      "priceBand": "INR 268",
-      "priceLow": 268.0,
-      "priceHigh": 268.0,
-      "lotSize": 55,
-      "minInvestment": 14740,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 418.00 Cr",
-      "freshVsOfs": "INR 250.00 Cr / INR 168.00 Cr",
-      "freshPct": 60,
-      "ofsPct": 40,
-      "faceValue": "INR 2.00",
-      "upiCutoff": "21-Dec-2026 (upto 5:00 PM)",
-      "subscription": {
-        "qib": 1.58,
-        "nii": 0.16,
-        "retail": 0.24,
-        "employee": null,
-        "total": 0.83
-      },
-      "pe": 47.02,
-      "roce": 6.05,
-      "peerPe": null,
-      "kpis": {
-        "roe": 27.76,
-        "roce": 6.05,
-        "de": 0.53,
-        "patMargin": 24.63,
-        "ebitdaMargin": 54.56,
-        "pbv": 3.24
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Jun-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "38.89",
-            "131.26",
-            "117.97"
-          ],
-          [
-            "EBITDA",
-            "21.22",
-            "57.75",
-            "55.13"
-          ],
-          [
-            "PAT",
-            "9.58",
-            "21.67",
-            "22.09"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Part-financing for the cost of establishment, expansion and upgradation of the existing propert",
-          "amount": "62.88"
-        },
-        {
-          "label": "Financing the capital expenditure requirements of the Company",
-          "amount": "28.41"
-        },
-        {
-          "label": "Investment in the Subsidiaries for capital expenditure requirements",
-          "amount": "21.70"
-        },
-        {
-          "label": "Pre-payment/ re-payment, in part or full, of certain outstanding borrowings",
-          "amount": "29.30"
-        }
-      ],
-      "about": "Develops, owns, operates, and manages a portfolio of upscale and midscale hotels and resorts Hotel Polo Towers Limited develops, owns, operates, and manages a portfolio of upscale and midscale hotels and resorts across Northeast…",
-      "listingGain": null,
-      "registrar": "MUFG Intime India Private Limited",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Caution",
-        "points": 1,
-        "maxPoints": 5,
-        "evaluatedChecks": 5,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "warn",
-            "detail": "Moderate QIB 1.58x / Total 0.83x"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "fail",
-            "detail": "Low NII 0.16x, Retail 0.24x"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "fail",
-            "detail": "Rich P/E 47.02x"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 6.05%"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "pass",
-            "detail": "60% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -1524,11 +1298,11 @@
       "lotSize": 18,
       "minInvestment": 14742,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 306.72 Cr",
-      "freshVsOfs": "INR 100.74 Cr / INR 205.98 Cr",
-      "freshPct": 33,
-      "ofsPct": 67,
-      "faceValue": "INR 10.00",
+      "issueSize": "Initial Public Offer comprising of Fresh Issue aggregating up to 12,30,000 Equity Shares and Offer for sale upto 25,15,000 Equity shares (Including Anchor allocation portion of 11,23,500 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 10 per Equity Share",
       "upiCutoff": "21-Dec-2026 (upto 5:00 PM)",
       "subscription": {
         "qib": 4.16,
@@ -1537,42 +1311,46 @@
         "employee": null,
         "total": 4.36
       },
-      "pe": 92.02,
-      "roce": 3.13,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 13.77,
-        "roce": 3.13,
-        "de": 0.23,
-        "patMargin": 12.11,
-        "ebitdaMargin": 15.49,
-        "pbv": 3.04
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "27.50",
-            "117.56",
-            "325.82"
+            "EBITDA Margin (%)",
+            "15.49",
+            "19.37",
+            "21.96",
+            "16.35"
           ],
           [
-            "EBITDA",
-            "4.26",
-            "22.77",
-            "71.54"
+            "PAT Margin (%)",
+            "12.11",
+            "13.39",
+            "15.94",
+            "10.74"
           ],
           [
-            "PAT",
-            "3.33",
-            "15.74",
-            "51.92"
+            "EPS (INR)",
+            "2.43",
+            "11.74",
+            "41.53",
+            "20.96"
+          ],
+          [
+            "ROE (%)",
+            "3.44",
+            "16.84",
+            "211.66",
+            "-95.65"
           ]
         ]
       },
@@ -1590,7 +1368,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Container manufacturing Appl Containers Limited is a container manufacturing enterprise headquartered in Bhavnagar, Gujarat, with a primary focus on producing a wide range of shipping and specialized containers.",
+      "about": null,
       "listingGain": null,
       "registrar": "Bigshare Services Private Limited",
       "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
@@ -1602,7 +1380,7 @@
         "rating": "Watch",
         "points": 3,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -1616,18 +1394,152 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "fail",
-            "detail": "Rich P/E 92.02x"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 3.13%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "33% Fresh Issue"
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "HOTELPOLO",
+      "slug": "hotel-polo-towers-limited",
+      "companyName": "Hotel Polo Towers Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "17 Dec 2026",
+      "issueEndDate": "21 Dec 2026",
+      "listingDate": "24 Dec 2026",
+      "startIso": "2026-12-17",
+      "endIso": "2026-12-21",
+      "listingIso": "2026-12-24",
+      "priceBand": "INR 268",
+      "priceLow": 268.0,
+      "priceHigh": 268.0,
+      "lotSize": 55,
+      "minInvestment": 14740,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 2,500 million and offer for sale of up to 6,268,652 Equity shares (Including Anchor portion 46,79,102 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 2 per Equity Share",
+      "upiCutoff": "21-Dec-2026 (upto 5:00 PM)",
+      "subscription": {
+        "qib": 1.58,
+        "nii": 0.16,
+        "retail": 0.24,
+        "employee": null,
+        "total": 0.83
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Jun-26",
+          "FY26",
+          "FY25",
+          "FY24"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "54.56",
+            "44.00",
+            "46.73",
+            "39.80"
+          ],
+          [
+            "PAT Margin (%)",
+            "24.63",
+            "16.51",
+            "18.73",
+            "13.34"
+          ],
+          [
+            "EPS (INR)",
+            "1.46",
+            "3.40",
+            "3.47",
+            "2.01"
+          ],
+          [
+            "ROE (%)",
+            "6.94",
+            "16.69",
+            "19.55",
+            "11.62"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Part-financing for the cost of establishment, expansion and upgradation of the existing propert",
+          "amount": "62.88"
+        },
+        {
+          "label": "Financing the capital expenditure requirements of the Company",
+          "amount": "28.41"
+        },
+        {
+          "label": "Investment in the Subsidiaries for capital expenditure requirements",
+          "amount": "21.70"
+        },
+        {
+          "label": "Pre-payment/ re-payment, in part or full, of certain outstanding borrowings",
+          "amount": "29.30"
+        }
+      ],
+      "about": null,
+      "listingGain": null,
+      "registrar": "MUFG Intime India Private Limited",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Caution",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 3,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "warn",
+            "detail": "Moderate QIB 1.58x / Total 0.83x"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "fail",
+            "detail": "Low NII 0.16x, Retail 0.24x"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
@@ -1650,11 +1562,11 @@
       "lotSize": 90,
       "minInvestment": 13770,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 293.02 Cr",
-      "freshVsOfs": "INR 181.60 Cr / INR 111.42 Cr",
-      "freshPct": 62,
-      "ofsPct": 38,
-      "faceValue": "INR 10.00",
+      "issueSize": "Initial Public offer comprising Fresh Issue of up to 11,869,100 Equity Shares and Offer for Sale up to 7,282,300 Equity Shares (Anchor Allocation portion of 57,45,420 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Rs. 10 per Equity Share",
       "upiCutoff": "21-Dec-2026 (upto 5:00 PM)",
       "subscription": {
         "qib": 4.31,
@@ -1663,42 +1575,46 @@
         "employee": null,
         "total": 4.96
       },
-      "pe": 9.44,
-      "roce": 8.98,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 53.01,
-        "roce": 8.98,
-        "de": 1.46,
-        "patMargin": 2.29,
-        "ebitdaMargin": 3.32,
-        "pbv": 2.06
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "1,181.78",
-            "2,194.33",
-            "1,628.83"
+            "EBITDA Margin (%)",
+            "3.32",
+            "3.32",
+            "2.18",
+            "1.99"
           ],
           [
-            "EBITDA",
-            "39.18",
-            "72.92",
-            "35.45"
+            "PAT Margin (%)",
+            "2.29",
+            "2.06",
+            "0.88",
+            "1.07"
           ],
           [
-            "PAT",
-            "27.11",
-            "45.16",
-            "14.29"
+            "EPS (INR)",
+            "4.01",
+            "6.64",
+            "2.51",
+            "3.20"
+          ],
+          [
+            "ROE (%)",
+            "13.25",
+            "25.45",
+            "10.80",
+            "14.74"
           ]
         ]
       },
@@ -1720,7 +1636,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Distribution and supply of a diversified portfolio of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals.",
+      "about": null,
       "listingGain": null,
       "registrar": "KFin Technologies Limited",
       "registrarUrl": "https://ipostatus.kfintech.com/",
@@ -1729,10 +1645,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Strong",
-        "points": 4,
+        "rating": "Watch",
+        "points": 3,
         "maxPoints": 5,
-        "evaluatedChecks": 5,
+        "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -1746,18 +1662,140 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 9.44x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 8.98%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "62% Fresh Issue"
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "CARLINDIA",
+      "slug": "carlsberg-india-limited",
+      "companyName": "Carlsberg India Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "17 Dec 2026",
+      "issueEndDate": "21 Dec 2026",
+      "listingDate": "24 Dec 2026",
+      "startIso": "2026-12-17",
+      "endIso": "2026-12-21",
+      "listingIso": "2026-12-24",
+      "priceBand": "INR 425",
+      "priceLow": 425.0,
+      "priceHigh": 425.0,
+      "lotSize": 35,
+      "minInvestment": 14875,
+      "issueType": "Offer for Sale",
+      "issueSize": "Initial Public offer comprising of Offer for Sale of up to 86,418,887 Equity Shares (including Anchor reservation portion of 2,59,25,665 Equity Shares)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": "Re. 1 per Equity Share",
+      "upiCutoff": "21-Dec-2026 (upto 5:00 PM)",
+      "subscription": {
+        "qib": 115.77,
+        "nii": 24.01,
+        "retail": 4.86,
+        "employee": null,
+        "total": 43.54
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Sep-26",
+          "FY26",
+          "FY25",
+          "FY24"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "8.33",
+            "9.34",
+            "7.66",
+            "6.32"
+          ],
+          [
+            "PAT Margin (%)",
+            "5.57",
+            "6.14",
+            "4.92",
+            "4.04"
+          ],
+          [
+            "EPS (INR)",
+            "5.32",
+            "9.28",
+            "7.60",
+            "5.57"
+          ],
+          [
+            "ROE (%)",
+            "12.46",
+            "24.87",
+            "19.26",
+            "17.48"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Offer for sale",
+          "amount": "TBD"
+        }
+      ],
+      "about": null,
+      "listingGain": null,
+      "registrar": "MUFG Intime India Private Limited",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Watch",
+        "points": 2,
+        "maxPoints": 5,
+        "evaluatedChecks": 3,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pass",
+            "detail": "QIB 115.77x / Total 43.54x"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pass",
+            "detail": "NII 24.01x, Retail 4.86x"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "100% OFS: verify exit rationale"
           }
         ]
       }
@@ -1780,11 +1818,11 @@
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Fresh Issue",
-      "issueSize": "INR 70.00 Cr",
-      "freshVsOfs": "INR 70.00 Cr / 0",
-      "freshPct": 100,
-      "ofsPct": 0,
-      "faceValue": "INR 10.00",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
       "upiCutoff": null,
       "subscription": {
         "qib": null,
@@ -1793,42 +1831,46 @@
         "employee": null,
         "total": null
       },
-      "pe": 15.4,
-      "roce": 7.09,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 22.88,
-        "roce": 7.09,
-        "de": 1.18,
-        "patMargin": 10.22,
-        "ebitdaMargin": 17.39,
-        "pbv": 1.77
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Aug-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "65.63",
-            "140.11",
-            "128.84"
+            "EBITDA Margin (%)",
+            "17.39",
+            "17.54",
+            "17.07",
+            "13.08"
           ],
           [
-            "EBITDA",
-            "11.41",
-            "24.57",
-            "21.99"
+            "PAT Margin (%)",
+            "10.22",
+            "10.06",
+            "9.40",
+            "6.21"
           ],
           [
-            "PAT",
-            "6.71",
-            "14.10",
-            "12.11"
+            "EPS (INR)",
+            "4.52",
+            "9.97",
+            "8.65",
+            "5.25"
+          ],
+          [
+            "ROE (%)",
+            "9.53",
+            "22.14",
+            "30.94",
+            "27.17"
           ]
         ]
       },
@@ -1842,7 +1884,7 @@
           "amount": "TBD"
         }
       ],
-      "about": "Operating as a fully integrated textile manufacturing entity, Harit Industries Limited operates as a fully integrated home textile manufacturer producing readymade curtains and fabrics for curtains/upholstery across…",
+      "about": null,
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -1851,10 +1893,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Caution",
-        "points": 1,
+        "rating": "Pending Data",
+        "points": 0,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 1,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -1868,13 +1910,13 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 15.4x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 7.09%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
@@ -1902,11 +1944,11 @@
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 2116.21 Cr",
-      "freshVsOfs": "INR 1,366.21 Cr / INR 750.00 Cr",
-      "freshPct": 65,
-      "ofsPct": 35,
-      "faceValue": "INR 10.00",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
       "upiCutoff": null,
       "subscription": {
         "qib": null,
@@ -1915,42 +1957,46 @@
         "employee": null,
         "total": null
       },
-      "pe": 7.33,
-      "roce": 6.83,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 25.48,
-        "roce": 6.83,
-        "de": 3.51,
-        "patMargin": 25.06,
-        "ebitdaMargin": 61.2,
-        "pbv": 1.35
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Sep-26",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "2,774.91",
-            "4,120.91",
-            "3,441.02"
+            "EBITDA Margin (%)",
+            "61.20",
+            "51.75",
+            "53.84",
+            "59.13"
           ],
           [
-            "EBITDA",
-            "1,698.29",
-            "2,132.62",
-            "1,852.65"
+            "PAT Margin (%)",
+            "25.06",
+            "15.76",
+            "12.94",
+            "14.21"
           ],
           [
-            "PAT",
-            "695.31",
-            "649.40",
-            "445.38"
+            "EPS (INR)",
+            "8.66",
+            "9.17",
+            "8.18",
+            "7.21"
+          ],
+          [
+            "ROE (%)",
+            "12.74",
+            "13.71",
+            "12.48",
+            "14.56"
           ]
         ]
       },
@@ -1964,518 +2010,7 @@
           "amount": "100.71"
         }
       ],
-      "about": "Non‑banking financial institution dedicated to enabling financial independence for households and empowering grassroots entrepreneurs within the Indian economy.",
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Watch",
-        "points": 2,
-        "maxPoints": 5,
-        "evaluatedChecks": 3,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 7.33x (reasonable zone)"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 6.83%"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "pass",
-            "detail": "65% Fresh Issue"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "SILLVERTON",
-      "slug": "sillverton-industries-limited",
-      "companyName": "Sillverton Industries Limited",
-      "segment": "Mainboard",
-      "status": "Listed",
-      "issueStartDate": "16 Dec 2026",
-      "issueEndDate": "18 Dec 2026",
-      "listingDate": "23 Dec 2026",
-      "startIso": "2026-12-16",
-      "endIso": "2026-12-18",
-      "listingIso": "2026-12-23",
-      "priceBand": "INR 72",
-      "priceLow": 72.0,
-      "priceHigh": 72.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 425.00 Cr",
-      "freshVsOfs": "INR 255.80 Cr / INR 169.20 Cr",
-      "freshPct": 60,
-      "ofsPct": 40,
-      "faceValue": "INR 5.00",
-      "upiCutoff": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null
-      },
-      "pe": 13.38,
-      "roce": 11.44,
-      "peerPe": null,
-      "kpis": {
-        "roe": 24.66,
-        "roce": 11.44,
-        "de": 0.71,
-        "patMargin": 11.81,
-        "ebitdaMargin": 20.42,
-        "pbv": 1.95
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Sep-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "639.53",
-            "1,036.21",
-            "998.40"
-          ],
-          [
-            "EBITDA",
-            "130.58",
-            "167.15",
-            "158.23"
-          ],
-          [
-            "PAT",
-            "75.54",
-            "101.57",
-            "103.81"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Facility and repayment of bridge loan utilized towards - Captive Power Plant",
-          "amount": "107.55"
-        },
-        {
-          "label": "Facility and repayment of bridge loan utilized towards - CBG Plant",
-          "amount": "8.30"
-        },
-        {
-          "label": "Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter ca",
-          "amount": "10.53"
-        },
-        {
-          "label": "Facility and repayment of bridge loan utilized towards - construction of in-house warehouses",
-          "amount": "6.54"
-        }
-      ],
-      "about": "Manufacturing and marketing of eco-friendly specialty paper Sillverton Industries Limited specializes in the manufacturing and marketing of eco-friendly specialty paper, serving a wide spectrum of end-use industries through fully…",
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Watch",
-        "points": 2,
-        "maxPoints": 5,
-        "evaluatedChecks": 3,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 13.38x (reasonable zone)"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "warn",
-            "detail": "ROCE 11.44%"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "pass",
-            "detail": "60% Fresh Issue"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "ADD",
-      "slug": "alps-digital-devices-limited",
-      "companyName": "Alps Digital Devices Limited",
-      "segment": "SME",
-      "status": "Listed",
-      "issueStartDate": "15 Dec 2026",
-      "issueEndDate": "17 Dec 2026",
-      "listingDate": "22 Dec 2026",
-      "startIso": "2026-12-15",
-      "endIso": "2026-12-17",
-      "listingIso": "2026-12-22",
-      "priceBand": "INR 118",
-      "priceLow": 118.0,
-      "priceHigh": 118.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Fresh Issue",
-      "issueSize": "INR 48.10 Cr",
-      "freshVsOfs": "INR 48.10 Cr / 0",
-      "freshPct": 100,
-      "ofsPct": 0,
-      "faceValue": "INR 10.00",
-      "upiCutoff": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null
-      },
-      "pe": 9.28,
-      "roce": 31.08,
-      "peerPe": null,
-      "kpis": {
-        "roe": 67.99,
-        "roce": 31.08,
-        "de": 0.51,
-        "patMargin": 1.84,
-        "ebitdaMargin": 2.44,
-        "pbv": 2.04
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Sep-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "1,009.50",
-            "1,159.35",
-            "684.76"
-          ],
-          [
-            "EBITDA",
-            "24.62",
-            "23.14",
-            "12.94"
-          ],
-          [
-            "PAT",
-            "18.62",
-            "16.53",
-            "7.76"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "To meet working capital requirements",
-          "amount": "43.50"
-        },
-        {
-          "label": "General Corporate Purpose",
-          "amount": "TBD"
-        }
-      ],
-      "about": "Distribution and stockist of smartphones, digital devices and consumer technology products Alps Digital Devices Limited is a regional distributor and stockist of a leading global digital device manufacturer, referred to as its…",
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Watch",
-        "points": 2,
-        "maxPoints": 5,
-        "evaluatedChecks": 3,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 9.28x (reasonable zone)"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pass",
-            "detail": "ROCE 31.08%"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "warn",
-            "detail": "SME IPO: larger lot & liquidity risk"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "DASRA",
-      "slug": "dasra-healthcare-limited",
-      "companyName": "Dasra Healthcare Limited",
-      "segment": "SME",
-      "status": "Listed",
-      "issueStartDate": "15 Dec 2026",
-      "issueEndDate": "17 Dec 2026",
-      "listingDate": "22 Dec 2026",
-      "startIso": "2026-12-15",
-      "endIso": "2026-12-17",
-      "listingIso": "2026-12-22",
-      "priceBand": "INR 194",
-      "priceLow": 194.0,
-      "priceHigh": 194.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Fresh Issue",
-      "issueSize": "INR 72.75 Cr",
-      "freshVsOfs": "INR 72.75 Cr / 0",
-      "freshPct": 100,
-      "ofsPct": 0,
-      "faceValue": "INR 10.00",
-      "upiCutoff": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null
-      },
-      "pe": 19.64,
-      "roce": 14.76,
-      "peerPe": null,
-      "kpis": {
-        "roe": 38.59,
-        "roce": 14.76,
-        "de": 1.05,
-        "patMargin": 23.67,
-        "ebitdaMargin": 44.26,
-        "pbv": 1.9
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Sep-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "35.95",
-            "62.25",
-            "51.09"
-          ],
-          [
-            "EBITDA",
-            "15.91",
-            "26.80",
-            "19.01"
-          ],
-          [
-            "PAT",
-            "8.51",
-            "15.22",
-            "11.29"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Towards the purchase of capital equipment for the Existing Hospital",
-          "amount": "10.90"
-        },
-        {
-          "label": "To undertake renovation and interior of existing Hospital",
-          "amount": "7.15"
-        },
-        {
-          "label": "Funding the working capital requirement of the Company",
-          "amount": "6.00"
-        },
-        {
-          "label": "Pre-payment / repayment of Bank Loans",
-          "amount": "21.00"
-        }
-      ],
-      "about": "Providing healthcare facilities Dasra Healthcare Limited provides healthcare facilities to the people of Bhilwara, Dr Kailash Chandra Kabra and Dr Sangeeta Kabra, our Promoters started Krishna Hospital with 30 beds in the year…",
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Caution",
-        "points": 1,
-        "maxPoints": 5,
-        "evaluatedChecks": 3,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 19.64x (reasonable zone)"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "warn",
-            "detail": "ROCE 14.76%"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "warn",
-            "detail": "SME IPO: larger lot & liquidity risk"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "ATOMBERG",
-      "slug": "atomberg-technologies-limited",
-      "companyName": "Atomberg Technologies Limited",
-      "segment": "Mainboard",
-      "status": "Listed",
-      "issueStartDate": "11 Dec 2026",
-      "issueEndDate": "15 Dec 2026",
-      "listingDate": "18 Dec 2026",
-      "startIso": "2026-12-11",
-      "endIso": "2026-12-15",
-      "listingIso": "2026-12-18",
-      "priceBand": "INR 127",
-      "priceLow": 127.0,
-      "priceHigh": 127.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "INR 1329.57 Cr",
-      "freshVsOfs": "INR 425.00 Cr / INR 904.57 Cr",
-      "freshPct": 32,
-      "ofsPct": 68,
-      "faceValue": "INR 10.00",
-      "upiCutoff": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null
-      },
-      "pe": null,
-      "roce": null,
-      "peerPe": null,
-      "kpis": {
-        "roe": 11.71,
-        "de": 1.32,
-        "patMargin": 1.65,
-        "ebitdaMargin": 9.36,
-        "pbv": 4.35
-      },
-      "financials": {
-        "headers": [
-          "Particulars (INR In Cr.)",
-          "Sep-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "Revenue",
-            "963.61",
-            "1,293.77",
-            "959.51"
-          ],
-          [
-            "EBITDA",
-            "90.21",
-            "-37.12",
-            "-51.35"
-          ],
-          [
-            "PAT",
-            "15.90",
-            "-148.88",
-            "-117.40"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Repayment / prepayment, in full or in part, of certain borrowings",
-          "amount": "90.00"
-        },
-        {
-          "label": "Brand awareness and performance marketing activities",
-          "amount": "130.00"
-        },
-        {
-          "label": "Investment in research and development",
-          "amount": "100.00"
-        },
-        {
-          "label": "General corporate purposes",
-          "amount": "TBD"
-        }
-      ],
-      "about": "R&D-led technology brand focused on building differentiated consumer appliances through proprietary engineering, premium product innovation, and an integrated operating model The Company was founded in 2012 at the Indian…",
+      "about": null,
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2512,7 +2047,401 @@
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "32% Fresh Issue"
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SILLVERTON",
+      "slug": "sillverton-industries-limited",
+      "companyName": "Sillverton Industries Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "16 Dec 2026",
+      "issueEndDate": "18 Dec 2026",
+      "listingDate": "23 Dec 2026",
+      "startIso": "2026-12-16",
+      "endIso": "2026-12-18",
+      "listingIso": "2026-12-23",
+      "priceBand": "INR 72",
+      "priceLow": 72.0,
+      "priceHigh": 72.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Sep-26",
+          "FY26",
+          "FY25",
+          "FY24"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "20.42",
+            "16.13",
+            "15.85",
+            "13.65"
+          ],
+          [
+            "PAT Margin (%)",
+            "11.81",
+            "9.80",
+            "10.40",
+            "10.08"
+          ],
+          [
+            "EPS (INR)",
+            "3.08",
+            "4.14",
+            "4.23",
+            "3.61"
+          ],
+          [
+            "ROE (%)",
+            "12.33",
+            "18.92",
+            "23.86",
+            "26.74"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Facility and repayment of bridge loan utilized towards - Captive Power Plant",
+          "amount": "107.55"
+        },
+        {
+          "label": "Facility and repayment of bridge loan utilized towards - CBG Plant",
+          "amount": "8.30"
+        },
+        {
+          "label": "Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter ca",
+          "amount": "10.53"
+        },
+        {
+          "label": "Facility and repayment of bridge loan utilized towards - construction of in-house warehouses",
+          "amount": "6.54"
+        }
+      ],
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "ADD",
+      "slug": "alps-digital-devices-limited",
+      "companyName": "Alps Digital Devices Limited",
+      "segment": "SME",
+      "status": "Listed",
+      "issueStartDate": "15 Dec 2026",
+      "issueEndDate": "17 Dec 2026",
+      "listingDate": "22 Dec 2026",
+      "startIso": "2026-12-15",
+      "endIso": "2026-12-17",
+      "listingIso": "2026-12-22",
+      "priceBand": "INR 118",
+      "priceLow": 118.0,
+      "priceHigh": 118.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Sep-26",
+          "FY26",
+          "FY25",
+          "FY24"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "2.44",
+            "2.00",
+            "1.89",
+            "1.74"
+          ],
+          [
+            "PAT Margin (%)",
+            "1.84",
+            "1.43",
+            "1.13",
+            "1.12"
+          ],
+          [
+            "EPS (INR)",
+            "14.32",
+            "12.72",
+            "6.05",
+            "5.53"
+          ],
+          [
+            "ROE (%)",
+            "34.00",
+            "45.73",
+            "39.55",
+            "60.68"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "To meet working capital requirements",
+          "amount": "43.50"
+        },
+        {
+          "label": "General Corporate Purpose",
+          "amount": "TBD"
+        }
+      ],
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Pending Data",
+        "points": 0,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "SME IPO: larger lot & liquidity risk"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "DASRA",
+      "slug": "dasra-healthcare-limited",
+      "companyName": "Dasra Healthcare Limited",
+      "segment": "SME",
+      "status": "Listed",
+      "issueStartDate": "15 Dec 2026",
+      "issueEndDate": "17 Dec 2026",
+      "listingDate": "22 Dec 2026",
+      "startIso": "2026-12-15",
+      "endIso": "2026-12-17",
+      "listingIso": "2026-12-22",
+      "priceBand": "INR 194",
+      "priceLow": 194.0,
+      "priceHigh": 194.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Sep-26",
+          "FY26",
+          "FY25",
+          "FY24"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "44.26",
+            "43.05",
+            "37.21",
+            "40.31"
+          ],
+          [
+            "PAT Margin (%)",
+            "23.67",
+            "24.45",
+            "22.10",
+            "23.03"
+          ],
+          [
+            "EPS (INR)",
+            "11.09",
+            "19.83",
+            "14.70",
+            "[●]"
+          ],
+          [
+            "ROE (%)",
+            "19.29",
+            "42.76",
+            "55.45",
+            "362.46"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Towards the purchase of capital equipment for the Existing Hospital",
+          "amount": "10.90"
+        },
+        {
+          "label": "To undertake renovation and interior of existing Hospital",
+          "amount": "7.15"
+        },
+        {
+          "label": "Funding the working capital requirement of the Company",
+          "amount": "6.00"
+        },
+        {
+          "label": "Pre-payment / repayment of Bank Loans",
+          "amount": "21.00"
+        }
+      ],
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Pending Data",
+        "points": 0,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "SME IPO: larger lot & liquidity risk"
           }
         ]
       }
@@ -2535,11 +2464,11 @@
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Fresh Issue",
-      "issueSize": "INR 257.70 Cr",
-      "freshVsOfs": "INR 257.70 Cr / 0",
-      "freshPct": 100,
-      "ofsPct": 0,
-      "faceValue": "INR 1.00",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
       "upiCutoff": null,
       "subscription": {
         "qib": null,
@@ -2548,42 +2477,46 @@
         "employee": null,
         "total": null
       },
-      "pe": 11.02,
-      "roce": 3.42,
+      "pe": null,
+      "roce": null,
       "peerPe": null,
-      "kpis": {
-        "roe": 20.42,
-        "roce": 3.42,
-        "de": 1.55,
-        "patMargin": 12.55,
-        "ebitdaMargin": 27.02,
-        "pbv": 1.15
-      },
+      "kpis": null,
       "financials": {
         "headers": [
-          "Particulars (INR In Cr.)",
+          "Particulars",
           "Jun-25",
           "FY26",
-          "FY25"
+          "FY25",
+          "FY24"
         ],
         "rows": [
           [
-            "Revenue",
-            "2,813.89",
-            "9,357.98",
-            "6,252.83"
+            "EBITDA Margin (%)",
+            "27.02",
+            "30.83",
+            "15.25",
+            "23.75"
           ],
           [
-            "EBITDA",
-            "760.45",
-            "2,885.07",
-            "953.43"
+            "PAT Margin (%)",
+            "12.55",
+            "10.62",
+            "3.92",
+            "4.26"
           ],
           [
-            "PAT",
-            "353.02",
-            "994.18",
-            "244.82"
+            "EPS (INR)",
+            "0.24",
+            "0.68",
+            "0.18",
+            "0.17"
+          ],
+          [
+            "ROE (%)",
+            "5.11",
+            "15.18",
+            "5.14",
+            "12.37"
           ]
         ]
       },
@@ -2601,7 +2534,7 @@
           "amount": "233.81"
         }
       ],
-      "about": "Hospitality company that operates a large network of leased and franchised hotels, vacation homes, and living spaces around the world Oravel Stays Limited primarily operates a technology-driven hospitality platform that connects…",
+      "about": null,
       "listingGain": null,
       "registrar": "Verify in RHP",
       "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
@@ -2610,10 +2543,10 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Watch",
-        "points": 2,
+        "rating": "Pending Data",
+        "points": 1,
         "maxPoints": 5,
-        "evaluatedChecks": 3,
+        "evaluatedChecks": 1,
         "checks": [
           {
             "label": "Institutional Demand",
@@ -2627,37 +2560,37 @@
           },
           {
             "label": "Valuation (P/E)",
-            "state": "pass",
-            "detail": "P/E 11.02x (reasonable zone)"
+            "state": "pending",
+            "detail": "Check RHP valuation"
           },
           {
             "label": "Capital Efficiency (ROCE)",
-            "state": "fail",
-            "detail": "ROCE 3.42%"
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
           },
           {
             "label": "Issue Structure & Risk",
             "state": "pass",
-            "detail": "100% Fresh Issue"
+            "detail": "Includes Fresh Issue"
           }
         ]
       }
     },
     {
-      "symbol": "FIBE",
-      "slug": "social-worth-technologies-limited",
-      "companyName": "Social Worth Technologies Limited",
+      "symbol": "ATOMBERG",
+      "slug": "atomberg-technologies-limited",
+      "companyName": "Atomberg Technologies Limited",
       "segment": "Mainboard",
       "status": "Listed",
-      "issueStartDate": "10 Dec 2026",
-      "issueEndDate": "14 Dec 2026",
-      "listingDate": "17 Dec 2026",
-      "startIso": "2026-12-10",
-      "endIso": "2026-12-14",
-      "listingIso": "2026-12-17",
-      "priceBand": "INR 179",
-      "priceLow": 179.0,
-      "priceHigh": 179.0,
+      "issueStartDate": "11 Dec 2026",
+      "issueEndDate": "15 Dec 2026",
+      "listingDate": "18 Dec 2026",
+      "startIso": "2026-12-11",
+      "endIso": "2026-12-15",
+      "listingIso": "2026-12-18",
+      "priceBand": "INR 127",
+      "priceLow": 127.0,
+      "priceHigh": 127.0,
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Offer for Sale + Fresh Issue",
@@ -2678,8 +2611,63 @@
       "roce": null,
       "peerPe": null,
       "kpis": null,
-      "financials": null,
-      "objectives": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Sep-26",
+          "FY26",
+          "FY25",
+          "FY24"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "9.36",
+            "-2.87",
+            "-5.35",
+            "-19.08"
+          ],
+          [
+            "PAT Margin (%)",
+            "1.65",
+            "-11.51",
+            "-12.24",
+            "-24.98"
+          ],
+          [
+            "EPS (INR)",
+            "0.61",
+            "-3.09",
+            "-2.62",
+            "-5.07"
+          ],
+          [
+            "ROE (%)",
+            "5.86",
+            "-67.08",
+            "-108.90",
+            "-98.86"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Repayment / prepayment, in full or in part, of certain borrowings",
+          "amount": "90.00"
+        },
+        {
+          "label": "Brand awareness and performance marketing activities",
+          "amount": "130.00"
+        },
+        {
+          "label": "Investment in research and development",
+          "amount": "100.00"
+        },
+        {
+          "label": "General corporate purposes",
+          "amount": "TBD"
+        }
+      ],
       "about": null,
       "listingGain": null,
       "registrar": "Verify in RHP",
@@ -2687,7 +2675,7 @@
       "rhpUrl": null,
       "rhpRiskNote": null,
       "gmpReference": null,
-      "source": "NSE India",
+      "source": "NSE + IPOPlatform",
       "score": {
         "rating": "Pending Data",
         "points": 1,
@@ -2802,20 +2790,20 @@
       }
     },
     {
-      "symbol": "VERITASFIN",
-      "slug": "veritas-finance-limited",
-      "companyName": "Veritas Finance Limited",
+      "symbol": "FIBE",
+      "slug": "social-worth-technologies-limited",
+      "companyName": "Social Worth Technologies Limited",
       "segment": "Mainboard",
       "status": "Listed",
-      "issueStartDate": "09 Dec 2026",
-      "issueEndDate": "11 Dec 2026",
-      "listingDate": "16 Dec 2026",
-      "startIso": "2026-12-09",
-      "endIso": "2026-12-11",
-      "listingIso": "2026-12-16",
-      "priceBand": "INR 351",
-      "priceLow": 351.0,
-      "priceHigh": 351.0,
+      "issueStartDate": "10 Dec 2026",
+      "issueEndDate": "14 Dec 2026",
+      "listingDate": "17 Dec 2026",
+      "startIso": "2026-12-10",
+      "endIso": "2026-12-14",
+      "listingIso": "2026-12-17",
+      "priceBand": "INR 179",
+      "priceLow": 179.0,
+      "priceHigh": 179.0,
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Offer for Sale + Fresh Issue",
@@ -2895,6 +2883,85 @@
       "priceBand": "INR 130",
       "priceLow": 130.0,
       "priceHigh": 130.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "VERITASFIN",
+      "slug": "veritas-finance-limited",
+      "companyName": "Veritas Finance Limited",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "09 Dec 2026",
+      "issueEndDate": "11 Dec 2026",
+      "listingDate": "16 Dec 2026",
+      "startIso": "2026-12-09",
+      "endIso": "2026-12-11",
+      "listingIso": "2026-12-16",
+      "priceBand": "INR 351",
+      "priceLow": 351.0,
+      "priceHigh": 351.0,
       "lotSize": null,
       "minInvestment": null,
       "issueType": "Offer for Sale + Fresh Issue",
@@ -3276,85 +3343,6 @@
       }
     },
     {
-      "symbol": "SFABTECH",
-      "slug": "shreyas-fabtech-limited",
-      "companyName": "Shreyas Fabtech Limited",
-      "segment": "SME",
-      "status": "Listed",
-      "issueStartDate": "07 Dec 2026",
-      "issueEndDate": "09 Dec 2026",
-      "listingDate": "14 Dec 2026",
-      "startIso": "2026-12-07",
-      "endIso": "2026-12-09",
-      "listingIso": "2026-12-14",
-      "priceBand": "INR 70",
-      "priceLow": 70.0,
-      "priceHigh": 70.0,
-      "lotSize": null,
-      "minInvestment": null,
-      "issueType": "Fresh Issue",
-      "issueSize": "Check RHP",
-      "freshVsOfs": null,
-      "freshPct": null,
-      "ofsPct": null,
-      "faceValue": null,
-      "upiCutoff": null,
-      "subscription": {
-        "qib": null,
-        "nii": null,
-        "retail": null,
-        "employee": null,
-        "total": null
-      },
-      "pe": null,
-      "roce": null,
-      "peerPe": null,
-      "kpis": null,
-      "financials": null,
-      "objectives": null,
-      "about": null,
-      "listingGain": null,
-      "registrar": "Verify in RHP",
-      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE India",
-      "score": {
-        "rating": "Pending Data",
-        "points": 0,
-        "maxPoints": 5,
-        "evaluatedChecks": 1,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "pending",
-            "detail": "Awaiting live bids"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "pending",
-            "detail": "Awaiting category bids"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pending",
-            "detail": "Check RHP valuation"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pending",
-            "detail": "Check DRHP/RHP ratios"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "warn",
-            "detail": "SME IPO: larger lot & liquidity risk"
-          }
-        ]
-      }
-    },
-    {
       "symbol": "YOGIRAJ",
       "slug": "yogiraj-powertech-limited",
       "companyName": "Yogiraj Powertech Limited",
@@ -3434,9 +3422,88 @@
       }
     },
     {
-      "symbol": "TMCINDIA",
-      "slug": "tmc-transformers-india-limited",
-      "companyName": "TMC Transformers (India) Limited",
+      "symbol": "SFABTECH",
+      "slug": "shreyas-fabtech-limited",
+      "companyName": "Shreyas Fabtech Limited",
+      "segment": "SME",
+      "status": "Listed",
+      "issueStartDate": "07 Dec 2026",
+      "issueEndDate": "09 Dec 2026",
+      "listingDate": "14 Dec 2026",
+      "startIso": "2026-12-07",
+      "endIso": "2026-12-09",
+      "listingIso": "2026-12-14",
+      "priceBand": "INR 70",
+      "priceLow": 70.0,
+      "priceHigh": 70.0,
+      "lotSize": null,
+      "minInvestment": null,
+      "issueType": "Fresh Issue",
+      "issueSize": "Check RHP",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": null,
+      "subscription": {
+        "qib": null,
+        "nii": null,
+        "retail": null,
+        "employee": null,
+        "total": null
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": null,
+      "objectives": null,
+      "about": null,
+      "listingGain": null,
+      "registrar": "Verify in RHP",
+      "registrarUrl": "https://www.nseindia.com/invest/check-trades-bids-verify-ipo-bids",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE India",
+      "score": {
+        "rating": "Pending Data",
+        "points": 0,
+        "maxPoints": 5,
+        "evaluatedChecks": 1,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "pending",
+            "detail": "Awaiting live bids"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "pending",
+            "detail": "Awaiting category bids"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "warn",
+            "detail": "SME IPO: larger lot & liquidity risk"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "INTEGRIS",
+      "slug": "integris-medtech-limited",
+      "companyName": "Integris Medtech Limited",
       "segment": "Mainboard",
       "status": "Listed",
       "issueStartDate": "04 Dec 2026",
@@ -3445,12 +3512,12 @@
       "startIso": "2026-12-04",
       "endIso": "2026-12-08",
       "listingIso": "2026-12-11",
-      "priceBand": "INR 642",
-      "priceLow": 642.0,
-      "priceHigh": 642.0,
+      "priceBand": "INR 473",
+      "priceLow": 473.0,
+      "priceHigh": 473.0,
       "lotSize": null,
       "minInvestment": null,
-      "issueType": "Fresh Issue",
+      "issueType": "Offer for Sale + Fresh Issue",
       "issueSize": "Check RHP",
       "freshVsOfs": null,
       "freshPct": null,
