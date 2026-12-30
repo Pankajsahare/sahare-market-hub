@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAtIst": "30 Dec 2026, 17:46 IST",
-  "updatedIso": "2026-12-30T17:46:30.996999+05:30",
+  "updatedAtIst": "30 Dec 2026, 22:30 IST",
+  "updatedIso": "2026-12-30T22:30:45.081467+05:30",
   "dataNotice": "Indicative snapshot compiled from exchange feeds and public IPO filings/summaries. Always verify final figures in the official DRHP/RHP and registrar portals.",
   "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
   "marketContext": {
@@ -88,34 +88,39 @@
       "financials": {
         "headers": [
           "Particulars",
+          "Sep-26",
+          "FY26",
           "FY25",
-          "FY24",
-          "FY23"
+          "FY24"
         ],
         "rows": [
           [
             "EBITDA Margin (%)",
-            "9.77",
-            "10.34",
-            "8.01"
+            "10.42",
+            "9.27",
+            "8.51",
+            "7.03"
           ],
           [
             "PAT Margin (%)",
-            "4.68",
-            "5.42",
-            "3.32"
+            "6.84",
+            "4.71",
+            "4.72",
+            "5.48"
           ],
           [
             "EPS (INR)",
+            "2.34",
+            "1.53",
             "1.58",
-            "1.41",
-            "0.59"
+            "1.41"
           ],
           [
             "ROE (%)",
-            "27.44",
-            "33.87",
-            "21.48"
+            "24.33",
+            "21.05",
+            "27.42",
+            "33.87"
           ]
         ]
       },
@@ -213,34 +218,39 @@
       "financials": {
         "headers": [
           "Particulars",
+          "Jun-26",
+          "FY26",
           "FY25",
-          "FY24",
-          "FY23"
+          "FY24"
         ],
         "rows": [
           [
             "EBITDA Margin (%)",
+            "4.47",
+            "4.25",
             "5.41",
-            "4.21",
-            "4.33"
+            "4.21"
           ],
           [
             "PAT Margin (%)",
+            "2.71",
+            "2.40",
             "3.15",
-            "2.19",
-            "2.69"
+            "2.19"
           ],
           [
             "EPS (INR)",
+            "1.64",
+            "3.85",
             "5.09",
-            "1.72",
-            "4.04"
+            "1.72"
           ],
           [
             "ROE (%)",
+            "7.19",
+            "18.23",
             "29.35",
-            "14.06",
-            "38.08"
+            "14.06"
           ]
         ]
       },
@@ -323,7 +333,7 @@
       "subscription": {
         "qib": 1.51,
         "nii": 17.98,
-        "retail": 4.77,
+        "retail": 4.78,
         "employee": null,
         "total": 8.99
       },
@@ -398,7 +408,7 @@
           {
             "label": "Broad Participation",
             "state": "pass",
-            "detail": "NII 17.98x, Retail 4.77x"
+            "detail": "NII 17.98x, Retail 4.78x"
           },
           {
             "label": "Valuation (P/E)",
