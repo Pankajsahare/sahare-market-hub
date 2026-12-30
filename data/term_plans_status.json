@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-23 17:20 IST",
+ "checked_on": "2026-12-30 17:47 IST",
  "links": {
   "https://licindia.in": {
    "label": "LIC of India — website",
@@ -129,13 +129,13 @@
   },
   "https://www.tataaia.com": {
    "label": "Tata AIA Life — website",
-   "status": 200,
+   "status": 403,
    "fails": 0,
    "alerted": false
   },
   "https://www.tataaia.com/life-insurance-plans/term-insurance/sampoorna-raksha-promise.html": {
    "label": "Tata AIA Sampoorna Raksha Promise — PAGE",
-   "status": 200,
+   "status": 403,
    "fails": 0,
    "alerted": false
   },
@@ -340,13 +340,13 @@
   "https://avivaindia.com/sites/default/files/Aviva_Signature_3D_Term_Plan_122N148V01_Brochure.pdf": {
    "label": "Aviva Signature 3D Term Plan — PDF",
    "status": 404,
-   "fails": 4,
+   "fails": 5,
    "alerted": true
   },
   "https://avivaindia.com/aviva-signature-3d-term-plan/": {
    "label": "Aviva Signature 3D Term Plan — PAGE",
    "status": 404,
-   "fails": 4,
+   "fails": 5,
    "alerted": true
   },
   "https://www.generalicentrallife.com": {
