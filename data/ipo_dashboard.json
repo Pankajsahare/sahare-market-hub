@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "updatedAtIst": "30 Dec 2026, 01:22 IST",
-  "updatedIso": "2026-12-30T01:22:31.731350+05:30",
+  "updatedAtIst": "30 Dec 2026, 17:46 IST",
+  "updatedIso": "2026-12-30T17:46:30.996999+05:30",
   "dataNotice": "Indicative snapshot compiled from exchange feeds and public IPO filings/summaries. Always verify final figures in the official DRHP/RHP and registrar portals.",
   "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
   "marketContext": {
     "index": "NIFTY 50",
-    "last": 25274.85,
-    "change": -115.8,
-    "percentChange": -0.46,
+    "last": 25078.65,
+    "change": -196.2,
+    "percentChange": -0.78,
     "status": "Closed",
-    "tradeDate": "29-Dec-2026 15:40",
-    "marketCapLakhsCr": "501.26"
+    "tradeDate": "30-Dec-2026 15:40",
+    "marketCapLakhsCr": "496.65"
   },
   "counts": {
     "total": 32,
     "open": 4,
     "upcoming": 0,
-    "closed": 4,
-    "listed": 24,
+    "closed": 0,
+    "listed": 28,
     "mainboard": 24,
     "sme": 8,
     "enriched": 20
@@ -75,11 +75,11 @@
       "faceValue": "Rs. 5 per Equity Share",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": 0.23,
-        "nii": 1.43,
-        "retail": 0.95,
+        "qib": 0.56,
+        "nii": 8.81,
+        "retail": 2.77,
         "employee": null,
-        "total": 0.78
+        "total": 3.65
       },
       "pe": null,
       "roce": null,
@@ -142,20 +142,20 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Caution",
-        "points": 1,
+        "rating": "Watch",
+        "points": 3,
         "maxPoints": 5,
         "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
-            "state": "fail",
-            "detail": "Weak QIB 0.23x / Total 0.78x"
+            "state": "pass",
+            "detail": "QIB 0.56x / Total 3.65x"
           },
           {
             "label": "Broad Participation",
-            "state": "fail",
-            "detail": "Low NII 1.43x, Retail 0.95x"
+            "state": "pass",
+            "detail": "NII 8.81x, Retail 2.77x"
           },
           {
             "label": "Valuation (P/E)",
@@ -200,11 +200,11 @@
       "faceValue": "Rs. 10 per Equity Share",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": 8.02,
-        "nii": 2.28,
-        "retail": 1.21,
-        "employee": 2.09,
-        "total": 4.51
+        "qib": 11.0,
+        "nii": 10.42,
+        "retail": 4.13,
+        "employee": 5.14,
+        "total": 9.14
       },
       "pe": null,
       "roce": null,
@@ -264,19 +264,19 @@
       "source": "NSE + IPOPlatform",
       "score": {
         "rating": "Watch",
-        "points": 2,
+        "points": 3,
         "maxPoints": 5,
         "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
             "state": "pass",
-            "detail": "QIB 8.02x / Total 4.51x"
+            "detail": "QIB 11.0x / Total 9.14x"
           },
           {
             "label": "Broad Participation",
-            "state": "warn",
-            "detail": "NII 2.28x, Retail 1.21x"
+            "state": "pass",
+            "detail": "NII 10.42x, Retail 4.13x"
           },
           {
             "label": "Valuation (P/E)",
@@ -321,11 +321,11 @@
       "faceValue": "Rs. 2 per Equity Share",
       "upiCutoff": "30-Dec-2026 (upto 5:00 PM)",
       "subscription": {
-        "qib": 0.67,
-        "nii": 3.33,
-        "retail": 1.33,
+        "qib": 1.51,
+        "nii": 17.98,
+        "retail": 4.77,
         "employee": null,
-        "total": 2.46
+        "total": 8.99
       },
       "pe": null,
       "roce": null,
@@ -385,20 +385,20 @@
       "gmpReference": null,
       "source": "NSE + IPOPlatform",
       "score": {
-        "rating": "Caution",
-        "points": 0,
+        "rating": "Watch",
+        "points": 2,
         "maxPoints": 5,
         "evaluatedChecks": 3,
         "checks": [
           {
             "label": "Institutional Demand",
-            "state": "warn",
-            "detail": "Moderate QIB 0.67x / Total 2.46x"
+            "state": "pass",
+            "detail": "QIB 1.51x / Total 8.99x"
           },
           {
             "label": "Broad Participation",
-            "state": "warn",
-            "detail": "NII 3.33x, Retail 1.33x"
+            "state": "pass",
+            "detail": "NII 17.98x, Retail 4.77x"
           },
           {
             "label": "Valuation (P/E)",
@@ -553,15 +553,15 @@
       "slug": "sagar-defence-engineering-limited",
       "companyName": "Sagar Defence Engineering Limited",
       "segment": "Mainboard",
-      "status": "Closed",
+      "status": "Listed",
       "issueStartDate": "22 Dec 2026",
       "issueEndDate": "24 Dec 2026",
-      "listingDate": "TBA",
+      "listingDate": "30 Dec 2026",
       "startIso": "2026-12-22",
       "endIso": "2026-12-24",
-      "listingIso": null,
-      "priceBand": "INR 93 to INR 98",
-      "priceLow": 93.0,
+      "listingIso": "2026-12-30",
+      "priceBand": "INR 98",
+      "priceLow": 98.0,
       "priceHigh": 98.0,
       "lotSize": 153,
       "minInvestment": 14994,
@@ -687,15 +687,15 @@
       "slug": "supreet-chemicals-limited",
       "companyName": "Supreet Chemicals Limited",
       "segment": "Mainboard",
-      "status": "Closed",
+      "status": "Listed",
       "issueStartDate": "22 Dec 2026",
       "issueEndDate": "24 Dec 2026",
-      "listingDate": "TBA",
+      "listingDate": "30 Dec 2026",
       "startIso": "2026-12-22",
       "endIso": "2026-12-24",
-      "listingIso": null,
-      "priceBand": "INR 134 to INR 142",
-      "priceLow": 134.0,
+      "listingIso": "2026-12-30",
+      "priceBand": "INR 142",
+      "priceLow": 142.0,
       "priceHigh": 142.0,
       "lotSize": 105,
       "minInvestment": 14910,
@@ -817,15 +817,15 @@
       "slug": "krishna-buildspace-limited",
       "companyName": "Krishna Buildspace Limited",
       "segment": "Mainboard",
-      "status": "Closed",
+      "status": "Listed",
       "issueStartDate": "22 Dec 2026",
       "issueEndDate": "24 Dec 2026",
-      "listingDate": "TBA",
+      "listingDate": "30 Dec 2026",
       "startIso": "2026-12-22",
       "endIso": "2026-12-24",
-      "listingIso": null,
-      "priceBand": "INR 129 to INR 136",
-      "priceLow": 129.0,
+      "listingIso": "2026-12-30",
+      "priceBand": "INR 136",
+      "priceLow": 136.0,
       "priceHigh": 136.0,
       "lotSize": 110,
       "minInvestment": 14960,
@@ -923,131 +923,6 @@
             "label": "Broad Participation",
             "state": "pass",
             "detail": "NII 10.44x, Retail 4.59x"
-          },
-          {
-            "label": "Valuation (P/E)",
-            "state": "pending",
-            "detail": "Check RHP valuation"
-          },
-          {
-            "label": "Capital Efficiency (ROCE)",
-            "state": "pending",
-            "detail": "Check DRHP/RHP ratios"
-          },
-          {
-            "label": "Issue Structure & Risk",
-            "state": "pass",
-            "detail": "Includes Fresh Issue"
-          }
-        ]
-      }
-    },
-    {
-      "symbol": "NDRINVIT",
-      "slug": "ndr-invit-trust",
-      "companyName": "NDR InvIT Trust",
-      "segment": "Mainboard",
-      "status": "Closed",
-      "issueStartDate": "18 Dec 2026",
-      "issueEndDate": "22 Dec 2026",
-      "listingDate": "TBA",
-      "startIso": "2026-12-18",
-      "endIso": "2026-12-22",
-      "listingIso": null,
-      "priceBand": "INR 144 to INR 145",
-      "priceLow": 144.0,
-      "priceHigh": 145.0,
-      "lotSize": 103,
-      "minInvestment": 14935,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "issueSize": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,500 million and an Offer for sale of up to Rs. 3,000 million (including Anchor allocation portion of 2,32,75,734 units)",
-      "freshVsOfs": null,
-      "freshPct": null,
-      "ofsPct": null,
-      "faceValue": null,
-      "upiCutoff": "23-Dec-2026 (upto 12.00 PM)",
-      "subscription": {
-        "qib": 0.73,
-        "nii": 0.34,
-        "retail": null,
-        "employee": null,
-        "total": 0.55
-      },
-      "pe": null,
-      "roce": null,
-      "peerPe": null,
-      "kpis": null,
-      "financials": {
-        "headers": [
-          "Particulars",
-          "Jun-26",
-          "FY26",
-          "FY25"
-        ],
-        "rows": [
-          [
-            "EBITDA Margin (%)",
-            "[●]",
-            "[●]",
-            "[●]"
-          ],
-          [
-            "PAT Margin (%)",
-            "29.03",
-            "27.35",
-            "41.84"
-          ],
-          [
-            "EPS (INR)",
-            "0.85",
-            "2.90",
-            "3.51"
-          ],
-          [
-            "ROE (%)",
-            "0.80",
-            "3.04",
-            "3.50"
-          ]
-        ]
-      },
-      "objectives": [
-        {
-          "label": "Acquisition of 100% of the issued and paid up equity share capital of NDR Advanced Storage Priv",
-          "amount": "297.60"
-        },
-        {
-          "label": "General Corporate Purposes",
-          "amount": "TBD"
-        },
-        {
-          "label": "Acquisition of 100% of the interest of NDR Storewell Warehousing LLP",
-          "amount": "84.20"
-        }
-      ],
-      "about": null,
-      "listingGain": null,
-      "registrar": "MUFG Intime India Private Limited",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "rhpUrl": null,
-      "rhpRiskNote": null,
-      "gmpReference": null,
-      "source": "NSE + IPOPlatform",
-      "score": {
-        "rating": "Pending Data",
-        "points": 1,
-        "maxPoints": 5,
-        "evaluatedChecks": 3,
-        "checks": [
-          {
-            "label": "Institutional Demand",
-            "state": "fail",
-            "detail": "Weak QIB 0.73x / Total 0.55x"
-          },
-          {
-            "label": "Broad Participation",
-            "state": "fail",
-            "detail": "Low NII 0.34x, Retail 0x"
           },
           {
             "label": "Valuation (P/E)",
@@ -1261,6 +1136,131 @@
             "label": "Broad Participation",
             "state": "pass",
             "detail": "NII 71.28x, Retail 14.94x"
+          },
+          {
+            "label": "Valuation (P/E)",
+            "state": "pending",
+            "detail": "Check RHP valuation"
+          },
+          {
+            "label": "Capital Efficiency (ROCE)",
+            "state": "pending",
+            "detail": "Check DRHP/RHP ratios"
+          },
+          {
+            "label": "Issue Structure & Risk",
+            "state": "pass",
+            "detail": "Includes Fresh Issue"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "NDRINVIT",
+      "slug": "ndr-invit-trust",
+      "companyName": "NDR InvIT Trust",
+      "segment": "Mainboard",
+      "status": "Listed",
+      "issueStartDate": "18 Dec 2026",
+      "issueEndDate": "22 Dec 2026",
+      "listingDate": "30 Dec 2026",
+      "startIso": "2026-12-18",
+      "endIso": "2026-12-22",
+      "listingIso": "2026-12-30",
+      "priceBand": "INR 146",
+      "priceLow": 146.0,
+      "priceHigh": 146.0,
+      "lotSize": 103,
+      "minInvestment": 15038,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "issueSize": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,500 million and an Offer for sale of up to Rs. 3,000 million (including Anchor allocation portion of 2,32,75,734 units)",
+      "freshVsOfs": null,
+      "freshPct": null,
+      "ofsPct": null,
+      "faceValue": null,
+      "upiCutoff": "23-Dec-2026 (upto 12.00 PM)",
+      "subscription": {
+        "qib": 0.73,
+        "nii": 0.34,
+        "retail": null,
+        "employee": null,
+        "total": 0.55
+      },
+      "pe": null,
+      "roce": null,
+      "peerPe": null,
+      "kpis": null,
+      "financials": {
+        "headers": [
+          "Particulars",
+          "Jun-26",
+          "FY26",
+          "FY25"
+        ],
+        "rows": [
+          [
+            "EBITDA Margin (%)",
+            "[●]",
+            "[●]",
+            "[●]"
+          ],
+          [
+            "PAT Margin (%)",
+            "29.03",
+            "27.35",
+            "41.84"
+          ],
+          [
+            "EPS (INR)",
+            "0.85",
+            "2.90",
+            "3.51"
+          ],
+          [
+            "ROE (%)",
+            "0.80",
+            "3.04",
+            "3.50"
+          ]
+        ]
+      },
+      "objectives": [
+        {
+          "label": "Acquisition of 100% of the issued and paid up equity share capital of NDR Advanced Storage Priv",
+          "amount": "297.60"
+        },
+        {
+          "label": "General Corporate Purposes",
+          "amount": "TBD"
+        },
+        {
+          "label": "Acquisition of 100% of the interest of NDR Storewell Warehousing LLP",
+          "amount": "84.20"
+        }
+      ],
+      "about": null,
+      "listingGain": null,
+      "registrar": "MUFG Intime India Private Limited",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "rhpUrl": null,
+      "rhpRiskNote": null,
+      "gmpReference": null,
+      "source": "NSE + IPOPlatform",
+      "score": {
+        "rating": "Pending Data",
+        "points": 1,
+        "maxPoints": 5,
+        "evaluatedChecks": 3,
+        "checks": [
+          {
+            "label": "Institutional Demand",
+            "state": "fail",
+            "detail": "Weak QIB 0.73x / Total 0.55x"
+          },
+          {
+            "label": "Broad Participation",
+            "state": "fail",
+            "detail": "Low NII 0.34x, Retail 0x"
           },
           {
             "label": "Valuation (P/E)",
