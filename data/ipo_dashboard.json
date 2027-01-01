@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAtIst": "01 Jan 2027, 01:16 IST",
-  "updatedIso": "2027-01-01T01:16:33.739893+05:30",
+  "updatedAtIst": "01 Jan 2027, 18:42 IST",
+  "updatedIso": "2027-01-01T18:42:06.065914+05:30",
   "dataNotice": "Indicative snapshot compiled from exchange feeds and public IPO filings/summaries. Always verify final figures in the official DRHP/RHP and registrar portals.",
   "gmpNotice": "GMP (Grey Market Premium) is unofficial and unregulated. Never make an IPO application decision based solely on GMP.",
   "marketContext": {
     "index": "NIFTY 50",
-    "last": 25309.9,
-    "change": 231.25,
-    "percentChange": 0.92,
+    "last": 25275.5,
+    "change": -34.4,
+    "percentChange": -0.14,
     "status": "Closed",
-    "tradeDate": "31-Dec-2026 15:40",
-    "marketCapLakhsCr": "501.36"
+    "tradeDate": "01-Jan-2027 15:40",
+    "marketCapLakhsCr": "501.23"
   },
   "counts": {
     "total": 28,
