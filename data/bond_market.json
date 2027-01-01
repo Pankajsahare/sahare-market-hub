@@ -1,113 +1,113 @@
 {
- "updated": "2027-01-01T02:13+05:30",
- "pricesAsOf": "2026-12-31",
+ "updated": "2027-01-02T02:33+05:30",
+ "pricesAsOf": "2027-01-01",
  "curve": [
   {
    "t": 1,
    "label": "1Y",
-   "ytm": 6.01,
-   "n": 2,
+   "ytm": 6.99,
+   "n": 1,
    "bonds": [
-    "7.06% GS 2028",
-    "7.37% GS 2028"
+    "5.91% GS 2028"
    ]
   },
   {
    "t": 2,
    "label": "2Y",
-   "ytm": 6.28,
+   "ytm": 6.8,
    "n": 5,
    "bonds": [
+    "5.91% GS 2028",
     "7.10% GS 2029",
-    "7.06% GS 2028",
-    "7.04% GS 2029"
+    "6.03% GS 2029"
    ]
   },
   {
    "t": 3,
    "label": "3Y",
-   "ytm": 6.38,
+   "ytm": 6.48,
    "n": 6,
    "bonds": [
-    "7.10% GS 2029",
     "7.17% GS 2030",
-    "8.97% GS 2030"
+    "8.97% GS 2030",
+    "7.10% GS 2029"
    ]
   },
   {
    "t": 5,
    "label": "5Y",
-   "ytm": 6.55,
-   "n": 5,
+   "ytm": 6.51,
+   "n": 6,
    "bonds": [
     "7.26% GS 2032",
     "7.95% GS 2032",
-    "6.36% GS 2031"
+    "6.79% GS 2031"
    ]
   },
   {
    "t": 7,
    "label": "7Y",
-   "ytm": 6.97,
-   "n": 3,
+   "ytm": 7.25,
+   "n": 5,
    "bonds": [
-    "6.57% GS 2033",
-    "7.57% GS 2033",
-    "6.68% GS 2033"
+    "7.50% GS 2034",
+    "7.18% GS 2033",
+    "7.26% GS 2033"
    ]
   },
   {
    "t": 10,
    "label": "10Y",
-   "ytm": 7.22,
-   "n": 7,
+   "ytm": 7.15,
+   "n": 6,
    "bonds": [
-    "7.21% GS 2036",
     "7.54% GS 2036",
-    "7.41% GS 2036"
+    "7.41% GS 2036",
+    "6.94% GS 2036"
    ]
   },
   {
    "t": 15,
    "label": "15Y",
-   "ytm": 7.12,
+   "ytm": 7.06,
    "n": 3,
    "bonds": [
-    "7.23% GS 2039",
     "7.06% GS 2041",
-    "6.68% GS 2040"
+    "7.23% GS 2039",
+    "8.83% GS 2041"
    ]
   },
   {
    "t": 20,
    "label": "20Y",
-   "ytm": 7.54,
-   "n": 2,
+   "ytm": 7.6,
+   "n": 3,
    "bonds": [
     "6.67% GS 2050",
-    "7.72% GS 2049"
+    "7.72% GS 2049",
+    "7.06% GS 2046"
    ]
   },
   {
    "t": 30,
    "label": "30Y",
-   "ytm": 7.48,
+   "ytm": 7.53,
    "n": 6,
    "bonds": [
-    "7.24% GS 2055",
     "7.63% GS 2056",
-    "7.50% GS 2056"
+    "7.09% GS 2054",
+    "7.24% GS 2055"
    ]
   },
   {
    "t": 40,
    "label": "40Y",
-   "ytm": 7.7,
+   "ytm": 7.72,
    "n": 7,
    "bonds": [
     "7.25% GS 2063",
-    "7.34% GS 2064",
-    "7.71% GS 2066"
+    "7.71% GS 2066",
+    "6.90% GS 2065"
    ]
   }
  ],
@@ -118,12 +118,12 @@
    "coupon": 7.02,
    "maturity": "2027-06-30",
    "exactMaturity": false,
-   "price": 100.2,
-   "ytm": 6.599,
-   "turnover": 5096973.44,
+   "price": 100.59,
+   "ytm": 5.78,
+   "turnover": 1016598.86,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 0.4928131416837782
+   "day": "2027-01-01",
+   "years": 0.49007529089664614
   },
   {
    "name": "7.38% GS 2027",
@@ -131,25 +131,25 @@
    "coupon": 7.38,
    "maturity": "2027-06-30",
    "exactMaturity": false,
-   "price": 100.45,
-   "ytm": 6.436,
-   "turnover": 3443038.51,
+   "price": 100.72,
+   "ytm": 5.866,
+   "turnover": 3712837.42,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 0.4928131416837782
+   "day": "2027-01-01",
+   "years": 0.49007529089664614
   },
   {
-   "name": "7.06% GS 2028",
-   "symbol": "706GS2028",
-   "coupon": 7.06,
+   "name": "5.91% GS 2028",
+   "symbol": "591GS2028",
+   "coupon": 5.91,
    "maturity": "2028-06-30",
    "exactMaturity": false,
-   "price": 101.53,
-   "ytm": 5.975,
-   "turnover": 149959.81,
+   "price": 98.5,
+   "ytm": 6.985,
+   "turnover": 502448.5,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 1.4948665297741273
+   "day": "2027-01-01",
+   "years": 1.4921286789869952
   },
   {
    "name": "7.37% GS 2028",
@@ -157,12 +157,12 @@
    "coupon": 7.37,
    "maturity": "2028-06-30",
    "exactMaturity": false,
-   "price": 101.81,
-   "ytm": 6.085,
-   "turnover": 59250.42,
+   "price": 103.0,
+   "ytm": 5.253,
+   "turnover": 122592.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 1.4948665297741273
+   "day": "2027-01-01",
+   "years": 1.4921286789869952
   },
   {
    "name": "6.20% GS 2029",
@@ -170,25 +170,38 @@
    "coupon": 6.2,
    "maturity": "2029-06-30",
    "exactMaturity": false,
-   "price": 100.11,
-   "ytm": 6.152,
-   "turnover": 50055.0,
+   "price": 101.0,
+   "ytm": 5.763,
+   "turnover": 5050.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 2.4941820670773445
+   "day": "2027-01-01",
+   "years": 2.4914442162902124
   },
   {
-   "name": "7.04% GS 2029",
-   "symbol": "704GS2029",
-   "coupon": 7.04,
+   "name": "6.03% GS 2029",
+   "symbol": "603GS2029",
+   "coupon": 6.03,
    "maturity": "2029-06-30",
    "exactMaturity": false,
-   "price": 100.5,
-   "ytm": 6.818,
-   "turnover": 149041.5,
+   "price": 99.88,
+   "ytm": 6.082,
+   "turnover": 9988.12,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 2.4941820670773445
+   "day": "2027-01-01",
+   "years": 2.4914442162902124
+  },
+  {
+   "name": "6.45% GS 2029",
+   "symbol": "645GS2029",
+   "coupon": 6.45,
+   "maturity": "2029-06-30",
+   "exactMaturity": false,
+   "price": 101.25,
+   "ytm": 5.903,
+   "turnover": 101.25,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 2.4914442162902124
   },
   {
    "name": "7.10% GS 2029",
@@ -196,12 +209,12 @@
    "coupon": 7.1,
    "maturity": "2029-06-30",
    "exactMaturity": false,
-   "price": 101.91,
-   "ytm": 6.261,
-   "turnover": 641492.5,
+   "price": 102.5,
+   "ytm": 6.004,
+   "turnover": 104549.9,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 2.4941820670773445
+   "day": "2027-01-01",
+   "years": 2.4914442162902124
   },
   {
    "name": "7.17% GS 2030",
@@ -209,25 +222,12 @@
    "coupon": 7.17,
    "maturity": "2030-06-30",
    "exactMaturity": false,
-   "price": 102.2,
-   "ytm": 6.456,
-   "turnover": 223698.0,
+   "price": 101.1,
+   "ytm": 6.81,
+   "turnover": 535070.7,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 3.4934976043805612
-  },
-  {
-   "name": "7.32% GS 2030",
-   "symbol": "732GS2030",
-   "coupon": 7.32,
-   "maturity": "2030-06-30",
-   "exactMaturity": false,
-   "price": 101.0,
-   "ytm": 6.992,
-   "turnover": 43407.0,
-   "src": "NSE",
-   "day": "2026-12-31",
-   "years": 3.4934976043805612
+   "day": "2027-01-01",
+   "years": 3.490759753593429
   },
   {
    "name": "8.97% GS 2030",
@@ -235,12 +235,12 @@
    "coupon": 8.97,
    "maturity": "2030-06-30",
    "exactMaturity": false,
-   "price": 108.48,
-   "ytm": 6.231,
-   "turnover": 164267.68,
+   "price": 108.99,
+   "ytm": 6.073,
+   "turnover": 283396.5,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 3.4934976043805612
+   "day": "2027-01-01",
+   "years": 3.490759753593429
   },
   {
    "name": "6.79% GS 2031",
@@ -248,12 +248,12 @@
    "coupon": 6.79,
    "maturity": "2031-06-30",
    "exactMaturity": false,
-   "price": 99.9,
-   "ytm": 6.816,
-   "turnover": 41958.0,
+   "price": 97.01,
+   "ytm": 7.588,
+   "turnover": 533555.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 4.492813141683778
+   "day": "2027-01-01",
+   "years": 4.490075290896646
   },
   {
    "name": "6.10% GS 2031",
@@ -262,11 +262,11 @@
    "maturity": "2031-06-30",
    "exactMaturity": false,
    "price": 109.0,
-   "ytm": 3.897,
+   "ytm": 3.896,
    "turnover": 109.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 4.492813141683778
+   "day": "2027-01-01",
+   "years": 4.490075290896646
   },
   {
    "name": "6.36% GS 2031",
@@ -274,12 +274,12 @@
    "coupon": 6.36,
    "maturity": "2031-06-30",
    "exactMaturity": false,
-   "price": 99.5,
-   "ytm": 6.49,
-   "turnover": 67461.0,
+   "price": 99.0,
+   "ytm": 6.621,
+   "turnover": 1188.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 4.492813141683778
+   "day": "2027-01-01",
+   "years": 4.490075290896646
   },
   {
    "name": "6.53% GS 2031",
@@ -287,12 +287,25 @@
    "coupon": 6.53,
    "maturity": "2031-06-30",
    "exactMaturity": false,
-   "price": 98.1,
-   "ytm": 7.03,
-   "turnover": 9810.0,
+   "price": 100.0,
+   "ytm": 6.53,
+   "turnover": 20696.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 4.492813141683778
+   "day": "2027-01-01",
+   "years": 4.490075290896646
+  },
+  {
+   "name": "6.54% GS 2032",
+   "symbol": "654GS2032",
+   "coupon": 6.54,
+   "maturity": "2032-06-30",
+   "exactMaturity": false,
+   "price": 102.1,
+   "ytm": 6.084,
+   "turnover": 102203.5,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 5.492128678986996
   },
   {
    "name": "7.26% GS 2032",
@@ -300,12 +313,12 @@
    "coupon": 7.26,
    "maturity": "2032-06-30",
    "exactMaturity": false,
-   "price": 103.5,
-   "ytm": 6.492,
-   "turnover": 2087675.84,
+   "price": 104.0,
+   "ytm": 6.385,
+   "turnover": 2534570.1,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 5.494866529774128
+   "day": "2027-01-01",
+   "years": 5.492128678986996
   },
   {
    "name": "7.95% GS 2032",
@@ -313,12 +326,12 @@
    "coupon": 7.95,
    "maturity": "2032-06-30",
    "exactMaturity": false,
-   "price": 105.88,
-   "ytm": 6.655,
-   "turnover": 935292.5,
+   "price": 107.8,
+   "ytm": 6.25,
+   "turnover": 815500.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 5.494866529774128
+   "day": "2027-01-01",
+   "years": 5.492128678986996
   },
   {
    "name": "6.57% GS 2033",
@@ -326,12 +339,12 @@
    "coupon": 6.57,
    "maturity": "2033-06-30",
    "exactMaturity": false,
-   "price": 98.05,
-   "ytm": 6.948,
-   "turnover": 68745.0,
+   "price": 100.0,
+   "ytm": 6.57,
+   "turnover": 1000.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 6.494182067077344
+   "day": "2027-01-01",
+   "years": 6.491444216290212
   },
   {
    "name": "6.68% GS 2033",
@@ -339,38 +352,62 @@
    "coupon": 6.68,
    "maturity": "2033-06-30",
    "exactMaturity": false,
-   "price": 99.13,
-   "ytm": 6.848,
-   "turnover": 9913.0,
+   "price": 99.3,
+   "ytm": 6.815,
+   "turnover": 65030.5,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 6.494182067077344
+   "day": "2027-01-01",
+   "years": 6.491444216290212
   },
   {
-   "name": "7.57% GS 2033",
-   "symbol": "757GS2033",
-   "coupon": 7.57,
+   "name": "7.18% GS 2033",
+   "symbol": "718GS2033",
+   "coupon": 7.18,
    "maturity": "2033-06-30",
    "exactMaturity": false,
-   "price": 102.31,
-   "ytm": 7.119,
-   "turnover": 15346.5,
+   "price": 101.9,
+   "ytm": 6.813,
+   "turnover": 223615.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 6.494182067077344
+   "day": "2027-01-01",
+   "years": 6.491444216290212
   },
   {
-   "name": "6.64% GS 2035",
-   "symbol": "664GS2035",
-   "coupon": 6.64,
+   "name": "7.26% GS 2033",
+   "symbol": "726GS2033",
+   "coupon": 7.26,
+   "maturity": "2033-06-30",
+   "exactMaturity": false,
+   "price": 103.0,
+   "ytm": 6.683,
+   "turnover": 84082.98,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 6.491444216290212
+  },
+  {
+   "name": "7.50% GS 2034",
+   "coupon": 7.5,
+   "maturity": "2034-08-10",
+   "price": 101.35,
+   "ytm": 7.264,
+   "turnover": 9122000.0,
+   "src": "BSE",
+   "day": "2027-01-01",
+   "years": 7.603011635865846
+  },
+  {
+   "name": "6.67% GS 2035",
+   "symbol": "667GS2035",
+   "coupon": 6.67,
    "maturity": "2035-06-30",
    "exactMaturity": false,
-   "price": 96.64,
-   "ytm": 7.175,
-   "turnover": 2609.28,
+   "price": 97.0,
+   "ytm": 7.147,
+   "turnover": 97000.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 8.492813141683778
+   "day": "2027-01-01",
+   "years": 8.490075290896646
   },
   {
    "name": "6.94% GS 2036",
@@ -378,12 +415,25 @@
    "coupon": 6.94,
    "maturity": "2036-06-30",
    "exactMaturity": false,
-   "price": 98.89,
-   "ytm": 7.103,
-   "turnover": 1081669.97,
+   "price": 98.94,
+   "ytm": 7.095,
+   "turnover": 2958371.5,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 9.494866529774127
+   "day": "2027-01-01",
+   "years": 9.492128678986996
+  },
+  {
+   "name": "7.21% GS 2036",
+   "symbol": "721GS2036",
+   "coupon": 7.21,
+   "maturity": "2036-06-30",
+   "exactMaturity": false,
+   "price": 100.28,
+   "ytm": 7.169,
+   "turnover": 320434.0,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 9.492128678986996
   },
   {
    "name": "7.41% GS 2036",
@@ -391,12 +441,12 @@
    "coupon": 7.41,
    "maturity": "2036-06-30",
    "exactMaturity": false,
-   "price": 102.6,
-   "ytm": 7.03,
-   "turnover": 1541524.99,
+   "price": 102.2,
+   "ytm": 7.088,
+   "turnover": 7859073.54,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 9.494866529774127
+   "day": "2027-01-01",
+   "years": 9.492128678986996
   },
   {
    "name": "7.54% GS 2036",
@@ -404,36 +454,12 @@
    "coupon": 7.54,
    "maturity": "2036-06-30",
    "exactMaturity": false,
-   "price": 102.67,
-   "ytm": 7.148,
-   "turnover": 116937296.5,
+   "price": 102.56,
+   "ytm": 7.164,
+   "turnover": 145705843.71,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 9.494866529774127
-  },
-  {
-   "name": "7.21% GS 2036",
-   "coupon": 7.21,
-   "maturity": "2036-12-14",
-   "price": 99.66,
-   "ytm": 7.258,
-   "turnover": 249138000.0,
-   "src": "BSE",
-   "day": "2026-12-31",
-   "years": 9.952087611225188
-  },
-  {
-   "name": "7.21% GS 2036",
-   "symbol": "721GS2036",
-   "coupon": 7.21,
-   "maturity": "2036-12-14",
-   "exactMaturity": true,
-   "price": 99.9,
-   "ytm": 7.223,
-   "turnover": 40859.1,
-   "src": "NSE",
-   "day": "2026-12-31",
-   "years": 9.952087611225188
+   "day": "2027-01-01",
+   "years": 9.492128678986996
   },
   {
    "name": "7.18% GS 2037",
@@ -441,12 +467,12 @@
    "coupon": 7.18,
    "maturity": "2037-06-30",
    "exactMaturity": false,
-   "price": 102.9,
-   "ytm": 6.789,
-   "turnover": 30827.9,
+   "price": 103.39,
+   "ytm": 6.724,
+   "turnover": 1600062.27,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 10.494182067077345
+   "day": "2027-01-01",
+   "years": 10.491444216290212
   },
   {
    "name": "7.23% GS 2039",
@@ -454,25 +480,12 @@
    "coupon": 7.23,
    "maturity": "2039-06-30",
    "exactMaturity": false,
-   "price": 100.3,
-   "ytm": 7.193,
-   "turnover": 5275830.6,
+   "price": 100.0,
+   "ytm": 7.23,
+   "turnover": 5500.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 12.492813141683778
-  },
-  {
-   "name": "6.68% GS 2040",
-   "symbol": "668GS2040",
-   "coupon": 6.68,
-   "maturity": "2040-06-30",
-   "exactMaturity": false,
-   "price": 98.75,
-   "ytm": 6.823,
-   "turnover": 118238.0,
-   "src": "NSE",
-   "day": "2026-12-31",
-   "years": 13.494866529774127
+   "day": "2027-01-01",
+   "years": 12.490075290896646
   },
   {
    "name": "7.06% GS 2041",
@@ -482,10 +495,36 @@
    "exactMaturity": false,
    "price": 100.0,
    "ytm": 7.06,
-   "turnover": 5158951.55,
+   "turnover": 4633987.45,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 14.494182067077345
+   "day": "2027-01-01",
+   "years": 14.491444216290212
+  },
+  {
+   "name": "8.83% GS 2041",
+   "symbol": "883GS2041",
+   "coupon": 8.83,
+   "maturity": "2041-06-30",
+   "exactMaturity": false,
+   "price": 110.0,
+   "ytm": 7.674,
+   "turnover": 2186.3,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 14.491444216290212
+  },
+  {
+   "name": "7.06% GS 2046",
+   "symbol": "706GS2046",
+   "coupon": 7.06,
+   "maturity": "2046-06-30",
+   "exactMaturity": false,
+   "price": 107.5,
+   "ytm": 6.382,
+   "turnover": 107.5,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 19.49075975359343
   },
   {
    "name": "7.72% GS 2049",
@@ -495,10 +534,10 @@
    "exactMaturity": false,
    "price": 107.0,
    "ytm": 7.093,
-   "turnover": 10379.0,
+   "turnover": 21400.0,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 22.494182067077343
+   "day": "2027-01-01",
+   "years": 22.491444216290212
   },
   {
    "name": "6.67% GS 2050",
@@ -506,12 +545,12 @@
    "coupon": 6.67,
    "maturity": "2050-06-30",
    "exactMaturity": false,
-   "price": 90.5,
-   "ytm": 7.539,
-   "turnover": 1884385.5,
+   "price": 89.75,
+   "ytm": 7.613,
+   "turnover": 1111402.25,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 23.49349760438056
+   "day": "2027-01-01",
+   "years": 23.49075975359343
   },
   {
    "name": "6.99% GS 2051",
@@ -519,12 +558,25 @@
    "coupon": 6.99,
    "maturity": "2051-06-30",
    "exactMaturity": false,
-   "price": 92.78,
-   "ytm": 7.646,
-   "turnover": 414199.69,
+   "price": 92.5,
+   "ytm": 7.674,
+   "turnover": 102463.5,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 24.49281314168378
+   "day": "2027-01-01",
+   "years": 24.490075290896645
+  },
+  {
+   "name": "7.36% GS 2052",
+   "symbol": "736GS2052",
+   "coupon": 7.36,
+   "maturity": "2052-06-30",
+   "exactMaturity": false,
+   "price": 100.0,
+   "ytm": 7.36,
+   "turnover": 259300.0,
+   "src": "NSE",
+   "day": "2027-01-01",
+   "years": 25.492128678986994
   },
   {
    "name": "7.09% GS 2054",
@@ -532,12 +584,12 @@
    "coupon": 7.09,
    "maturity": "2054-06-30",
    "exactMaturity": false,
-   "price": 96.5,
-   "ytm": 7.389,
-   "turnover": 803773.0,
+   "price": 95.99,
+   "ytm": 7.434,
+   "turnover": 5029087.52,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 27.49349760438056
+   "day": "2027-01-01",
+   "years": 27.49075975359343
   },
   {
    "name": "7.24% GS 2055",
@@ -545,25 +597,12 @@
    "coupon": 7.24,
    "maturity": "2055-06-30",
    "exactMaturity": false,
-   "price": 97.2,
-   "ytm": 7.479,
-   "turnover": 13534462.41,
+   "price": 97.15,
+   "ytm": 7.483,
+   "turnover": 3168225.6,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 28.49281314168378
-  },
-  {
-   "name": "7.50% GS 2056",
-   "symbol": "750GS2056",
-   "coupon": 7.5,
-   "maturity": "2056-06-30",
-   "exactMaturity": false,
-   "price": 100.0,
-   "ytm": 7.5,
-   "turnover": 807450.25,
-   "src": "NSE",
-   "day": "2026-12-31",
-   "years": 29.49486652977413
+   "day": "2027-01-01",
+   "years": 28.490075290896645
   },
   {
    "name": "7.63% GS 2056",
@@ -571,12 +610,12 @@
    "coupon": 7.63,
    "maturity": "2056-06-30",
    "exactMaturity": false,
-   "price": 100.4,
-   "ytm": 7.596,
-   "turnover": 1110406.22,
+   "price": 100.71,
+   "ytm": 7.569,
+   "turnover": 17014594.05,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 29.49486652977413
+   "day": "2027-01-01",
+   "years": 29.492128678986994
   },
   {
    "name": "6.76% GS 2061",
@@ -586,10 +625,10 @@
    "exactMaturity": false,
    "price": 93.0,
    "ytm": 7.319,
-   "turnover": 82754.9,
+   "turnover": 81716.9,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 34.49418206707735
+   "day": "2027-01-01",
+   "years": 34.49144421629021
   },
   {
    "name": "6.95% GS 2061",
@@ -597,12 +636,12 @@
    "coupon": 6.95,
    "maturity": "2061-06-30",
    "exactMaturity": false,
-   "price": 92.2,
-   "ytm": 7.591,
-   "turnover": 4794.44,
+   "price": 92.24,
+   "ytm": 7.588,
+   "turnover": 184.48,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 34.49418206707735
+   "day": "2027-01-01",
+   "years": 34.49144421629021
   },
   {
    "name": "7.25% GS 2063",
@@ -610,12 +649,12 @@
    "coupon": 7.25,
    "maturity": "2063-06-30",
    "exactMaturity": false,
-   "price": 94.04,
-   "ytm": 7.742,
-   "turnover": 37781783.13,
+   "price": 93.9,
+   "ytm": 7.754,
+   "turnover": 47311511.89,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 36.492813141683776
+   "day": "2027-01-01",
+   "years": 36.49007529089665
   },
   {
    "name": "7.34% GS 2064",
@@ -623,12 +662,12 @@
    "coupon": 7.34,
    "maturity": "2064-06-30",
    "exactMaturity": false,
-   "price": 96.06,
-   "ytm": 7.661,
-   "turnover": 17981263.74,
+   "price": 95.93,
+   "ytm": 7.672,
+   "turnover": 7504254.96,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 37.49486652977413
+   "day": "2027-01-01",
+   "years": 37.492128678986994
   },
   {
    "name": "6.90% GS 2065",
@@ -636,12 +675,12 @@
    "coupon": 6.9,
    "maturity": "2065-06-30",
    "exactMaturity": false,
-   "price": 90.85,
-   "ytm": 7.64,
-   "turnover": 2162639.38,
+   "price": 90.58,
+   "ytm": 7.664,
+   "turnover": 7816485.83,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 38.49418206707735
+   "day": "2027-01-01",
+   "years": 38.49144421629021
   },
   {
    "name": "7.71% GS 2066",
@@ -649,12 +688,12 @@
    "coupon": 7.71,
    "maturity": "2066-06-30",
    "exactMaturity": false,
-   "price": 100.46,
-   "ytm": 7.673,
-   "turnover": 14808788.8,
+   "price": 100.15,
+   "ytm": 7.698,
+   "turnover": 19614893.99,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 39.493497604380565
+   "day": "2027-01-01",
+   "years": 39.49075975359343
   },
   {
    "name": "7.46% GS 2073",
@@ -662,12 +701,12 @@
    "coupon": 7.46,
    "maturity": "2073-06-30",
    "exactMaturity": false,
-   "price": 98.0,
-   "ytm": 7.617,
-   "turnover": 431593.58,
+   "price": 97.98,
+   "ytm": 7.619,
+   "turnover": 757220.6,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 46.49418206707735
+   "day": "2027-01-01",
+   "years": 46.49144421629021
   },
   {
    "name": "7.09% GS 2074",
@@ -675,12 +714,12 @@
    "coupon": 7.09,
    "maturity": "2074-06-30",
    "exactMaturity": false,
-   "price": 92.64,
-   "ytm": 7.671,
-   "turnover": 2750537.29,
+   "price": 92.5,
+   "ytm": 7.683,
+   "turnover": 2034948.96,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 47.493497604380565
+   "day": "2027-01-01",
+   "years": 47.49075975359343
   },
   {
    "name": "7.43% GS 2076",
@@ -688,12 +727,12 @@
    "coupon": 7.43,
    "maturity": "2076-06-30",
    "exactMaturity": false,
-   "price": 99.35,
-   "ytm": 7.48,
-   "turnover": 804638.06,
+   "price": 98.99,
+   "ytm": 7.508,
+   "turnover": 6879303.72,
    "src": "NSE",
-   "day": "2026-12-31",
-   "years": 49.49486652977413
+   "day": "2027-01-01",
+   "years": 49.492128678986994
   }
  ],
  "gsecMaturity": {
